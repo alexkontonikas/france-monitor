@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-11-28T16:16:34+00:00",
+  "checked_at_utc": "2026-11-28T22:52:01+00:00",
   "source": "Google News RSS (English and French editions; approved publishers only)",
   "items": [
     {
@@ -45,6 +45,13 @@
       "topic": "Fiscal politics"
     },
     {
+      "title": "Le PIB recule au troisième trimestre, la France entre en récession",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeWoyMjZETmRQdzhHZWFfX1QwMFNzS1dmT29DMlVvR0VGb3ZtZEJyRDM4Vms2a0MzUkVUT2VOUFlLbW1Iel9zendBZXl6OTgxTGtLXzh6cFhsTzZnc3NUOWtCY3E5UjYzWGg3NDJKd190dENnbV9DWGw3ZmNGZ2xFTmNaNjNqSGpNdlZsSVhHcWFnTFQzOEY1S003STZObVVBTF9VbmVIdGZmSWc5VG0xQg?oc=5",
+      "source": "20 Minutes",
+      "published_at_utc": "2026-11-27T11:29:00+00:00",
+      "topic": "Macroeconomy"
+    },
+    {
       "title": "Macron champion de la dette ? Ce que disent les économistes",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWFhmakpkeDZScjA2OHhLbm1DSnZQRElNOC1yWmc1cjZ5TDI1em9uc19EX2d3WXRMdmhaOVBfbWZicnVxak1nSTJHcGR3Y2ZFVFlKcVRaZjFlSE9ZZ0lWWFNUVlpLQlZuWlIzXzFHeTVvYm5HNldDZ3RnZkgtV1NsbWNOYWptV2hMRENtYlR4dkFfZk96Q204NDcxQVNIQS05NXRCeXMyLTBSb1BDZHY2SmlXU0Iwdw?oc=5",
       "source": "France 24",
@@ -80,7 +87,7 @@
       "topic": "Fiscal policy"
     },
     {
-      "title": "French National Assembly Approves 2026 Year-End Budget Bill",
+      "title": "France’s National Assembly Approves 2026 Year-End Budget Bill",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPalhiSEdaR2N4TUw2SlpidXNRSU0wVmNBcVctNmVvYTJFZWZkQ3hiUWNSMmtOLVZfZGJUVEhSSFFyYU1VbkNJWnBiS1NHMUFTcURpemJTWXluSWVuOTQzQ1Z1YmphLWdSZm9kZXZKQTZSeHkzYkVTVHVHeGI0cmNzSGFuSktCR2hFOHFZdE9PcE1HS1U5WmdNa3I3OU02WGczcy1JN1JhTS1VaVNzZ0R5WU5n?oc=5",
       "source": "Bloomberg",
       "published_at_utc": "2026-11-25T07:45:00+00:00",
@@ -169,13 +176,6 @@
       "source": "Reuters",
       "published_at_utc": "2026-11-23T07:27:00+00:00",
       "topic": "Macroeconomy"
-    },
-    {
-      "title": "France is EU's biggest debtor as bloc's public debt hits €15.4 trillion",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORFlfaGZZdWh5VF9kdlViVjNzbTZna1RlZ09WZFZFOG9BWjhWR0U1QmpLNTgzX05TSWxxYjVLMXFybFBuRmluYUw2eVRkcXN2VGRnc3lMUHpoTVI2aDhCYkpDU2FWRjVPdllvWVN0OFRUbmJRYjhSajFSYkFaSDltVkV0OEsyeUlNSGVsT1huaGkxcjFRbFdNNjhKX0w?oc=5",
-      "source": "Yahoo Finance",
-      "published_at_utc": "2026-11-22T19:36:23+00:00",
-      "topic": "Fiscal policy"
     }
   ]
 }
