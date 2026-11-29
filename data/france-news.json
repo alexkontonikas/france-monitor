@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-11-29T16:23:00+00:00",
+  "checked_at_utc": "2026-11-29T23:12:05+00:00",
   "source": "Google News RSS (English and French editions; approved publishers only)",
   "items": [
     {
@@ -73,6 +73,13 @@
       "topic": "Fiscal policy"
     },
     {
+      "title": "France's inflation slows to 2.9% in November as energy prices fall",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS2hqaHlidXYxX1FLaWVmR3pGbHo0U2RpcUR4N19RUkgyanNPdkVlTDRiN2hwdVZmb0s1czZmZUI1TFlydm1MWXZUVElLdEVXUHE3a2twOW1yZTFDTlhsYURKc0RYTmM1bHZrMmF6N2hSdW9lcVVyd2VfY2VpTUoxMlMyZVpvN1Fpbmc2UzNpRF9MWGZBeGZ6MWtkWWlnUFQz?oc=5",
+      "source": "Euronews",
+      "published_at_utc": "2026-11-27T09:24:57+00:00",
+      "topic": "Macroeconomy"
+    },
+    {
       "title": "French economy contracts more than expected in third quarter",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRy1OVGhvRmRiUWRsTm5nNEZJT25HcFpoc1VZV0tOSTJ1LUJCMTZkYnVZWVM4X3REaGsteVd2dERXZ3FKdnBpZ1FkU2JvaFBWXzJsN3VReHYwSU1vTVMtQ2pCZUhjN0swY2Nnbkl5VjlWNjg4Y3hyeFgtVHA2aXYta2tTV0diaWV2bllBaVZ0QWMxQ29WLXAxZzBqMGw?oc=5",
       "source": "Yahoo Finance",
@@ -101,7 +108,7 @@
       "topic": "Fiscal policy"
     },
     {
-      "title": "France’s National Assembly Approves 2026 Year-End Budget Bill",
+      "title": "French National Assembly Approves 2026 Year-End Budget Bill",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPalhiSEdaR2N4TUw2SlpidXNRSU0wVmNBcVctNmVvYTJFZWZkQ3hiUWNSMmtOLVZfZGJUVEhSSFFyYU1VbkNJWnBiS1NHMUFTcURpemJTWXluSWVuOTQzQ1Z1YmphLWdSZm9kZXZKQTZSeHkzYkVTVHVHeGI0cmNzSGFuSktCR2hFOHFZdE9PcE1HS1U5WmdNa3I3OU02WGczcy1JN1JhTS1VaVNzZ0R5WU5n?oc=5",
       "source": "Bloomberg",
       "published_at_utc": "2026-11-25T07:45:00+00:00",
@@ -169,13 +176,6 @@
       "source": "Reuters",
       "published_at_utc": "2026-11-23T11:42:25+00:00",
       "topic": "Fiscal policy"
-    },
-    {
-      "title": "Macron Suggests Golden Rule for French Budget, Boosting Bonds",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMENyMmNGa0tKb2pIU1ZQZG9PS2RTeUd0TlpPelZqb2VId2lBVkVsUTBMbmNtdEVNN2ZyWDREa2R2bzlNUmtsSWNRc3NzMFVQc3hkdmJ5dDQ4c1dZX2tNS2dfeTRIZExKal9JN2VHMC1FUkVPeXYxUTV0RGl2VFNBcGNOXzFpVlktM212RVVxeHc4OVpTSk1PTTZtZnJtMzJxZVlzcnFxdUdFbDJybnZmcg?oc=5",
-      "source": "Bloomberg",
-      "published_at_utc": "2026-11-23T10:19:28+00:00",
-      "topic": "Bond markets"
     }
   ]
 }
