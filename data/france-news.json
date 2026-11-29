@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-11-28T22:52:01+00:00",
+  "checked_at_utc": "2026-11-29T16:23:00+00:00",
   "source": "Google News RSS (English and French editions; approved publishers only)",
   "items": [
     {
@@ -35,6 +35,20 @@
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeEJLRHpJTmRFYUNGUF90WUpPOWpFRVRhbHQwWWpfcDNIdndDX3VNYTdaOG1KMmlVTHdjbzhvRWRhRURndnl3YmRyaW1YMlJnOTNyc3UzYWVTV01peUttQkkyS3E5WXpPTkE5OUVMRWxwM2l4dWM2NDlUMjN3N0YwcGJDcVBzRnpSZnY2NUV4a2JRN01iUGRhOFMxMmtuYUNQYjFEUGdfTXVXTTZveHRaWTlrbnI1LXdseGhOWEFhbU1tbWw5QW0zRHVOb1FTS215UGJaZlB6VQ?oc=5",
       "source": "Sud Ouest",
       "published_at_utc": "2026-11-27T21:45:24+00:00",
+      "topic": "Fiscal policy"
+    },
+    {
+      "title": "Dette : l’agence Standard & Poor’s maintient la note de la France A + mais abaisse sa perspective à « négative »",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQZjNsQkdUcDlNU0paLUFmZnR0M2QxRVd6SnRZZEdZTnl5bmE2cE8xQlBwLVF5S2xxSE8zT1pUcGI1Q0FJcHdYQ1BLd1dGRksyRGhiWkpIbGJWOW1UNDBIdHkyT3VHalhjMlR3cFJNNncwck5rODdZaVNLRmFsdUd5czZYRkhENl8wZDJGQ0JQZGNoQ0dVc2pkSzJVb2stM24wN0VwbnZnTW1aTlNLLWpPWWVkTzRTXzdJWE41endCOXBwS1lENmtrWmdUanV2cEZGSGxqVGo3OHlQNUxiVkl3d0tyOGVDa283MUs4VzNiWE50TEdaYS0tdkhVZEoxNk1GVUdqdw?oc=5",
+      "source": "Ouest-France",
+      "published_at_utc": "2026-11-27T21:23:27+00:00",
+      "topic": "Fiscal policy"
+    },
+    {
+      "title": "Dette : Standard & Poor’s abaisse la perspective de la note française à «négative»",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSlR3SXFoc1VzTFZsQ09wWUpUZTRWWHUxdjQzcTBmbDJqa1JmS25VaFAzZ1VsX0xLc2p1OVo2dW9DeGV6bU5adVpaWmxBbnRPQ1lVRktxX3JWOFRodnh6bDhsTlVlTV9SYUszcHpXN3kxTkdjbFZCRHhtZEw2LWZFald0ZG1OU2laNDZEWFhZNU8wSkdEV21tSU9JVDRBb2lGWE11T3c0SFUxSi1adE1fQ0hGcm1KOWtPWG8yZm5B?oc=5",
+      "source": "Le Figaro",
+      "published_at_utc": "2026-11-27T21:17:15+00:00",
       "topic": "Fiscal policy"
     },
     {
@@ -162,20 +176,6 @@
       "source": "Bloomberg",
       "published_at_utc": "2026-11-23T10:19:28+00:00",
       "topic": "Bond markets"
-    },
-    {
-      "title": "Limites du déficit, budget à l’équilibre, exonérations… Qu’est-ce que la règle d’or qu’Emmanuel Macron souhaite inscrire dans la Constitution ?",
-      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNM2FIWXhtM2diNUpoX0U2RjBITFNiMDhMUEQtOXNvYUhBdTY3ekRVSWxkM3B1SmNYb3l4X1lhLUppRFRNbUt1NVA4UGpQZ2d2Szh0UVA3WG14UWd1WTRtTWxiUnk3cW9EdGhDZVZrV0habFo4M1luNlh6NTAxejJ1aWtXclhLN1Fncmh0RUVpWWJfdlMtLWRSWXg2RlQzLXQydE84bGhOTkJ2MHI1SzVGbFlFVHk5azI5R294UGNGazZhazJGOWVHa1ozQ2Iyb0lLUWhRZEtfb3RybmN6R045dDhFX1dzckhWOVJyTEtTeUppYlNiR3VzcWpVV0RyWERCbTliUlE5OXh4cHZ3UHFQZFhUODVRMFlkMW5ZSGtsRHFORE5FVXBrUg?oc=5",
-      "source": "Sud Ouest",
-      "published_at_utc": "2026-11-23T09:16:40+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "France's 2027 economic growth forecast of 1% at risk of being downgraded, minister says",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZ2c2TzBpaFdvaWdCUkRoQnFyLUtMVlFhdzFBbnlTWmVHcjBIdFctOG9DbTFRZmZ4Vnp4Nlk4Sl9YV1BHR1Q3R1VvR090OG9rZkZGWjRUYTh6dmFMazQycVhlVC1vWVVhZVJxQlpVQWFMUnhoNFVnSG9Dbm9FQTFLX3BFRlhQRXdJLVB6bDZjdUdRS003TGhsaGFiRnA1NzFYcFUxMTVjWnRabW4tRlVweUl2aHBGRzZw?oc=5",
-      "source": "Reuters",
-      "published_at_utc": "2026-11-23T07:27:00+00:00",
-      "topic": "Macroeconomy"
     }
   ]
 }
