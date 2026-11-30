@@ -1,7 +1,14 @@
 {
-  "checked_at_utc": "2026-11-29T23:12:05+00:00",
+  "checked_at_utc": "2026-11-30T20:22:22+00:00",
   "source": "Google News RSS (English and French editions; approved publishers only)",
   "items": [
+    {
+      "title": "« Le pari d'un redressement des comptes publics par l'emploi s'est révélé perdant » pour Emmanuel Macron",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQcGFEYktMeWNQUExYMEl3SG01QXlVV3c4eVNfVUtpdGN0QzdBNkxuZUIxNGRzRkRpTTlUdXc2cFp6UWRRM0ZabEVOekE3TzlYSURtN3U1RGFyekNaeUJfSEFlak9qckRKS1czYmdPNGNjRjJ3Q3ZYaXZyM2NGdndlRXNDa2dHYlVoZFBFZ0xheWttUWU0LXlSZ00zdDlzdVJBd3pCTTB3Z2JQdHYxSFhGbDBHbjZjY203SGU4SzcwSXM1WUF1WFhkdHdCU2c0RGJTNkwxQnRpT2U2VXhEbGlXVUp5ai1CMTJIYlJhRl9vcUx4VkVI?oc=5",
+      "source": "Les Echos",
+      "published_at_utc": "2026-11-30T16:00:52+00:00",
+      "topic": "Macroeconomy"
+    },
     {
       "title": "Sur les marchés, la dette française reprend son souffle",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYS1ZR3ZxZDgwbFBsNzRqRjBOWDI2RmpKbHBaTzV0Sm5WT2FpbWpHajRjX3p5YXgxRjd0MFNaLXAzS1Q0SHZoRWdfS0FyR2xITDJ1TEtSYW1malR4SndkYUZHdG9PQnJJUzlMNURfc08wOXZPc3JNSnZkekZGOWk5Z1h4MUtzZ0VZc0pZWGh0NklVNVdlaldzdzgzcktQNndENjEya0xhVGt4UEJfRkZhaXdLbU9ELXN2?oc=5",
@@ -52,6 +59,13 @@
       "topic": "Fiscal policy"
     },
     {
+      "title": "La question du jour. Le Premier ministre Sébastien Lecornu doit-il utiliser le fameux article 49.3 pour faire adopter le budget pour 2027 ?",
+      "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxQN0lDLXFDeEJsWUJYNlNHOFZ2RVFGRVlaZ3RqaW5kX1lqRG1nclhrb3RqWm5hRXQyMzEzTmxod0NZOW51N2YxaHVDZHBlb19ZLUU0Y294aTdSSzlXdHY3a3NKMmZZTGxsYnBEUmM5MV9TX0VYZlFXdFVIR2dkSEpvUW1QTk8teWdsV1hGZi1ydUpidVhIb3BNWnNzaDZXNVU4S1BCWnd3ZU5BRGZPdlFNMXdMYm1DVlhSVEdyTWRxR0xjaVlYY0NBcTZtOFUtRkJUNFU2RHZGWENud2xxX29KTWh3ZnViSmRXeWhSZDM3OER6ZERodW5LWXVmZmhaNXVQNW9GZEJ6VGZlZ2NhTExqaGF2dkg5VkxfTkR5MmxhejZHWUZYeE1fak8zSUZiVVI4cV9lU29ERzhpNm15TVEzQlpUOTdsNEhsMXFIYjlDY25NZjZhZXdn?oc=5",
+      "source": "Ouest-France",
+      "published_at_utc": "2026-11-27T15:52:01+00:00",
+      "topic": "Fiscal policy"
+    },
+    {
       "title": "France in technical recession after quarterly revisions",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTER0b3otWTRCSmNQXzlVUXVMamtxeGxHV3BMQkVoRnBLTkhsYnFIdXdySXRYNUR4RWxBVU82Mk5oVDl1U2lNaTJ3U3FaVnpLUFM2UDZvSU92VERNcVBaOUtpVVpkek9vTFhZWG52TUQxUDNFVWs1UVZJQVpuM05SOGFQN29nblhlb19NeW9KYVM5OWlDV3NycXJkTG9Zc3d1Zm92VGNLaWlCN2It?oc=5",
       "source": "Reuters",
@@ -80,6 +94,13 @@
       "topic": "Macroeconomy"
     },
     {
+      "title": "La France en récession : visualisez l’évolution de la croissance ces dernières années",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOW9oZC05TTlwQ3F6d2w1Zk5fQjFuOFB1d0RrdllXckZ1WURtWGVIOHIwdjQ1ZjBPdE9QZmF2UV8zN1VoNmpibVhGazdjN2N6OG5NNU5xZG5sT0RHQklVSmcyeTNWeFNhNVdmWmw1TGhTbHBjZVFmOGRrMW00eHUtNlhQT2tuSG1QRHRFb0VfRW4?oc=5",
+      "source": "Le Figaro",
+      "published_at_utc": "2026-11-27T08:31:00+00:00",
+      "topic": "Macroeconomy"
+    },
+    {
       "title": "French economy contracts more than expected in third quarter",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRy1OVGhvRmRiUWRsTm5nNEZJT25HcFpoc1VZV0tOSTJ1LUJCMTZkYnVZWVM4X3REaGsteVd2dERXZ3FKdnBpZ1FkU2JvaFBWXzJsN3VReHYwSU1vTVMtQ2pCZUhjN0swY2Nnbkl5VjlWNjg4Y3hyeFgtVHA2aXYta2tTV0diaWV2bllBaVZ0QWMxQ29WLXAxZzBqMGw?oc=5",
       "source": "Yahoo Finance",
@@ -94,18 +115,18 @@
       "topic": "Fiscal policy"
     },
     {
+      "title": "Paris and Berlin seek to shield EU budget from Marine Le Pen",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeHB0ekRwaUVhRlpQTDk1WEVZSDU2Z19yLXktVF9KSEFBbDVXWUFKYkwxSUhpMmQ3aFJlWUVZMmhqX2JYZjF6WnNJaEVqSWFOOGVSY1dVUmVzVW1mbmV4ZkhUd2cxclBod2RZZDZYc2lyZVBGRWtjdVhncF9WanRBekM2X0I?oc=5",
+      "source": "Financial Times",
+      "published_at_utc": "2026-11-26T12:23:57+00:00",
+      "topic": "Fiscal policy"
+    },
+    {
       "title": "French producer price inflation accelerates",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOM2x0ekZuLWVYbzFNaXJiSE5yOHpOX2FqaGhwbzBwdExrRnJOYzM4MHNFckNzUWljVWxXc1J1Nm05c2pMcVEyX1ZpTTBGb1ZGR1dfRU1nTHpHSXI5X2VOaENjRXJtRFdKSFdoR3Q4TVlxdmkxUE5SQk1ldlZyUGdtSmd6endxejlKOE4ybUp4aGQ2bFppWHdyWi1aWmhQWm5obTRF?oc=5",
       "source": "Yahoo Finance",
       "published_at_utc": "2026-11-26T11:33:26+00:00",
       "topic": "Macroeconomy"
-    },
-    {
-      "title": "Paris and Berlin seek to shield EU budget from Marine Le Pen",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeHB0ekRwaUVhRlpQTDk1WEVZSDU2Z19yLXktVF9KSEFBbDVXWUFKYkwxSUhpMmQ3aFJlWUVZMmhqX2JYZjF6WnNJaEVqSWFOOGVSY1dVUmVzVW1mbmV4ZkhUd2cxclBod2RZZDZYc2lyZVBGRWtjdVhncF9WanRBekM2X0I?oc=5",
-      "source": "Financial Times",
-      "published_at_utc": "2026-11-26T05:02:01+00:00",
-      "topic": "Fiscal policy"
     },
     {
       "title": "French National Assembly Approves 2026 Year-End Budget Bill",
@@ -136,46 +157,18 @@
       "topic": "Fiscal policy"
     },
     {
+      "title": "Dette publique : quelles différences entre la France de 2026 et la Grèce de 2009 ?",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNEZIWE94TmMzdkNTSlBoMVJibG9pTmgwVUt0NWVEZE5WZnZ1azFwRjc5Y21PdDFzbXFtRnV4TUMzUmJZb1NYeVRkR3NsRnZ3cU00R3NmRWluenpCa1BpcGl3a2MxR25KRGxxRVZaemktd0t3V2Z3QVh4WDZRa0ZBUS1vSERpeTBFbnFHUVhYeUhLbm9nVExSZXhPal9OU3h2amcxR2pZMWo1RVVVNHVlX3NUUDV4dVd1M2RlZ1NQY0xNdw?oc=5",
+      "source": "Sud Ouest",
+      "published_at_utc": "2026-11-24T10:06:20+00:00",
+      "topic": "Fiscal policy"
+    },
+    {
       "title": "Why France is at risk of recession — and what could keep it out of one",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5KdWpqa0FCay14QnlwSWlWZjZCUUxQMHZRZE9kRVV0WXA5eHBOZHNONXA5T3FfRWlYNmlmWllrLVlwUF9LNVJUczFRbUczcFYtU2FYVER6UG9KVVpGU2pCdWtsYTBWSDNsQkZBVVU2NNIBdEFVX3lxTE1uMkdXemJyUlZDMkFEWlhNTTB3QVBPeVNWb3gzNVVrOU5VWXpWTkUwS203M1hpTS1UNWg3dGNFUW15N2xmOVdHdVU1eFI2M3d0azVibTlKRUdUdmc4eE41enp2Y2J6S0ozUGF3dTFOd1Q3OUg5?oc=5",
       "source": "CNBC",
       "published_at_utc": "2026-11-24T06:55:36+00:00",
       "topic": "Fiscal politics"
-    },
-    {
-      "title": "Macron veut une règle d’or sur le déficit… Il se moque de qui ?",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUUo4M1RJZGZaOU5VbGJNbDU5VGQ2c1ozLXZYazFZV0l6TEMtd01pN0lvWjZnTjE1cTh4TFhTaDQxeVpESTNoQVBhVjM3RWhYWjYta1p1cXVlU2NiSEU5OWhjZWYyZlJwUms5VURfRlktdXZqZWFobThlcVpvT2JZTDI2ZC1SOVRyZ0NEalVJUXI1WkJ2QS1NTElpOWFWcGdYa3VfcHV0dXF5SkdRQ0E?oc=5",
-      "source": "20 Minutes",
-      "published_at_utc": "2026-11-23T17:24:00+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "Dette publique : quelle différence entre la France de 2026 et la Grèce de 2009 ?",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPa3labjU4aHYwZzNOM19QWm83ZnE5a1Z4SWR5eERLRVZkYmVSZ3ZSalFFNTIwdmNqNXdKNHcxWk02ODh3cTZPb21jTjF1ekFPWDVkbUZvak5EYmR0VEJMb3E2QVZvV29IeXJUVWlqV1drMFR0TkNHeVZzcHhTcEs1c1RIZmRzSVhCVlBlYXQtbzNMYkdkVzR5UXZMeU1tSDhyejJ0b04zdHo2RlpuejM5NQ?oc=5",
-      "source": "The Conversation",
-      "published_at_utc": "2026-11-23T14:15:09+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "Emmanuel Macron proposes French budget ‘golden rule’",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQT0JYaFRwcF8wNUFnSHJqUkZTWEp3Q2VxRm9ISG9sMHgwZFE4UHVhbGVuNFozZFgwZHFOaU1DZk12a3J0Q2VQV3MxVnFQaVFXS2ZIYVN3QTVFcl9sOEpfQ3FjTm14aHA5SzNyQTVZNjBCNGU1c0RhNjNaaERFN0N4VVZmNVE?oc=5",
-      "source": "Financial Times",
-      "published_at_utc": "2026-11-23T13:22:36+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "Dérapage de la dette publique : « Même avec un déficit avant intérêts ramené à zéro d'ici 2031, la dette française augmenterait à 124 % du PIB",
-      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOWFhRUzdCVXpKbTRvT0xWYWZJVHBHQlo3c2doeklsekpUeGtjYUtxTnpIUFo0LWY4dG5XUWpqLS1fMTdtd3RYSzhaNWVvUUFIcGcwYnhHeVhHVkphdUJUNV9QdW94VXlUb1pxenhyaW1TLXRIMmlTMmwxNUxKRWJyNWllWUloNDJqMklrZUdVSUxWanRoUjJrbXE2MzI0X0gxVUMtdkpLVENCNk5lU3lpUXktYmhBNW1LSXdBZGtJbUI3TDg0Y1oxZ3FNZk9QVXNId3RaSkRlNThNMnQ3UEJSdW9aUnNCN2wwRTMxeFQ5RmkwamdUdlB1MmZBWHgyVXRqTTFOODRNb2p3V0dLZ19fTlNwQ1E?oc=5",
-      "source": "Les Echos",
-      "published_at_utc": "2026-11-23T12:15:09+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "Macron proposes reviving plan to enshrine fiscal rules in French constitution",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSVZtZjVJZktZelVVRnhoMkptVmJPWXg3aDJJdndnTXNQZTctbzI2enZjUlpTN29XTTM0TlJJWHZpMTFuN051VVZMbFVoREV6OVowbFN0M0tLZmlTSjVWc3R0bGZNTGxFRmU1YTNiMTlEQURNME9JX2NTYkR3OVVfSGpSOGJGUTZmWkc1QzBNUGlfUEF6WHdqWjFoeG9CZTRicXVVWmRBQ0NJTTM1b2pYWS1kZ3pob1kwV0ExMHhfbw?oc=5",
-      "source": "Reuters",
-      "published_at_utc": "2026-11-23T11:42:25+00:00",
-      "topic": "Fiscal policy"
     }
   ]
 }
