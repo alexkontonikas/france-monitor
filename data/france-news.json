@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-11-30T20:22:22+00:00",
+  "checked_at_utc": "2026-12-01T09:59:06+00:00",
   "source": "Google News RSS (English and French editions; approved publishers only)",
   "items": [
     {
@@ -24,10 +24,17 @@
       "topic": "Fiscal policy"
     },
     {
+      "title": "S&P cuts France's credit outlook to negative as debt pressures grow",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdW5wUnZ0b3ZIWFJsejhQZmxveFFSTmNsZl8ycW1FN0hTX29sekxacGZ1WVU2dG8wRmZ1eUpIdTNJa0xoZWphMmxyVDluRlNTV0o5TE1sd0hoTVFfTDh5Tm8xVzJEYnhqbFplRWtmcWlpc1phWWJQM0syd2ZRMVRHd0VCY2JnM1daZEVHc0VlcDZnbEIwUTNlU1Z3?oc=5",
+      "source": "Yahoo Finance",
+      "published_at_utc": "2026-11-27T22:48:50+00:00",
+      "topic": "Fiscal policy"
+    },
+    {
       "title": "S&P cuts France outlook to negative on budget, politics",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSHlHVU5tTTJaQ21PUzY4S1VubHVSYk5rMy1rRFJYbWpKTUNLR0ljaGNMTklRLTVGSC1YN3FLeV9BNFRVbmMzM25jckV0MHJ0ME5GMGxheEwtS2lNWWVTc1lGdkloLURKc2FxWEkwZ3plS0ZFV2hqR09DNEpmeGp0QV85alE0c0xINHV1bTZSUko1UklHZk5DYUtsWmptekpxN3JjakVWeFItNjhMYllSMF96QWVzOU1LeW5JcnNNNkhiYXhpSUE?oc=5",
-      "source": "Reuters",
-      "published_at_utc": "2026-11-27T22:46:09+00:00",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORUwzTk9DVzAxbURTazVxTEdnMFZpcFJvdkpoWjFES3BHa0ttOUFZQmR0ei1tdU9mMERwQ25jeWxQV0E2OFdwYWxPTlBUV1pGb0I3VHAzck9ZNjlVVURKbWdvSUZvQjV6Z0xaa0FVdVMxUHkzbmY3RTRTcDlISzBpbGpUdF90RXNRYXVQNjFCdk9EaWM0aW54cFFrZw?oc=5",
+      "source": "Yahoo Finance",
+      "published_at_utc": "2026-11-27T22:12:16+00:00",
       "topic": "Fiscal policy"
     },
     {
@@ -42,6 +49,13 @@
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeEJLRHpJTmRFYUNGUF90WUpPOWpFRVRhbHQwWWpfcDNIdndDX3VNYTdaOG1KMmlVTHdjbzhvRWRhRURndnl3YmRyaW1YMlJnOTNyc3UzYWVTV01peUttQkkyS3E5WXpPTkE5OUVMRWxwM2l4dWM2NDlUMjN3N0YwcGJDcVBzRnpSZnY2NUV4a2JRN01iUGRhOFMxMmtuYUNQYjFEUGdfTXVXTTZveHRaWTlrbnI1LXdseGhOWEFhbU1tbWw5QW0zRHVOb1FTS215UGJaZlB6VQ?oc=5",
       "source": "Sud Ouest",
       "published_at_utc": "2026-11-27T21:45:24+00:00",
+      "topic": "Fiscal policy"
+    },
+    {
+      "title": "Dette publique : Standard & Poor’s maintient la note de la France mais ouvre la porte à une prochaine dégradation",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNV0hISFNobnM0UTNhU2xZMUdKSkZhT1NsbHZWLWx6bUpnQ0hjZk0zdXRPVHFrUjI3M0hlVDRUMkVtVC1ncUhoX2cxT3g5SUxvSmpZbjA2MFRid0M0RklveEFOSXlpZzY2TF9QeXlhR2JMTmtacDBDNTRqQjlUejl0WTNOMEx5ZkplVUt4TE0xWGM3b3MyeUFfcVBiaHV3TEJpOXpTWWItUVZlcEphOGlwZ0RZb2VHV0cydzRkSWlORHVfZUJteEhHMnZESEpyUzhfSzVmRXhoTm9CbnBOS0duck81Z1NIU0tVdHJ0czc4dkdVRmtVYUxqc1NIWGhNYnBpb0wteGdwNnd6UEtzNm1EeDhJSlFoZw?oc=5",
+      "source": "Le Parisien",
+      "published_at_utc": "2026-11-27T21:24:33+00:00",
       "topic": "Fiscal policy"
     },
     {
@@ -134,41 +148,6 @@
       "source": "Bloomberg",
       "published_at_utc": "2026-11-25T07:45:00+00:00",
       "topic": "Fiscal policy"
-    },
-    {
-      "title": "EU Commission says French draft 2027 budget is in line with EU rules",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaFNfOVdRWDJjRERXMUV5ZVRNc1lQU2RhN3pndUQxdVJoeEhsRjJBZnpJa25iUzNGNkJobkdaajZCUUNpeEpNWWlIdW1JS1Exd2VvUjVzWXJlbXpmVE9QNFVHS2wxYmQ3a29FZC0tVjFPMHA3SnR2dTVvRWNNMWZkSHVxclVGdDV2RGpZU1FNSS1Ibm5pc1l1dFJjRHIyZGRkdm1DT2tHb0JGZjhKQjJibDBLS2NHT28?oc=5",
-      "source": "Reuters",
-      "published_at_utc": "2026-11-24T16:31:43+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "What France Can Do to Break Its Budget Deadlock",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNM1FpY0VXX3FDLWtQa1VPaWJXMWdFRkY0WTJzeVF0N3l4dXF0RDFWWFNYVDRTMDJHYmp2QW1Qd1pURjJDb2pNLVR1VzN4Z0hrSnVmRF9keGVyV01ZMEVsTzhlYnYwM2tSZUhJYW9CWHAzYVp4ZXQ5U1VWN2hWUW5PNF9mQlNEZGJ5dG5aX2RiY3AtZzJtZ24wcnlYS21CODIyWFhtU0JWbE9lNjRvcDlFcHdoeEQ?oc=5",
-      "source": "Bloomberg",
-      "published_at_utc": "2026-11-24T12:47:33+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "Accused of ‘emptying the coffers’, Macron mulls spending caps for future French governments",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSkhobFpnUGF0X2Y2N3ItVHVGaGNGVU85WkJiMFl0a0V5a2d2TlZBNGQ0TkZDNWFueTgtY1lXczV5c0N5T1I5UjNsaU9SMXUtN3lGT1RuYkltYkhzWW1pVVJ4ZlNUX1NfZUEyR0h6VDRQWWtLeVR0WHgzaVhrdkpKaHRkelJ6RExCZ2F4Mk1XWVJVQ09wY29vT1NJeXJzdlY4RFhVb2xfc2NjbEJnZEVEQm4xOVIwY2ZQSW5sNUdzWURNVnp4RDlyMzNnWTF6UQ?oc=5",
-      "source": "France 24",
-      "published_at_utc": "2026-11-24T10:25:23+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "Dette publique : quelles différences entre la France de 2026 et la Grèce de 2009 ?",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNEZIWE94TmMzdkNTSlBoMVJibG9pTmgwVUt0NWVEZE5WZnZ1azFwRjc5Y21PdDFzbXFtRnV4TUMzUmJZb1NYeVRkR3NsRnZ3cU00R3NmRWluenpCa1BpcGl3a2MxR25KRGxxRVZaemktd0t3V2Z3QVh4WDZRa0ZBUS1vSERpeTBFbnFHUVhYeUhLbm9nVExSZXhPal9OU3h2amcxR2pZMWo1RVVVNHVlX3NUUDV4dVd1M2RlZ1NQY0xNdw?oc=5",
-      "source": "Sud Ouest",
-      "published_at_utc": "2026-11-24T10:06:20+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "Why France is at risk of recession — and what could keep it out of one",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5KdWpqa0FCay14QnlwSWlWZjZCUUxQMHZRZE9kRVV0WXA5eHBOZHNONXA5T3FfRWlYNmlmWllrLVlwUF9LNVJUczFRbUczcFYtU2FYVER6UG9KVVpGU2pCdWtsYTBWSDNsQkZBVVU2NNIBdEFVX3lxTE1uMkdXemJyUlZDMkFEWlhNTTB3QVBPeVNWb3gzNVVrOU5VWXpWTkUwS203M1hpTS1UNWg3dGNFUW15N2xmOVdHdVU1eFI2M3d0azVibTlKRUdUdmc4eE41enp2Y2J6S0ozUGF3dTFOd1Q3OUg5?oc=5",
-      "source": "CNBC",
-      "published_at_utc": "2026-11-24T06:55:36+00:00",
-      "topic": "Fiscal politics"
     }
   ]
 }
