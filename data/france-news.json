@@ -1,13 +1,34 @@
 {
-  "checked_at_utc": "2026-12-01T09:59:06+00:00",
+  "checked_at_utc": "2026-12-02T10:59:29+00:00",
   "source": "Google News RSS (English and French editions; approved publishers only)",
   "items": [
+    {
+      "title": "Budget 2027 : face à l’impasse, Sébastien Lecornu se dit désormais prêt à passer en force et risquer une censure avant la présidentielle",
+      "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxOZ0ktM2w3Y1g5YmE1c2ZvZFpIclNLa3lVNnBzeFg3QjdHSXpQeFZKZXB5dHRYNVFnZVBIUzZKQ3VkelZJZk9nRUxOSFI3QmZkNWlGZTZrX1AzbHd5VzJlSUtRVFB6cGYzWDNqNHdaRTdKXzE5amRzZVp3OUhDbFRwQm1kWEs1REVWcGlfYnBlMUxzMlpIVmwydWxldU1vN2xMOUwzbVkyNmVuaUx3VDBSRkE1ZGRnWU9GeDVKdzV2OU5laEtpUXhvb2xVUy1CcHdNY2gtZVhWSk1EZU5EQ2VXMjR1ZkMzMDlPWTFWcnRxR1J0SDNvLXlRRXE4SnBkczE3emV4dWNVcFdrbU1DVmFidl9UOUhQU1VQR25sQlRzeGdsLW01NUZwZkpONXhsbUl0U3RtT3pvQWh2Zk9zSUVsSldDWGFNNmxaLUZkU2s5cVlEYlU?oc=5",
+      "source": "Ouest-France",
+      "published_at_utc": "2026-12-02T09:06:48+00:00",
+      "topic": "Fiscal policy"
+    },
     {
       "title": "« Le pari d'un redressement des comptes publics par l'emploi s'est révélé perdant » pour Emmanuel Macron",
       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQcGFEYktMeWNQUExYMEl3SG01QXlVV3c4eVNfVUtpdGN0QzdBNkxuZUIxNGRzRkRpTTlUdXc2cFp6UWRRM0ZabEVOekE3TzlYSURtN3U1RGFyekNaeUJfSEFlak9qckRKS1czYmdPNGNjRjJ3Q3ZYaXZyM2NGdndlRXNDa2dHYlVoZFBFZ0xheWttUWU0LXlSZ00zdDlzdVJBd3pCTTB3Z2JQdHYxSFhGbDBHbjZjY203SGU4SzcwSXM1WUF1WFhkdHdCU2c0RGJTNkwxQnRpT2U2VXhEbGlXVUp5ai1CMTJIYlJhRl9vcUx4VkVI?oc=5",
       "source": "Les Echos",
       "published_at_utc": "2026-11-30T16:00:52+00:00",
       "topic": "Macroeconomy"
+    },
+    {
+      "title": "S&P turns negative on France’s credit outlook as budget pressures mount",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUjR5THJQdzNuSExwUE9LSG9qdXNhcDYwZE5ncVNhdDROU1h6M3JhV0YtV2JhZ1BXTEl3UFpSTWFDcWd1X2dDVXhEN0RpNGJhSFhUZnprVW1jVFNDUGJ3bGIwdEtxODZrLUV3bWVhRF9iaGh1THcwY0ZGSXcxbXY2MnBSa0lWWFNJc2JzaTFmM2gwN183THNxYTI5WVlEa1pHSzVELXNMcHRJT253MjFMeDJvOTNQQlRSbXdDNXZ3?oc=5",
+      "source": "Investing.com",
+      "published_at_utc": "2026-11-28T17:24:11+00:00",
+      "topic": "Fiscal policy"
+    },
+    {
+      "title": "Une note de la dette maintenue pour la France, mais une perspective « négative » : cinq questions sur le rôle des agences de notation",
+      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNWnNNZXlWUXVuRkxNRFp2UzBNczlGdEdNa2lreTlOU2tUbzhGMVQwSzNiUHlLal9zY19uU3I5UGJ1NFdjWGZodFRxajZHUTBkWVptdFliNWV0NEljVkxhQVFNSVMwQXVla29hd2lFcUlhNnExSDBWMEQyM2hmUk4wSUo0ZkUzMGphTGxnZ1dMamQ1Mml3bXoweEdEaXNkNGh3RWZrUl9iV3ZZSnpBNTZjSUc2YXZQaTFQQTliQzFVRGFJR01RNG9mYkh3ZXYyNkxKaGFWcUtvdG5zZnQ1MHdTMEpfWUtaRHZ6REZWcGRqWFN3bEFhU0FSTGd1aENBV3NtcVdsbjNtN3p5SHVfM192anNXUGFUbDJyOURiejFHRFktU0hTZWlWS2JB?oc=5",
+      "source": "Ouest-France",
+      "published_at_utc": "2026-11-28T15:51:30+00:00",
+      "topic": "Bond markets"
     },
     {
       "title": "Sur les marchés, la dette française reprend son souffle",
@@ -141,13 +162,6 @@
       "source": "Yahoo Finance",
       "published_at_utc": "2026-11-26T11:33:26+00:00",
       "topic": "Macroeconomy"
-    },
-    {
-      "title": "French National Assembly Approves 2026 Year-End Budget Bill",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPalhiSEdaR2N4TUw2SlpidXNRSU0wVmNBcVctNmVvYTJFZWZkQ3hiUWNSMmtOLVZfZGJUVEhSSFFyYU1VbkNJWnBiS1NHMUFTcURpemJTWXluSWVuOTQzQ1Z1YmphLWdSZm9kZXZKQTZSeHkzYkVTVHVHeGI0cmNzSGFuSktCR2hFOHFZdE9PcE1HS1U5WmdNa3I3OU02WGczcy1JN1JhTS1VaVNzZ0R5WU5n?oc=5",
-      "source": "Bloomberg",
-      "published_at_utc": "2026-11-25T07:45:00+00:00",
-      "topic": "Fiscal policy"
     }
   ]
 }
