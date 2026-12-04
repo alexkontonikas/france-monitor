@@ -1,7 +1,14 @@
 {
-  "checked_at_utc": "2026-12-04T09:12:35+00:00",
+  "checked_at_utc": "2026-12-04T20:59:45+00:00",
   "source": "Google News RSS (English and French editions; approved publishers only)",
   "items": [
+    {
+      "title": "France to Miss Deficit and Growth Targets, OECD Says",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQN2ZHdE1GbHZhekJZWnZzSGRxbTdsRVc3ZmhDWHNYQ1lZVC1Ga0hHbnBwaHpsc1NHaHhDbzNKek1mUVAxcGhSRXZSQVBiNnpvalgwaG9FWmgxR05Wdm9ub0FGZGdyMU1xa1FnMktVYWJHbHlMTUYzNENzWW5uX2g4OUtkWDd3NXFTMEttdDYtV0Z4Q3BDOF9POElzQUpOMnBS?oc=5",
+      "source": "Yahoo Finance",
+      "published_at_utc": "2026-12-04T10:52:14+00:00",
+      "topic": "Fiscal policy"
+    },
     {
       "title": "ÉDITORIAL. « Censurez-moi mais sans bloquer le budget » : le pari très risqué de Sébastien Lecornu pour éviter la crise financière",
       "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNZURiQ3kxMER0elNuc3VyNEpibHFvQ0VXWGhGOHZkLTZ5V3dRS1VIZmF5QVpKU3JjNmh1cDNRS2ZJSWZJaVpTbmRuazZLaHp3dVNvVEhCcnZmT2x6Nmw4cTJJWWkzN3phcEFUdVdXNzJ0UllRWWh1SXhBemNmM0NGem5MQ2ZCZ3EwSzE4RFdJeXdINTZ6VUwyMXdUYUFJMjA5WnRyR2dtS1JMMmEzXzFKU05mNFdkRnRHQ1RSMEY0UUxETlFvWjBfQl9mNWhQa205U1g1cnEzeUo4MEZUWGFpN1paeWJ6QjlZR2hoT2hqUVBudzR0SE5Sb2tFczcxRVdNVHBmbEdpSm5UcVRvd01lSnpCZkhYZklBTUtQbUpVcGhxNFVSU2FiUzlGZG43czNITEE?oc=5",
@@ -26,7 +33,7 @@
     {
       "title": "Budget 2027 : Sébastien Lecornu n'exclut pas le recours au 49.3 ou aux ordonnances",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcG9EWFJ5Z3hFajI0dTRVWEZlRGpKT0kwYS1iTG9iSlFETkxEOWoyUXFoMjI5bENQRG5nY1JBbnhONV9YcGVRNEs1NnEtUVI5ZW84MVVtVXlWRXlYVEpuUzhnRm5mWC1fZVUzQmdLelhiUHcxRFcwUXZzVXdDOUlkLXRTVlZ1UUU3cmhadzRMejlUWFVhOXl2OVFuazdybnhEMWJUXzdtckNhUW9PRjZTVlVFdmVZcjhXMTBOd0p5cEFrR3NWSU9fSEYzam52Zkg1?oc=5",
-      "source": "Franceinfo",
+      "source": "franceinfo",
       "published_at_utc": "2026-12-02T10:14:05+00:00",
       "topic": "Fiscal policy"
     },
@@ -85,6 +92,13 @@
       "source": "Yahoo Finance",
       "published_at_utc": "2026-11-28T13:24:22+00:00",
       "topic": "Macroeconomy"
+    },
+    {
+      "title": "Dette : l'agence S&P Global menace de dégrader encore la note de la France, entrée en récession technique",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNYTQyWVQ1MU9tbWE1MG1hQ3Q5ejJjNFB4TWk5NkxjVzVQa20zd21Sdk81ZXZha00tb3o2Q2ZaeWNwRGxTY242bTJJRUpaZzJkVHFaeDNHWF9uNkJCRTBLeTUyZmxwLXg5SlFsaVhiaU5NZU1lUmk2TUY4dDJKMVpxNGFhU2g5QS0zMXNvdHlxRjJocGpFak52M2RoZ3ptMlRHQUZzMWN3VjdzdVNQR2RIYnlJSndOcUtYNFNKdmowWDVYSzFpNFBFWk9YUzJMOW1ucWxZVHI5N2kteTY4ajQxZlRUM2MzN2FEaUFkU1lqYjNkcmVEQXY5YjhLZ1RHRG81ZWIzS1dfVmt1bURKeW1F?oc=5",
+      "source": "L'Express",
+      "published_at_utc": "2026-11-28T08:24:09+00:00",
+      "topic": "Fiscal policy"
     },
     {
       "title": "Dette publique : S&P maintient la note de la France à A+, mais abaisse la perspective à « négative",
