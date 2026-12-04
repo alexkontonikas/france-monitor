@@ -1,7 +1,14 @@
 {
-  "checked_at_utc": "2026-12-03T15:08:22+00:00",
+  "checked_at_utc": "2026-12-04T09:12:35+00:00",
   "source": "Google News RSS (English and French editions; approved publishers only)",
   "items": [
+    {
+      "title": "ÉDITORIAL. « Censurez-moi mais sans bloquer le budget » : le pari très risqué de Sébastien Lecornu pour éviter la crise financière",
+      "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNZURiQ3kxMER0elNuc3VyNEpibHFvQ0VXWGhGOHZkLTZ5V3dRS1VIZmF5QVpKU3JjNmh1cDNRS2ZJSWZJaVpTbmRuazZLaHp3dVNvVEhCcnZmT2x6Nmw4cTJJWWkzN3phcEFUdVdXNzJ0UllRWWh1SXhBemNmM0NGem5MQ2ZCZ3EwSzE4RFdJeXdINTZ6VUwyMXdUYUFJMjA5WnRyR2dtS1JMMmEzXzFKU05mNFdkRnRHQ1RSMEY0UUxETlFvWjBfQl9mNWhQa205U1g1cnEzeUo4MEZUWGFpN1paeWJ6QjlZR2hoT2hqUVBudzR0SE5Sb2tFczcxRVdNVHBmbEdpSm5UcVRvd01lSnpCZkhYZklBTUtQbUpVcGhxNFVSU2FiUzlGZG43czNITEE?oc=5",
+      "source": "Ouest-France",
+      "published_at_utc": "2026-12-04T05:45:40+00:00",
+      "topic": "Fiscal policy"
+    },
     {
       "title": "Budget 2027 : 49.3, ordonnances, loi spéciale… Quelle serait l’option préférable pour Sébastien Lecornu ?",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPU1Jpb3JzZjZfckU0MEI5R3d6czFROWVRWVhRUTRxUC1RN2dZNWpvckdVOXY4WldQNHhHQWpkSDdFNTVpVnRyNlhKTnR3cjl4dTU0OG5sU2RfVXpWd3o3aThzTXJiTGNPVlRQb2dMZDZXT25qMVdvcFpqbWdoSGlJNVg0ZzZmOFpfaXBndkJpMEtvem00ajhGZjB6T0lFeWE3ZGFVY19JVk1sVXp0YzVmQlBMS3NTVVJ3M3lpTWZmR0d1T1hFbi1FVUdvblZMckx5dE5tejBVS3ZKMy14U0E?oc=5",
@@ -17,11 +24,25 @@
       "topic": "Fiscal policy"
     },
     {
+      "title": "Budget 2027 : Sébastien Lecornu n'exclut pas le recours au 49.3 ou aux ordonnances",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcG9EWFJ5Z3hFajI0dTRVWEZlRGpKT0kwYS1iTG9iSlFETkxEOWoyUXFoMjI5bENQRG5nY1JBbnhONV9YcGVRNEs1NnEtUVI5ZW84MVVtVXlWRXlYVEpuUzhnRm5mWC1fZVUzQmdLelhiUHcxRFcwUXZzVXdDOUlkLXRTVlZ1UUU3cmhadzRMejlUWFVhOXl2OVFuazdybnhEMWJUXzdtckNhUW9PRjZTVlVFdmVZcjhXMTBOd0p5cEFrR3NWSU9fSEYzam52Zkg1?oc=5",
+      "source": "Franceinfo",
+      "published_at_utc": "2026-12-02T10:14:05+00:00",
+      "topic": "Fiscal policy"
+    },
+    {
       "title": "Budget 2027 : face à l’impasse, Sébastien Lecornu se dit désormais prêt à passer en force et risquer une censure avant la présidentielle",
       "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxOZ0ktM2w3Y1g5YmE1c2ZvZFpIclNLa3lVNnBzeFg3QjdHSXpQeFZKZXB5dHRYNVFnZVBIUzZKQ3VkelZJZk9nRUxOSFI3QmZkNWlGZTZrX1AzbHd5VzJlSUtRVFB6cGYzWDNqNHdaRTdKXzE5amRzZVp3OUhDbFRwQm1kWEs1REVWcGlfYnBlMUxzMlpIVmwydWxldU1vN2xMOUwzbVkyNmVuaUx3VDBSRkE1ZGRnWU9GeDVKdzV2OU5laEtpUXhvb2xVUy1CcHdNY2gtZVhWSk1EZU5EQ2VXMjR1ZkMzMDlPWTFWcnRxR1J0SDNvLXlRRXE4SnBkczE3emV4dWNVcFdrbU1DVmFidl9UOUhQU1VQR25sQlRzeGdsLW01NUZwZkpONXhsbUl0U3RtT3pvQWh2Zk9zSUVsSldDWGFNNmxaLUZkU2s5cVlEYlU?oc=5",
       "source": "Ouest-France",
       "published_at_utc": "2026-12-02T09:06:48+00:00",
       "topic": "Fiscal policy"
+    },
+    {
+      "title": "France’s Lecornu Expects 2027 Growth to Be Below 1% Forecast",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbFBMQWFEWFhSeFl2c21uZ0czX2w3ZVRuWS11emEtTnpzMEZMUTJPbmstR0VqTzFxSmJucV90V2JZejVwSE5PdmRMd3FXTWo5R0lmcFp1Z2hxZU55TlREQjBWdXNfWkI1WUl6azBHajZmWFZDZDNybGo2SEs1cEpzTXBkRmVZN1hqX0VNR3Z1Z1FZZXZRREFVbmQtY3R4SDVEeEMyclZfV0ItYkFhaENF?oc=5",
+      "source": "Bloomberg",
+      "published_at_utc": "2026-12-02T08:29:25+00:00",
+      "topic": "Macroeconomy"
     },
     {
       "title": "Eurozone bond spreads hold steady as French risk premium hits seven-week low",
@@ -59,123 +80,18 @@
       "topic": "Fiscal policy"
     },
     {
+      "title": "France's credit outlook cut to negative by S&P, economy minister calls it 'warning'",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQjNScnEtc3o3ZGNYdXJhLUpWMHM4Wl9SYVlDUXFYWVRvbUhySTFGMVhpaWdmZTBpQ1RaYjE5NHg5MXdVa1FHZjZUZHpHSVgyNzVDaXExeTFLWVNzN1lpWmplMHlDQ3pBSmdxYW91SHJlZkZxa3NaYjRndU0yOG5DTlVNQUNzUVg1U1F0SHhra1c5N1lWVWstTDRhSmFHcnJralE?oc=5",
+      "source": "Yahoo Finance",
+      "published_at_utc": "2026-11-28T13:24:22+00:00",
+      "topic": "Macroeconomy"
+    },
+    {
       "title": "Dette publique : S&P maintient la note de la France à A+, mais abaisse la perspective à « négative",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUmdtTVBfelFKYmhxWXFrUWVPRGwzbDlSVVFUVjRvWGVMS1hoblB2cjN6RlVENXljWEY5ZDJzQ1dqMXU2RnF1bmFCelg2QnR3SjBGWWlaWHNEaWk0RDJJR0JmaUZ6Sl9pMmM4S3pkc2pVZnRLMmd6XzQ0bjhseUllM2FFdXllbUdtTWRrSVotM3otZmdubDlHWEo1N2RER2oxcm9MdUQtS3JCUjVhUXpkaVYtMlNTRW0tVFlPaGl6dFZveGc?oc=5",
       "source": "l'Opinion",
       "published_at_utc": "2026-11-28T07:41:47+00:00",
       "topic": "Fiscal policy"
-    },
-    {
-      "title": "France falls into recession as it struggles to contain deficit",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSXN5cVB0NUQ2S25ScnJ0dkxqUlVVQ3hEUGJHeU53cHdtOXl3ckRLX3hYUHRVaEZCclpsZHhrdzQtRnI4X0RJRTYyd3FjajN2NWhZX3lWbktabG9mVUJIa3NQc1F2azY1Y1ZxaFBFNzBCT1p3cHZwVjdObWcyS2pwS0pFaHBFdXR6cjR3X2tqb20xZmRzNlluamJhVTlJUkVWb0c5Sg?oc=5",
-      "source": "The Independent",
-      "published_at_utc": "2026-11-27T23:11:00+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "S&P cuts France's credit outlook to negative as debt pressures grow",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdW5wUnZ0b3ZIWFJsejhQZmxveFFSTmNsZl8ycW1FN0hTX29sekxacGZ1WVU2dG8wRmZ1eUpIdTNJa0xoZWphMmxyVDluRlNTV0o5TE1sd0hoTVFfTDh5Tm8xVzJEYnhqbFplRWtmcWlpc1phWWJQM0syd2ZRMVRHd0VCY2JnM1daZEVHc0VlcDZnbEIwUTNlU1Z3?oc=5",
-      "source": "Yahoo Finance",
-      "published_at_utc": "2026-11-27T22:48:50+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "S&P cuts France outlook to negative on budget, politics",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSHlHVU5tTTJaQ21PUzY4S1VubHVSYk5rMy1rRFJYbWpKTUNLR0ljaGNMTklRLTVGSC1YN3FLeV9BNFRVbmMzM25jckV0MHJ0ME5GMGxheEwtS2lNWWVTc1lGdkloLURKc2FxWEkwZ3plS0ZFV2hqR09DNEpmeGp0QV85alE0c0xINHV1bTZSUko1UklHZk5DYUtsWmptekpxN3JjakVWeFItNjhMYllSMF96QWVzOU1LeW5JcnNNNkhiYXhpSUE?oc=5",
-      "source": "Reuters",
-      "published_at_utc": "2026-11-27T22:46:09+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "Dette publique : S&P maintient la note de la France à A+, mais l'assortit d'une perspective négative",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQcmVQUXU4Mnl4QkhLSmJfZFhXQkVZZHY1WlFsMy1CeVNSM0ZSeGMzTzA0bnlWMTQ5clo4ZHhESG9IVkluZEFna1NiWDVRUzhVTkF2d2tfTUhNMjlEMVZjN0NKbnBUYmNMNkQ4T0VNVHZWOEVDUDlTQkRuaFcxT2VpeHZiamVsdzVrQjZwNHc2WjVWYzFnVkM3SUhrcUNUeFdaS1Z2bU01VnpkQ2dqWDVBN0E2OXZfdWhCNTJZci1Kam9LMWtaNEF2eWxZdXF0VmxIU3oyUjdPVWdQSGNfMTdJenNseWNPVzdNUEE?oc=5",
-      "source": "Les Echos",
-      "published_at_utc": "2026-11-27T22:03:47+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "Dette : S&P maintient la note de la France, mais menace de la dégrader",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPN3RmOS1TeFNLMmM2VlctUS1Zdy1xb3B3WExZQ2VkVmozcTBMbWhUeE5mOVFSYTNzbGxoNHFKd1JTUVBVcFJUVFZxczR0d01UQklZMzhtRnFhcGJMTEdBUmVEdDVnUjNBaE9UNnZ2eG55OTNCalNtSVdPakxua0xubW1sYmU3UDJjQkRSR215Umt0WVRLblZ2TWVqQzduSUxrSGhtZGk5TDlHR3ZZWFA4cjFWYS1EejFxSS1GYkVqLTl6QWc?oc=5",
-      "source": "France 24",
-      "published_at_utc": "2026-11-27T22:01:26+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "Dette : l’agence S & P ouvre la porte à une prochaine dégradation de la note de la France",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeEJLRHpJTmRFYUNGUF90WUpPOWpFRVRhbHQwWWpfcDNIdndDX3VNYTdaOG1KMmlVTHdjbzhvRWRhRURndnl3YmRyaW1YMlJnOTNyc3UzYWVTV01peUttQkkyS3E5WXpPTkE5OUVMRWxwM2l4dWM2NDlUMjN3N0YwcGJDcVBzRnpSZnY2NUV4a2JRN01iUGRhOFMxMmtuYUNQYjFEUGdfTXVXTTZveHRaWTlrbnI1LXdseGhOWEFhbU1tbWw5QW0zRHVOb1FTS215UGJaZlB6VQ?oc=5",
-      "source": "Sud Ouest",
-      "published_at_utc": "2026-11-27T21:45:24+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "Dette publique : Standard & Poor’s maintient la note de la France mais ouvre la porte à une prochaine dégradation",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNV0hISFNobnM0UTNhU2xZMUdKSkZhT1NsbHZWLWx6bUpnQ0hjZk0zdXRPVHFrUjI3M0hlVDRUMkVtVC1ncUhoX2cxT3g5SUxvSmpZbjA2MFRid0M0RklveEFOSXlpZzY2TF9QeXlhR2JMTmtacDBDNTRqQjlUejl0WTNOMEx5ZkplVUt4TE0xWGM3b3MyeUFfcVBiaHV3TEJpOXpTWWItUVZlcEphOGlwZ0RZb2VHV0cydzRkSWlORHVfZUJteEhHMnZESEpyUzhfSzVmRXhoTm9CbnBOS0duck81Z1NIU0tVdHJ0czc4dkdVRmtVYUxqc1NIWGhNYnBpb0wteGdwNnd6UEtzNm1EeDhJSlFoZw?oc=5",
-      "source": "Le Parisien",
-      "published_at_utc": "2026-11-27T21:24:33+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "Dette : S&P abaisse la perspective de la note de la France, la récession inquiète",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMF9zMmNvSHlxb1hjZ21uTHNIa0xYeFAwRHpWWVhta085M29OVVIwZlhLTW1kMnFCeW5pelZZNXBtdEhLLXpCaHhZYmx4QU1LZE5qZVNQMGpfb1pBSV81LWkxam8xN1dkanRmVE9LRnN4cW9VMGlsNmpIUHd6VE96VDQ4dzE4V2tDNWdMZFVWeTJLU0txWXJmREI0TVZndlRYNEFkNjhGeDl0elhKb1UxZC15RkRROWw2YWhYcEFZbWhoQQ?oc=5",
-      "source": "La Tribune",
-      "published_at_utc": "2026-11-27T21:24:11+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "Dette : l’agence Standard & Poor’s maintient la note de la France A + mais abaisse sa perspective à « négative »",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQZjNsQkdUcDlNU0paLUFmZnR0M2QxRVd6SnRZZEdZTnl5bmE2cE8xQlBwLVF5S2xxSE8zT1pUcGI1Q0FJcHdYQ1BLd1dGRksyRGhiWkpIbGJWOW1UNDBIdHkyT3VHalhjMlR3cFJNNncwck5rODdZaVNLRmFsdUd5czZYRkhENl8wZDJGQ0JQZGNoQ0dVc2pkSzJVb2stM24wN0VwbnZnTW1aTlNLLWpPWWVkTzRTXzdJWE41endCOXBwS1lENmtrWmdUanV2cEZGSGxqVGo3OHlQNUxiVkl3d0tyOGVDa283MUs4VzNiWE50TEdaYS0tdkhVZEoxNk1GVUdqdw?oc=5",
-      "source": "Ouest-France",
-      "published_at_utc": "2026-11-27T21:23:27+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "Dette : Standard & Poor’s abaisse la perspective de la note française à «négative»",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSlR3SXFoc1VzTFZsQ09wWUpUZTRWWHUxdjQzcTBmbDJqa1JmS25VaFAzZ1VsX0xLc2p1OVo2dW9DeGV6bU5adVpaWmxBbnRPQ1lVRktxX3JWOFRodnh6bDhsTlVlTV9SYUszcHpXN3kxTkdjbFZCRHhtZEw2LWZFald0ZG1OU2laNDZEWFhZNU8wSkdEV21tSU9JVDRBb2lGWE11T3c0SFUxSi1adE1fQ0hGcm1KOWtPWG8yZm5B?oc=5",
-      "source": "Le Figaro",
-      "published_at_utc": "2026-11-27T21:17:15+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "La question du jour. Le Premier ministre Sébastien Lecornu doit-il utiliser le fameux article 49.3 pour faire adopter le budget pour 2027 ?",
-      "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxQN0lDLXFDeEJsWUJYNlNHOFZ2RVFGRVlaZ3RqaW5kX1lqRG1nclhrb3RqWm5hRXQyMzEzTmxod0NZOW51N2YxaHVDZHBlb19ZLUU0Y294aTdSSzlXdHY3a3NKMmZZTGxsYnBEUmM5MV9TX0VYZlFXdFVIR2dkSEpvUW1QTk8teWdsV1hGZi1ydUpidVhIb3BNWnNzaDZXNVU4S1BCWnd3ZU5BRGZPdlFNMXdMYm1DVlhSVEdyTWRxR0xjaVlYY0NBcTZtOFUtRkJUNFU2RHZGWENud2xxX29KTWh3ZnViSmRXeWhSZDM3OER6ZERodW5LWXVmZmhaNXVQNW9GZEJ6VGZlZ2NhTExqaGF2dkg5VkxfTkR5MmxhejZHWUZYeE1fak8zSUZiVVI4cV9lU29ERzhpNm15TVEzQlpUOTdsNEhsMXFIYjlDY25NZjZhZXdn?oc=5",
-      "source": "Ouest-France",
-      "published_at_utc": "2026-11-27T15:52:01+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "France in technical recession after quarterly revisions",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTER0b3otWTRCSmNQXzlVUXVMamtxeGxHV3BMQkVoRnBLTkhsYnFIdXdySXRYNUR4RWxBVU82Mk5oVDl1U2lNaTJ3U3FaVnpLUFM2UDZvSU92VERNcVBaOUtpVVpkek9vTFhZWG52TUQxUDNFVWs1UVZJQVpuM05SOGFQN29nblhlb19NeW9KYVM5OWlDV3NycXJkTG9Zc3d1Zm92VGNLaWlCN2It?oc=5",
-      "source": "Reuters",
-      "published_at_utc": "2026-11-27T11:50:26+00:00",
-      "topic": "Fiscal politics"
-    },
-    {
-      "title": "Le PIB recule au troisième trimestre, la France entre en récession",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeWoyMjZETmRQdzhHZWFfX1QwMFNzS1dmT29DMlVvR0VGb3ZtZEJyRDM4Vms2a0MzUkVUT2VOUFlLbW1Iel9zendBZXl6OTgxTGtLXzh6cFhsTzZnc3NUOWtCY3E5UjYzWGg3NDJKd190dENnbV9DWGw3ZmNGZ2xFTmNaNjNqSGpNdlZsSVhHcWFnTFQzOEY1S003STZObVVBTF9VbmVIdGZmSWc5VG0xQg?oc=5",
-      "source": "20 Minutes",
-      "published_at_utc": "2026-11-27T11:29:00+00:00",
-      "topic": "Macroeconomy"
-    },
-    {
-      "title": "Macron champion de la dette ? Ce que disent les économistes",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWFhmakpkeDZScjA2OHhLbm1DSnZQRElNOC1yWmc1cjZ5TDI1em9uc19EX2d3WXRMdmhaOVBfbWZicnVxak1nSTJHcGR3Y2ZFVFlKcVRaZjFlSE9ZZ0lWWFNUVlpLQlZuWlIzXzFHeTVvYm5HNldDZ3RnZkgtV1NsbWNOYWptV2hMRENtYlR4dkFfZk96Q204NDcxQVNIQS05NXRCeXMyLTBSb1BDZHY2SmlXU0Iwdw?oc=5",
-      "source": "France 24",
-      "published_at_utc": "2026-11-27T10:29:30+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "France's inflation slows to 2.9% in November as energy prices fall",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS2hqaHlidXYxX1FLaWVmR3pGbHo0U2RpcUR4N19RUkgyanNPdkVlTDRiN2hwdVZmb0s1czZmZUI1TFlydm1MWXZUVElLdEVXUHE3a2twOW1yZTFDTlhsYURKc0RYTmM1bHZrMmF6N2hSdW9lcVVyd2VfY2VpTUoxMlMyZVpvN1Fpbmc2UzNpRF9MWGZBeGZ6MWtkWWlnUFQz?oc=5",
-      "source": "Euronews",
-      "published_at_utc": "2026-11-27T09:24:57+00:00",
-      "topic": "Macroeconomy"
-    },
-    {
-      "title": "La France en récession : visualisez l’évolution de la croissance ces dernières années",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOW9oZC05TTlwQ3F6d2w1Zk5fQjFuOFB1d0RrdllXckZ1WURtWGVIOHIwdjQ1ZjBPdE9QZmF2UV8zN1VoNmpibVhGazdjN2N6OG5NNU5xZG5sT0RHQklVSmcyeTNWeFNhNVdmWmw1TGhTbHBjZVFmOGRrMW00eHUtNlhQT2tuSG1QRHRFb0VfRW4?oc=5",
-      "source": "Le Figaro",
-      "published_at_utc": "2026-11-27T08:31:00+00:00",
-      "topic": "Macroeconomy"
     }
   ]
 }
