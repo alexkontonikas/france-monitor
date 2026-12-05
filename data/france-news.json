@@ -1,7 +1,21 @@
 {
-  "checked_at_utc": "2026-12-04T20:59:45+00:00",
+  "checked_at_utc": "2026-12-05T02:56:43+00:00",
   "source": "Google News RSS (English and French editions; approved publishers only)",
   "items": [
+    {
+      "title": "La France peut-elle vraiment ramener son déficit à 5 % ? L’OCDE n’y croit pas pour 2027 (ni même pour 2028)",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZmlJVGFzeGR6V3g1NUdGclJGQndiaEktazVmbXJQOXQtUThUbzBUMEdQZ3l5Nl9LVmZFWDFGZUVtRDJNUjZJU3FsMWZmcHdFMlV6a1hmN0xaTDJXS3FvUklwdGRZYmNJLWNYQnhkTHZpVXpVUUJHMmNXcnBmUl9peGFhbUxISWxDOUhZNXVQLTdVdU1NMDg3YWgxMGV2dS1aa1dHOXRFaEZMVnk0WUhaNHFWVE11X2JLeW9LWXlORkFmWGFFTVhGSDFrOGdZLVlFOS1ELTkzTks?oc=5",
+      "source": "Challenges",
+      "published_at_utc": "2026-12-04T12:41:00+00:00",
+      "topic": "Fiscal policy"
+    },
+    {
+      "title": "Croissance, chômage, dette : le tableau noir de l’économie française dressé par l’OCDE",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR1pacGpXclhYaEp4Z0NlWDdxSTdweHVQUXA3MFpOZnlKeHF2cEVYNkNFY3Fzb0dSVjFuaGFYallpNTdyajNjRW85dElXSnR1VXB2ckxXeDVrZE1CamJaQjFnVjYySGdNQmRCTUxsbzFHQjNoaDNXSWEyVGtqVGdGYVJoR2tUYmRJcGhYQjk0bUo2R3NNamF3VEpEaFFCc2FyTHdod3VsSUtMVFluOGdFY0VfQQ?oc=5",
+      "source": "l'Opinion",
+      "published_at_utc": "2026-12-04T11:51:09+00:00",
+      "topic": "Fiscal policy"
+    },
     {
       "title": "France to Miss Deficit and Growth Targets, OECD Says",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQN2ZHdE1GbHZhekJZWnZzSGRxbTdsRVc3ZmhDWHNYQ1lZVC1Ga0hHbnBwaHpsc1NHaHhDbzNKek1mUVAxcGhSRXZSQVBiNnpvalgwaG9FWmgxR05Wdm9ub0FGZGdyMU1xa1FnMktVYWJHbHlMTUYzNENzWW5uX2g4OUtkWDd3NXFTMEttdDYtV0Z4Q3BDOF9POElzQUpOMnBS?oc=5",
@@ -64,48 +78,6 @@
       "source": "Les Echos",
       "published_at_utc": "2026-11-30T16:00:52+00:00",
       "topic": "Macroeconomy"
-    },
-    {
-      "title": "S&P turns negative on France’s credit outlook as budget pressures mount",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUjR5THJQdzNuSExwUE9LSG9qdXNhcDYwZE5ncVNhdDROU1h6M3JhV0YtV2JhZ1BXTEl3UFpSTWFDcWd1X2dDVXhEN0RpNGJhSFhUZnprVW1jVFNDUGJ3bGIwdEtxODZrLUV3bWVhRF9iaGh1THcwY0ZGSXcxbXY2MnBSa0lWWFNJc2JzaTFmM2gwN183THNxYTI5WVlEa1pHSzVELXNMcHRJT253MjFMeDJvOTNQQlRSbXdDNXZ3?oc=5",
-      "source": "Investing.com",
-      "published_at_utc": "2026-11-28T17:24:11+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "Une note de la dette maintenue pour la France, mais une perspective « négative » : cinq questions sur le rôle des agences de notation",
-      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNWnNNZXlWUXVuRkxNRFp2UzBNczlGdEdNa2lreTlOU2tUbzhGMVQwSzNiUHlLal9zY19uU3I5UGJ1NFdjWGZodFRxajZHUTBkWVptdFliNWV0NEljVkxhQVFNSVMwQXVla29hd2lFcUlhNnExSDBWMEQyM2hmUk4wSUo0ZkUzMGphTGxnZ1dMamQ1Mml3bXoweEdEaXNkNGh3RWZrUl9iV3ZZSnpBNTZjSUc2YXZQaTFQQTliQzFVRGFJR01RNG9mYkh3ZXYyNkxKaGFWcUtvdG5zZnQ1MHdTMEpfWUtaRHZ6REZWcGRqWFN3bEFhU0FSTGd1aENBV3NtcVdsbjNtN3p5SHVfM192anNXUGFUbDJyOURiejFHRFktU0hTZWlWS2JB?oc=5",
-      "source": "Ouest-France",
-      "published_at_utc": "2026-11-28T15:51:30+00:00",
-      "topic": "Bond markets"
-    },
-    {
-      "title": "Sur les marchés, la dette française reprend son souffle",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYS1ZR3ZxZDgwbFBsNzRqRjBOWDI2RmpKbHBaTzV0Sm5WT2FpbWpHajRjX3p5YXgxRjd0MFNaLXAzS1Q0SHZoRWdfS0FyR2xITDJ1TEtSYW1malR4SndkYUZHdG9PQnJJUzlMNURfc08wOXZPc3JNSnZkekZGOWk5Z1h4MUtzZ0VZc0pZWGh0NklVNVdlaldzdzgzcktQNndENjEya0xhVGt4UEJfRkZhaXdLbU9ELXN2?oc=5",
-      "source": "Les Echos",
-      "published_at_utc": "2026-11-28T14:00:09+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "France's credit outlook cut to negative by S&P, economy minister calls it 'warning'",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQjNScnEtc3o3ZGNYdXJhLUpWMHM4Wl9SYVlDUXFYWVRvbUhySTFGMVhpaWdmZTBpQ1RaYjE5NHg5MXdVa1FHZjZUZHpHSVgyNzVDaXExeTFLWVNzN1lpWmplMHlDQ3pBSmdxYW91SHJlZkZxa3NaYjRndU0yOG5DTlVNQUNzUVg1U1F0SHhra1c5N1lWVWstTDRhSmFHcnJralE?oc=5",
-      "source": "Yahoo Finance",
-      "published_at_utc": "2026-11-28T13:24:22+00:00",
-      "topic": "Macroeconomy"
-    },
-    {
-      "title": "Dette : l'agence S&P Global menace de dégrader encore la note de la France, entrée en récession technique",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNYTQyWVQ1MU9tbWE1MG1hQ3Q5ejJjNFB4TWk5NkxjVzVQa20zd21Sdk81ZXZha00tb3o2Q2ZaeWNwRGxTY242bTJJRUpaZzJkVHFaeDNHWF9uNkJCRTBLeTUyZmxwLXg5SlFsaVhiaU5NZU1lUmk2TUY4dDJKMVpxNGFhU2g5QS0zMXNvdHlxRjJocGpFak52M2RoZ3ptMlRHQUZzMWN3VjdzdVNQR2RIYnlJSndOcUtYNFNKdmowWDVYSzFpNFBFWk9YUzJMOW1ucWxZVHI5N2kteTY4ajQxZlRUM2MzN2FEaUFkU1lqYjNkcmVEQXY5YjhLZ1RHRG81ZWIzS1dfVmt1bURKeW1F?oc=5",
-      "source": "L'Express",
-      "published_at_utc": "2026-11-28T08:24:09+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "Dette publique : S&P maintient la note de la France à A+, mais abaisse la perspective à « négative",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUmdtTVBfelFKYmhxWXFrUWVPRGwzbDlSVVFUVjRvWGVMS1hoblB2cjN6RlVENXljWEY5ZDJzQ1dqMXU2RnF1bmFCelg2QnR3SjBGWWlaWHNEaWk0RDJJR0JmaUZ6Sl9pMmM4S3pkc2pVZnRLMmd6XzQ0bjhseUllM2FFdXllbUdtTWRrSVotM3otZmdubDlHWEo1N2RER2oxcm9MdUQtS3JCUjVhUXpkaVYtMlNTRW0tVFlPaGl6dFZveGc?oc=5",
-      "source": "l'Opinion",
-      "published_at_utc": "2026-11-28T07:41:47+00:00",
-      "topic": "Fiscal policy"
     }
   ]
 }
