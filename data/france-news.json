@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-05T23:19:02+00:00",
+  "checked_at_utc": "2026-12-06T16:27:55+00:00",
   "source": "Google News RSS (English and French editions; approved publishers only)",
   "items": [
     {
@@ -18,9 +18,16 @@
     },
     {
       "title": "France to Miss Deficit and Growth Targets, OECD Says",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQN2ZHdE1GbHZhekJZWnZzSGRxbTdsRVc3ZmhDWHNYQ1lZVC1Ga0hHbnBwaHpsc1NHaHhDbzNKek1mUVAxcGhSRXZSQVBiNnpvalgwaG9FWmgxR05Wdm9ub0FGZGdyMU1xa1FnMktVYWJHbHlMTUYzNENzWW5uX2g4OUtkWDd3NXFTMEttdDYtV0Z4Q3BDOF9POElzQUpOMnBS?oc=5",
-      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY1ZkaHVnTzljSFcwdjlrd2JHaEJWRDFlNTRpNE9uNDMwbTFLOFduMWlaZ2RoWk93ekJIVmFFRjRlQV9EaUVYNUctRlRQdjQ2eFQ1SjA4Q3l2YXNGTkxrVHJJdC12Z3hXVnZkTUx4YndWajYwcE9qQm0zQVA3NnlCVlRPZlgzRkloTXIzYlh3OVMyd3c1dXdVa2txTG1uNVZSRVQ5emFTbWxNSWNyelB1RQ?oc=5",
+      "source": "Bloomberg",
       "published_at_utc": "2026-12-04T10:52:14+00:00",
+      "topic": "Fiscal policy"
+    },
+    {
+      "title": "France's debt risk premium set for sharp weekly decline on improving sentiment",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZnprRDRRUW9DR0hiVngwRGFBQm5pUWNJUER5TFFBTzEwaXRZWGJaZDdtZGFSRVBpTHF3TnRnX3JOMjhraEpGUHZYX3VLcVpOMFJoZ0NxRk5vZjdtaWF6N1R3NHF3c203MkQ2b19VV1IwSWJPZ3VJekZQeVgyTHFFaDFrM3FZLXdIUjktOW1aQ2ZMTEFBNThnSDl3YjlnZ0F2OTJQc0loeThnejQ0ZXJRSFRVV2tsUFAySHp3TVUtTWZHRmUtUElIcU4zNm16d1pkY1FDODR6YUtQRVVlNWZKTFd3cXl1NVJ6Z0HSAe8BQVVfeXFMTkZ2Rkk2RHhQanVJbU8zd3I3ZDR3enhSNWtvQUhQTEJ0a1RPdmEtZWRPazJ5cnJFb0pKSmdwM0t0dE5nUFFMY3pqU3hlSDlYdi01ZWp6Q0N2SkYwUENOdnh5ekV6NjdpbDFTc0w4Ul9NQ0Ryb1hJdnFvRlFRRm8xYWRHSWdNZ0JTYXZONXhIMFp0Z0lSaVpBWFNDOUtkVDVuZTdITEo5QlRYM1RNRUJqdlJ1M0JIOE10Ty1NOWJJUmdTNmppZWZubDVFLVNvMXlmaTdicXA3WWdVUnZhMTQ0UTVOWjFVd08xcjdLaWlwNVE?oc=5",
+      "source": "The Economic Times",
+      "published_at_utc": "2026-12-04T10:47:56+00:00",
       "topic": "Fiscal policy"
     },
     {
@@ -71,6 +78,13 @@
       "source": "The Economic Times",
       "published_at_utc": "2026-12-01T10:01:00+00:00",
       "topic": "Bond markets"
+    },
+    {
+      "title": "Eurogroup Chief Is Confident France Will Pass 2027 Budget",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOc2FNemdFc1J1NjhLZk54ZXhGMTlOVU5TUkpEOTBJSDJoNHhVQi1aNldpM085YzZKTzdLRGd4QkZaOW1kVFNqMUlyM3BOYkh2SjN1c2NGSGczczl6ZkNjbUp1NnlGOXNvU1E4azRocmFranFiRGMxNEx4eXA1S2RhQ1AyODZFTjF6U3ZqX25rSGxQcU1WR0hmQVg0WHB3RmczYW9aUA?oc=5",
+      "source": "Yahoo Finance",
+      "published_at_utc": "2026-12-01T08:01:51+00:00",
+      "topic": "Fiscal policy"
     },
     {
       "title": "« Le pari d'un redressement des comptes publics par l'emploi s'est révélé perdant » pour Emmanuel Macron",
