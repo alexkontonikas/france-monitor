@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-07T20:52:41+00:00",
+  "checked_at_utc": "2026-12-08T07:09:32+00:00",
   "source": "Google News RSS (English and French editions; approved publishers only)",
   "items": [
     {
@@ -21,6 +21,13 @@
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRlRMR25MeHdobHYyQ1Myc2lYQWxLY1NOUlE0R05rSk0wTzZZTk9VY3NpTzJCMzNwdUlJZDVIRzZLaE1lVTZUdVpHdURZc004cUdDdDhaN1BvaC1ncjIzdUpkZEVNTDFiYWE0VWJ1YzBGNmROZWVOOGYxdlZHdW5rcm43NEJpMUhHYXJINFg1R3pwRHU1aUswcVZsQkFKa21vakRMWm9GWFBPWUFOTFhUVVoyN3V3QTJQcU54Mko0MW82YjVMMDAxMEF6YUFfVWtHb3pkcQ?oc=5",
       "source": "L'Express",
       "published_at_utc": "2026-12-07T15:24:39+00:00",
+      "topic": "Fiscal policy"
+    },
+    {
+      "title": "France's Le Pen says a 'bad' 2027 budget is better than no budget",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRkJDMlVVdWc4ZnNuN243RXBjRXMxRnkzc2NzeXhFVnIyTVJVdHVQUmdUcS11UlE1dlJvRkl6ZUNoSkJ5bkFrbURuZExTbG56em1wTXRtVC00YTlueUNLVEVINjRFNTJhYXhRUWJtZV9zTzFrcG1jRlVHeng3aGZxUGZQdFZWTGluMVB5ZTZsTHE4U1lueWdQSWh3QlBCanpJeUVCMA?oc=5",
+      "source": "Reuters",
+      "published_at_utc": "2026-12-07T12:28:18+00:00",
       "topic": "Fiscal policy"
     },
     {
@@ -101,6 +108,13 @@
       "topic": "Fiscal policy"
     },
     {
+      "title": "French bonds rally as David Lisnard gains in presidential polls",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQ0loakNJMXJIaVlwZzJXZjBBUTh4WEtUWDFyTG9sVUg2WEhGNXBTNHZZTkNlUnFZMEtMbHYxWXlXTTlYOF81NjNwVUs4cDBoMEJYR2IyRDVBQjcycTAwY2thTFJ6X194LV9adTZSV0IwOFQwTVpDYzRFejZTTnVNczhYT2FwSjNGYXpINkJJMnpEV0Y3U2RsWkpCNVZsbDJiempiUGJ5LXhTTDBXd2tQMHd3?oc=5",
+      "source": "Euronews",
+      "published_at_utc": "2026-12-03T13:33:20+00:00",
+      "topic": "Bond markets"
+    },
+    {
       "title": "French Bond Rally Spurred by Lisnard Polls Draws Skepticism",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdXhPRVh5VTJZQ0FJT0c4c0VLMkNROGlyOEtXMzFIN1Q1cWU5UHdBWnB3MDBoWHFLYm1YRHpvVVgtTGpvTDRIUzQzbmxtQmRQOENlcWVXVW1oZGdvZl9DcDhkNTVSWEVlSS1aNGIyUWNWUmVoNWdIM19pOTNVaFoxZ2NpR3lHcjN0VFN3eG9mSERzQ0tta0lQMWpMNjVfYnQ5Xy1sQjUzblh4LWpLbHAw?oc=5",
       "source": "Bloomberg",
@@ -141,20 +155,6 @@
       "source": "Bloomberg",
       "published_at_utc": "2026-12-02T08:29:25+00:00",
       "topic": "Macroeconomy"
-    },
-    {
-      "title": "Eurozone bond spreads hold steady as French risk premium hits seven-week low",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNeUFZTTdYMmNZNDVJX1Y2YWtFbU5DVUpocm1DbWFEOTVSNFJYck9lbVhkQktVMWJCaFZQU1pMNTBOVlE4TUpDSG96S2V5SjVCeE5WWDgzR0F1djY0NFhJRjBGYXAwMWtqOFpjdmRWeEdWZ3F3eHU2R1lOX2ktSDVJdE1BSkRpdDItRG1jSWRfbDdpTUdNb0dLMGdXXzMtX0lsSVZzVUgwVGVXZ0V2SW55M1RSaDlENWVmdW5nOWs3OTNrNl8zR2pLUGZXV05SRGhCS2FnVUFuYlZUdnVxRFY5czJjN1FoaFd2UE9wb1NB0gHuAUFVX3lxTE15QVlNN1gyY1k0NUlfVjZha0VtTkNVSmhybUNtYUQ5NVI0UlhyT2VtWGRCS1UxYkJoVlBTWkw1ME5WUThNSkNIb3pLZXlKNUJ4TlZYODNHQXV2NjQ0WElGMEZhcDAxa2o4WmN2ZFZ4R1ZncXd4dTZHWU5faS1INUl0TUFKRGl0Mi1EbWNJZF9sN2lNR01vR0swZ1dfMy1fSWxJVnNVSDBUZVdnRXZJbnkzVFJoOUQ1ZWZ1bmc5azc5M2s2XzNHaktQZldXTlJEaEJLYWdVQW5iVlR2dXFEVjlzMmM3UWhoV3ZQT3BvU0E?oc=5",
-      "source": "The Economic Times",
-      "published_at_utc": "2026-12-01T10:01:00+00:00",
-      "topic": "Bond markets"
-    },
-    {
-      "title": "Eurogroup Chief Is Confident France Will Pass 2027 Budget",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMkVqekhRc2tvbzRnZlMwNXdWM0F5SlMxenhNNVV6OC1sOHZXbkRTeUp6a21IZkcyWFgyS3h4aGtvLUJNc19zbXJVOTNGZkRhelpfaC1uU0VCZkJXdnc0dzdaNG9ocWZLVXNON3Z3UUVGWHFrMW5lelA0eGZ6Y256RWVTTVNwTGZ6X19zNzBMSER5dFo2Rnd5REFsSVE0ZGRSRnJWTFE0OUdnWF8t?oc=5",
-      "source": "Bloomberg",
-      "published_at_utc": "2026-12-01T08:01:51+00:00",
-      "topic": "Fiscal policy"
     }
   ]
 }
