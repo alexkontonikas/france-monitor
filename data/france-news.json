@@ -1,11 +1,53 @@
 {
-  "checked_at_utc": "2026-12-08T07:09:32+00:00",
+  "checked_at_utc": "2026-12-08T19:37:24+00:00",
   "source": "Google News RSS (English and French editions; approved publishers only)",
   "items": [
     {
+      "title": "Budget 2027 : le Premier ministre Sébastien Lecornu recourt à l’article 49.3, les groupes LFI et PS déposent chacun une motion de censure",
+      "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxOaV9uNURtd2VKRVVWYWVhdldySFZSVFl3LVI4c2dkaHJldkJrSTI2TFg2MFZ3QUFnM0hRLVVoamhCZHZKNEFLOXdKaUw5bjFTTzJYSG9DbzliRmNoTkZxZ0pna0ZPM05Da3dtaFo0Mm82djZQT2ViTW03Yi04dlBNSndONlhYQ0ZHcy10WkRQZnc2Uk82N3VZU01ZYkZQTzZUVmR1dWktLXJXOUt2c21zQVdjanp5Z2xWaE9LYkw1eDFxSV9BbWJxVWUwOG1GRDJBcjR5S041eWVkUTBCNXNEQ3N0YV9FWUlSa21IS1gyMDhSb1ZxSTJ5RmhudVVveThOQzRnUnZNbW84RHk5UXRHajI4MldZSWNPSzdONmo1MzJlM29qWTAwTHFxekh0dzRDZmF3UXZMYnRWeGV0TW43dHQ3clBMbzZKdXJZNA?oc=5",
+      "source": "Ouest-France",
+      "published_at_utc": "2026-12-08T16:21:34+00:00",
+      "topic": "Fiscal policy"
+    },
+    {
+      "title": "Budget de la Sécu : Sébastien Lecornu déclenche le 49.3, le déficit 2027 revu en hausse",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVUZxMDA5SnhYRFpzOURPYno3X0VzdFUwdDlQSHpPcEN5SWI0ZllOdGFXNlFObUl5cnFmbmlnaUU0ZGhsVWZRZWxLTDFPV1NjMVRITzdtX25KNzhCREt2aFVLNkVySFdQczZFRmxQSW5zbDJvRnp3bEhwbzhpSmhGelh3WXdraFRSc1MxcDhDei1wZVB3R3huLVFEMl90WG9OTDB0alc0UUhyQnVMNlkwR1F6bU81UQ?oc=5",
+      "source": "Les Echos",
+      "published_at_utc": "2026-12-08T16:07:01+00:00",
+      "topic": "Fiscal policy"
+    },
+    {
+      "title": "« Nous évitons la France, comme tout le monde »﻿ : pourquoi la dette française est devenu le maillon faible sur les marchés mondiaux",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNU1dlazZoTEhPS2FBOUp0XzRIYnprank0YWJPMmljSGxxWks5SzBzV1RQTktXOWFQcW43TnFSb1c5MkZUZ2IyVnIzWWYwRlowSVhNcEZmdnh4ZmtHajlXXy1XRmk1MmxWb0g3QkxuTVNNUlRsTjQzZ29DWDNMNDdPM3c1Zl9lcjU0NmtLM2FGY0dWSjFhbU93Wk5tTnRoR0RtUFNtbnBqUHdQd1dHeXNSa0MwcklDeTFCNHhPZUVLbC1zWXBGVWhtZGlRc3VUZ2JMcGJoVWxTSC1BVFhIN2VzTlk4WWZqaTdSbU85ajdOWXItbGdRVU9KRVgzdDM1Y0xLb2pnS2hJNl8xMjRoeEFVX1hVWHNwaEpsVGZV?oc=5",
+      "source": "Les Echos",
+      "published_at_utc": "2026-12-08T16:06:51+00:00",
+      "topic": "Fiscal policy"
+    },
+    {
+      "title": "Budget de la Sécurité sociale : Sébastien Lecornu active le 49.3 une première fois",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNEdyZFBXcHV2VE9FNzJlMmlCalNtSGtGbE81TGFaSEU0Rko0QTRtOFM0bGZ2TEo1WG1ickVoNFVRMEtxWnFLSF9Ld1UxNzBhYzBhcHdfMXZnUVZjSDdJUDd3eEs3Ti1vWlZURDJlcXVVdTg2RkRQYWtYYVJ3blFBRlhJXzV2SDNrR3ZXUU1yWS1YTTVOQkl4SDVQaG1sVUhuWXFycGs5a0VxdmwxV0dqS3F2SUhYaElmTDdmVWVUcmdReDc0bEs4?oc=5",
+      "source": "Public Sénat",
+      "published_at_utc": "2026-12-08T15:58:21+00:00",
+      "topic": "Fiscal policy"
+    },
+    {
+      "title": "Budget 2027 : Sébastien Lecornu déclenche son premier 49.3 et engage la responsabilité du gouvernement",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMlB6cXk2bUFOYU5RX0hYWWozRmhBYk1idHZ4eUo5VG52dmZYT3BrV1hFZUlrWGR3WUtOSzZPRHh6RjVyRkpxbTJqRm03RUZaSUxVWE1Ba0JLR0ZfTzlCaWwzcjBiWlp6dm1mNWhaM3JYS2RDMEQzTHZjdE96VF9hUEJLRHdxdWp3T19JZDhqbzFpaV9BdFFHODZZdVdjM2RadjBxazZJQ0lEWVVJeGZRU2NhaEp0OEFxYjdZNWJpbFM5dkE1czRv?oc=5",
+      "source": "Libération",
+      "published_at_utc": "2026-12-08T15:45:16+00:00",
+      "topic": "Fiscal policy"
+    },
+    {
+      "title": "Budget de la sécu : Lecornu engage un 49.3, l'opposition de gauche dépose des motions de censure",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQV3hxS29SVFFlUTFCZl9BTkpHMElhVlgzYWlnNy03dTRoMlV6UVp4VkZBWmZaYzZtQUlJUDlCemc0MFFJekxMOHZRVE1sdVRPYXRIWTlIMGw2UnNoN3JaQ0dQYnNLXzhyZXFzSE9abnpNcFZHeG51U0tqZ2VRVWFSLWViLWJ6bDVYemlMdzZ3dmZpanNCcEtBRkFRRUZ6WTMzUjExcTVPMnFjeEVJWjdDSmpNQ2xvTWZBQk1F?oc=5",
+      "source": "France 24",
+      "published_at_utc": "2026-12-08T09:47:49+00:00",
+      "topic": "Fiscal policy"
+    },
+    {
       "title": "Le RN votera contre le budget mais \"ne fera pas le choix du désordre\" en cas de motion de censure, déclare Jordan Bardella au \"20 Heures\" de France 2",
       "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOel9ua3FXMnFwZUZsd1dxdWxZVm4xY1pVZlFjZno0LXI4ekhkYm5vSUJwWDJ1cm9YQ0cyVkZDWTQyYTF0bWI1OFB4eEZudU5iZC0taUUxNXNJcGZZVHI4bEwxNWpQMkhGdWRRMWZ0aXN3LXJSb1FDUGx4bkVidW9fNGRCZXdTWk81T1RQUV9PUEFhSlpOaDZoTTNqUE5sYzN5QllvMUV6aF9PZnVOVFV5NDQ5NW5KaTVmek8ySW9QY2ZOakw2RmoxY2dOSmU0ejl3cVVxSjI2REMtMUkyNjlycDFkVkRvdkkyNXNMeC1jZXI1Z1k3TGJYdGFlT2Uxd2pxcC1qR3VScGhlQUtMZDJ3ckJkNHNDc0dlT3lzLXJLQm1IbEhWMVE?oc=5",
-      "source": "franceinfo",
+      "source": "Franceinfo",
       "published_at_utc": "2026-12-07T20:12:57+00:00",
       "topic": "Fiscal policy"
     },
@@ -88,8 +130,8 @@
     },
     {
       "title": "France to Miss Deficit and Growth Targets, OECD Says",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY1ZkaHVnTzljSFcwdjlrd2JHaEJWRDFlNTRpNE9uNDMwbTFLOFduMWlaZ2RoWk93ekJIVmFFRjRlQV9EaUVYNUctRlRQdjQ2eFQ1SjA4Q3l2YXNGTkxrVHJJdC12Z3hXVnZkTUx4YndWajYwcE9qQm0zQVA3NnlCVlRPZlgzRkloTXIzYlh3OVMyd3c1dXdVa2txTG1uNVZSRVQ5emFTbWxNSWNyelB1RQ?oc=5",
-      "source": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQN2ZHdE1GbHZhekJZWnZzSGRxbTdsRVc3ZmhDWHNYQ1lZVC1Ga0hHbnBwaHpsc1NHaHhDbzNKek1mUVAxcGhSRXZSQVBiNnpvalgwaG9FWmgxR05Wdm9ub0FGZGdyMU1xa1FnMktVYWJHbHlMTUYzNENzWW5uX2g4OUtkWDd3NXFTMEttdDYtV0Z4Q3BDOF9POElzQUpOMnBS?oc=5",
+      "source": "Yahoo Finance",
       "published_at_utc": "2026-12-04T10:52:14+00:00",
       "topic": "Fiscal policy"
     },
@@ -134,27 +176,6 @@
       "source": "Reuters",
       "published_at_utc": "2026-12-02T12:49:43+00:00",
       "topic": "Fiscal policy"
-    },
-    {
-      "title": "Budget 2027 : Sébastien Lecornu n'exclut pas le recours au 49.3 ou aux ordonnances",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcG9EWFJ5Z3hFajI0dTRVWEZlRGpKT0kwYS1iTG9iSlFETkxEOWoyUXFoMjI5bENQRG5nY1JBbnhONV9YcGVRNEs1NnEtUVI5ZW84MVVtVXlWRXlYVEpuUzhnRm5mWC1fZVUzQmdLelhiUHcxRFcwUXZzVXdDOUlkLXRTVlZ1UUU3cmhadzRMejlUWFVhOXl2OVFuazdybnhEMWJUXzdtckNhUW9PRjZTVlVFdmVZcjhXMTBOd0p5cEFrR3NWSU9fSEYzam52Zkg1?oc=5",
-      "source": "franceinfo",
-      "published_at_utc": "2026-12-02T10:14:05+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "Budget 2027 : face à l’impasse, Sébastien Lecornu se dit désormais prêt à passer en force et risquer une censure avant la présidentielle",
-      "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxOZ0ktM2w3Y1g5YmE1c2ZvZFpIclNLa3lVNnBzeFg3QjdHSXpQeFZKZXB5dHRYNVFnZVBIUzZKQ3VkelZJZk9nRUxOSFI3QmZkNWlGZTZrX1AzbHd5VzJlSUtRVFB6cGYzWDNqNHdaRTdKXzE5amRzZVp3OUhDbFRwQm1kWEs1REVWcGlfYnBlMUxzMlpIVmwydWxldU1vN2xMOUwzbVkyNmVuaUx3VDBSRkE1ZGRnWU9GeDVKdzV2OU5laEtpUXhvb2xVUy1CcHdNY2gtZVhWSk1EZU5EQ2VXMjR1ZkMzMDlPWTFWcnRxR1J0SDNvLXlRRXE4SnBkczE3emV4dWNVcFdrbU1DVmFidl9UOUhQU1VQR25sQlRzeGdsLW01NUZwZkpONXhsbUl0U3RtT3pvQWh2Zk9zSUVsSldDWGFNNmxaLUZkU2s5cVlEYlU?oc=5",
-      "source": "Ouest-France",
-      "published_at_utc": "2026-12-02T09:06:48+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "France’s Lecornu Expects 2027 Growth to Be Below 1% Forecast",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbFBMQWFEWFhSeFl2c21uZ0czX2w3ZVRuWS11emEtTnpzMEZMUTJPbmstR0VqTzFxSmJucV90V2JZejVwSE5PdmRMd3FXTWo5R0lmcFp1Z2hxZU55TlREQjBWdXNfWkI1WUl6azBHajZmWFZDZDNybGo2SEs1cEpzTXBkRmVZN1hqX0VNR3Z1Z1FZZXZRREFVbmQtY3R4SDVEeEMyclZfV0ItYkFhaENF?oc=5",
-      "source": "Bloomberg",
-      "published_at_utc": "2026-12-02T08:29:25+00:00",
-      "topic": "Macroeconomy"
     }
   ]
 }
