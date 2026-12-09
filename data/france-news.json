@@ -1,7 +1,84 @@
 {
-  "checked_at_utc": "2026-12-09T05:55:35+00:00",
+  "checked_at_utc": "2026-12-09T22:34:41+00:00",
   "source": "Google News RSS (English and French editions; approved publishers only)",
   "items": [
+    {
+      "title": "Motion de censure : « Le gouvernement n’écoute pas le premier parti de France et se met lui-même dans une fragilité », estime le sénateur RN Aymeric Durox",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQazNRZVV1OUw3TmhXUTByZG0zSy1wcEItV25IemJ6QlJiVlRVY0Q2ZEQ1eC1mdUVLR0cxYWVpekZ6VF9zN3RaYjZFV0k4Z3QwZ2I3bkhmclZwUEFCUEM1Y0RJOFBvTmxRRU9yUm9ubGN3NXI3NGlHR3d6VThiN1JiZUF0bUV4eS1vZGFoNG5iMDVzZFQ5Nm1fSWRha0pYLWQ3enRXa0I3b1lGc2UyNzk2MzB2bk1KNU1qSS0tSzFyYzJJNlhVNUVsWENISU1FaUlreWJCVFY5enlKVG5SZGNtcDFud2gwSmlpQ1p4a1laMGRySkNibjFqcFN4cEV4VWN1bDBLMjB2QXVzVlpTUHVvSnhGaDRjbk4xMVI0dTB0NA?oc=5",
+      "source": "Public Sénat",
+      "published_at_utc": "2026-12-09T16:25:48+00:00",
+      "topic": "Fiscal politics"
+    },
+    {
+      "title": "Budget : avant le vote des motions de censure, Lecornu réunira vendredi son gouvernement",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOb3pIdllvNVRTU21JQlZqcFlIX1R3bnVJal9EVjZQNnZHNXZLRVBFdURWR29qbTNwSGNJQkM0Vmkwd0dicEpVdWQyZ1o4Q0pYOS1vQ3lkUy1HVkJfajRzTThBQW04dWlvNkxCMXpkSEw1MlU5YjAxSVdKTUZGN29hZVkzVXBlZUM1d1puVmhJSHJRMmYzdHh3U0hHVkJnVFdFS3VMN2MwQkhKNmcwenJxakRoVTZMdDduVXlwNE9CT3lSS2hrRVhoQw?oc=5",
+      "source": "Sud Ouest",
+      "published_at_utc": "2026-12-09T16:09:13+00:00",
+      "topic": "Fiscal policy"
+    },
+    {
+      "title": "Finances publiques : le vrai bilan d’Emmanuel Macron",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNUNLa0lueE5HNnFGbHl0blVoNGx2WkNJX0RmcW5nOFNfYTlIakNQczRybExyVXZEdWV3eUZwbDM1NW55cF9sZ09vODFhcU9lV19aeEpiUzQxaGRaUXZnRTNWbFVHRWVEWFZ2ai1NOEFSVUNxMndsOFJ4Y3BJMUJUamZNdE1DNlp6OFE?oc=5",
+      "source": "l'Opinion",
+      "published_at_utc": "2026-12-09T16:07:00+00:00",
+      "topic": "Fiscal policy"
+    },
+    {
+      "title": "Déficits, baisses d’impôts non financées, dette : l’implacable bilan économique de l’ère Macron",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNN2NfTkhydlpfR3liNmd0SUxkc0tuc1ZhNkZyX2NTOGhDQXVyUnAzMlREYmZOMFhCX2hqazVWbVpQVl9ZSTA3ai1EQ0hmVkw0Yy1OalExOXZ3X0pqdDFvZGVDeXRZRDI5SXBHaEwtNXY1STVRcU5jazVhbHp5bnhtbkJERHpYalFzNmdMT2xEeWFZLVlUZU82Tk9SUmRBWTVSRUxET2l6end2Y19OdFc0RGRJQjZ6UjFILWhWdl9KYWk1ampVSmc2T1FrVG9hUnpyLTBEUGpFeUQ0ckRBc2dYRF9B?oc=5",
+      "source": "Le Point",
+      "published_at_utc": "2026-12-09T14:30:00+00:00",
+      "topic": "Fiscal policy"
+    },
+    {
+      "title": "French govt forces through partial budget, triggers no-confidence motions",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPR0o3MFpmTnpUMnBkTGUwWE1ObFVpSGJ6eUZPT3NwVTNUbUpjVXVYVnIzcFN3TjlxbGxpa3lSUmRZTk4yUjktWVdfejNVd1FfSVE4WkRiZHF3dTFfa190Um5kOG8ySzhkQnFvQnk4UXdWU2QtYnl4TW9fWFdMc3lXeWswbWRMZnRZWF9GWDhUTExVSGtVTnB2Zmt4RUFZV3R6cVMyelE3SG9mbC1NWXpUNng2U1B0QQ?oc=5",
+      "source": "France 24",
+      "published_at_utc": "2026-12-09T12:54:29+00:00",
+      "topic": "Fiscal policy"
+    },
+    {
+      "title": "France lowers growth forecast, complicating deficit target By Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUFVOcGtyeTFxVDQxNWxIUTdaSm84dF9ISEt0X1BmZ1NkdThzay1nU01LbGJhMUdJVmE1M0hYbkFoN3ViWkFTTG1YNFBRX0RsSUpESS1jYWdoQ1Z0OTZuMlNGdHRQWk13dFBwUC15ZlRCdnNsbjRfWVRIRG16Z1NHYTAtRktrcm5oTDlZLXRGVGFxZ0lXeG1maElqeldVdDdWWjNQNEhoWkpSUURJalhRaG1tMFRvOE1XNnZKVGhjNlJmSWplU2VuR0xZaw?oc=5",
+      "source": "Investing.com",
+      "published_at_utc": "2026-12-09T11:38:48+00:00",
+      "topic": "Fiscal policy"
+    },
+    {
+      "title": "Turbulence returns to French bond markets amid political uncertainty and crunch budget debate",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4xM25Da25kNFZ5UzdvckxRM1F1SkxaY0ZyNFViQTg0VFIxZ0FfSUJyX3RIOVZPckhvOGRTb0s1VldFNV81aGp6Y01sV0s4RU5neHA2U3FPOF9NaDVhcmlfbEdCNnRDVFgydDg5RkloM3hfMHozUHZxZi1KN3EzQQ?oc=5",
+      "source": "CNBC",
+      "published_at_utc": "2026-12-09T11:08:17+00:00",
+      "topic": "Bond markets"
+    },
+    {
+      "title": "French PM risks no-confidence vote after forcing through partial budget",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOREpnZUhyWnJyN1FxMV94ekl1NGJhWTYzQnluOFprb0xxek5oTVFlaE11VlgtMW0zNTFWYkZ3a1R5SG1VSlRqcHJzWG16TVlkMnFMaU0wUXBKbHJhNUEyQl9Dd1RoZ1RQWmpBTi00ZnJWbFNLUUV4dGVYMlNUaTNqU1ZNOUJCNTNKcEtaLWhGLTNNYnhyMFU1M0VBbUNvTFRCbmp5WnBCZDh1SXlpTEdBY0hURGc?oc=5",
+      "source": "France 24",
+      "published_at_utc": "2026-12-09T10:17:11+00:00",
+      "topic": "Fiscal policy"
+    },
+    {
+      "title": "Le Pen Wants French Budget Tweaks Before No-Confidence Votes",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVVp5WmwzOUVnQ2M0X1JhV1VzWjU5V3NRZzJXdGQ2T0NianB5ZGF5dmhpR3BITUpJUXhONnFCemctY051ZHJxUWVNaGpMN2ZiMTdhZ2FwNURFSHRHcEJ6REhvV0gyVVpDVG56LU1pY3I3ZUYzYjFuVEx4d2phMXRsdVhHVkFzbHdxUWd3WnFfWmxlM2JRRmhnNDY4LVotUy1mc1pudERsSk10b3lnN1RTbg?oc=5",
+      "source": "Bloomberg",
+      "published_at_utc": "2026-12-09T08:46:30+00:00",
+      "topic": "Fiscal policy"
+    },
+    {
+      "title": "France's GDP growth likely at 0.2% in 2026, 0.5% in 2027, Finance Minister says",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOckJ5ekVaRUVfbU1OM3p4R3FsckF4dnJldVJCbzllMmpIT3BZTURWZl9ad1FGTzFMSmZhSzFpUVBZVmZ3LTZQZldXRTY3RVU2ZmlJOVUxRFNkWmdicFVrVVo1Sl9xMWtjRkJXTDBCZW5ua2ZIQkgxM01Hb1FpYmh4RmlGX3V5WFM4Y1lkb1A1RGpwNmQ3S1NCVlN1M1B0NHBQWWQ3cENDWFA?oc=5",
+      "source": "Reuters",
+      "published_at_utc": "2026-12-09T07:40:25+00:00",
+      "topic": "Macroeconomy"
+    },
+    {
+      "title": "French Government Cuts GDP Forecasts, Says More Savings Needed",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbUgyTDFKcEk1MTBqYzlEVDNLeWk0VEFfcWplWHc4Z2Z0ZDNOZnZtMW5CTTFRYmtldmdsSjV4bTlUQUdIaTBCSXdQbllkeTYxZmNIdnl0RUZCQUwxQmV5UmEza3RrT2p0dGxCQmJyUVhxVXlfc2tlQXFnM21ITmdNTlVaMXA1TTIxMHVwa09IYTVyLTVBNk0zMURfR1dzZ3d0WlozRGFPSEJEQVdkVmFOSXdB?oc=5",
+      "source": "Bloomberg",
+      "published_at_utc": "2026-12-09T07:24:00+00:00",
+      "topic": "Macroeconomy"
+    },
     {
       "title": "Budget 2027 : le Premier ministre Sébastien Lecornu recourt à l’article 49.3, les groupes LFI et PS déposent chacun une motion de censure",
       "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxOaV9uNURtd2VKRVVWYWVhdldySFZSVFl3LVI4c2dkaHJldkJrSTI2TFg2MFZ3QUFnM0hRLVVoamhCZHZKNEFLOXdKaUw5bjFTTzJYSG9DbzliRmNoTkZxZ0pna0ZPM05Da3dtaFo0Mm82djZQT2ViTW03Yi04dlBNSndONlhYQ0ZHcy10WkRQZnc2Uk82N3VZU01ZYkZQTzZUVmR1dWktLXJXOUt2c21zQVdjanp5Z2xWaE9LYkw1eDFxSV9BbWJxVWUwOG1GRDJBcjR5S041eWVkUTBCNXNEQ3N0YV9FWUlSa21IS1gyMDhSb1ZxSTJ5RmhudVVveThOQzRnUnZNbW84RHk5UXRHajI4MldZSWNPSzdONmo1MzJlM29qWTAwTHFxekh0dzRDZmF3UXZMYnRWeGV0TW43dHQ3clBMbzZKdXJZNA?oc=5",
@@ -52,6 +129,13 @@
       "topic": "Fiscal policy"
     },
     {
+      "title": "French Debt Lost More Than Any Other Major Bond Market This Year",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQnl3RzJsVWF3UUtZVnJDRlJ6dzhlcnFpdlpwb2ZOMUpVTkt4LVBocW1OY0pmcHdfcGg3ZXVXdnBjU2VtNF9nV0Q4UFRpaGdUYTBGbEJFNTBJSFBvdzRQSkxlT1JhMGZ1cm9xYk9MaThEUmtUazUxQl9oZTk3UFplZGJEVXFncnI0LWRvWVlONmY0dFdVX29RZXdxaTBYeXYxbzQ1UFVwNE5jcTV1NXFJRDNsN0tOUQ?oc=5",
+      "source": "Bloomberg",
+      "published_at_utc": "2026-12-08T08:08:29+00:00",
+      "topic": "Bond markets"
+    },
+    {
       "title": "Le RN votera contre le budget mais \"ne fera pas le choix du désordre\" en cas de motion de censure, déclare Jordan Bardella au \"20 Heures\" de France 2",
       "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOel9ua3FXMnFwZUZsd1dxdWxZVm4xY1pVZlFjZno0LXI4ekhkYm5vSUJwWDJ1cm9YQ0cyVkZDWTQyYTF0bWI1OFB4eEZudU5iZC0taUUxNXNJcGZZVHI4bEwxNWpQMkhGdWRRMWZ0aXN3LXJSb1FDUGx4bkVidW9fNGRCZXdTWk81T1RQUV9PUEFhSlpOaDZoTTNqUE5sYzN5QllvMUV6aF9PZnVOVFV5NDQ5NW5KaTVmek8ySW9QY2ZOakw2RmoxY2dOSmU0ejl3cVVxSjI2REMtMUkyNjlycDFkVkRvdkkyNXNMeC1jZXI1Z1k3TGJYdGFlT2Uxd2pxcC1qR3VScGhlQUtMZDJ3ckJkNHNDc0dlT3lzLXJLQm1IbEhWMVE?oc=5",
       "source": "franceinfo",
@@ -80,101 +164,17 @@
       "topic": "Fiscal policy"
     },
     {
+      "title": "Le Pen Signals She Won’t Topple French Government Over Budget",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUGFNSVpMTFYybHRmRFdMNEJxNXozY3ktX25kNW50S3NTZUlaUXZrNUx2dEdCV3ViX2pibFE4YUZaQ2NBOHJqWWhvaGJ3eGJBWTlmbVp0RmU4c0hqd1ZyZEUtNTVfS01veEQzYVNwMmxQbnJINGJna1FXSWlQR18ybjhHdFdRRHBKbUUzVlhsSjI3T1h6SDVlMUYxcWxTdy1zNkpXcnBjODBvX0ZGa2pvRTFB?oc=5",
+      "source": "Bloomberg",
+      "published_at_utc": "2026-12-07T11:33:40+00:00",
+      "topic": "Fiscal policy"
+    },
+    {
       "title": "French bonds rally narrows spread over German debt as Lisnard hopes lift sentiment",
       "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOSmNQdWtYV1dETUx4eG5HVkkzc0dsSHFKN1AxOVdvQWxEb05DY0h2cEFEUS0waWg3QUdNdDBDOXpDNks3Ymdxd0dMRmxaby1QMlpLck9IUXNLZUxxZ3plbjBwTE1LMWE2TV81UUJtSXB6MGZJTWd2MHA5LTZsb3lnMTdwbDJURzZKSW54ekJ1dUVXa3B1MnYwdWVKOFpZZEYwS1F5STllSDRUOWMtMkowczNJMzFkOHVNM254d1RkNVZYV2dTZmxjWTJ4SU4yaS1uQ0hhVDVmSVFtUDNESXFZaDVHSFVLcTJqR3VMcDdxaEd4TEJHMkpvZzlOdk9YNXBvUFHSAYcCQVVfeXFMTXY0Y3VXNmxiMXVwcnROaGp6WlVHWlBIdGZRMGxSQUlQRFJCNTRMdk9xQThTdUVxRTBWWVhYZk1GUEpySkYtYUhNMVJvbzR3N2xwUkZ5NUsySGxHQ2MyZDBWbGFPUlRNM2N2d0RLc2hBdEJ5c0loaktGZXQ3bG5BNmE0NG9TaUFvVElLd3NKV285NUgyTlgzd1RKY2NUUldJNHlMWDVZOUtYX05aandaNDNOWDFfaHFKaWgxY0NhY1Z6aGpGR0RVdXNsRUpjdG5aeUF5TThMaHQ0emU1LThWSnFxd1FvTGMxVGp5Zlc5RkluVlNhc3pmODB6eHNNM09rUlNCOGMxT2M?oc=5",
       "source": "The Economic Times",
       "published_at_utc": "2026-12-07T10:21:24+00:00",
-      "topic": "Bond markets"
-    },
-    {
-      "title": "French bonds outperform euro zone peers, but investors remain wary of 2027 election risks",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNaVBUbUh6ZE9NTk43aENGd0dtNEo3N1BkX1ByeFdsenNwNjhmQWRNUzRkSldxdUlFa2xXTXJXLW9VRkZLaGJCNE0wd0FHeGZydnRBd3hFdVplckhCT1VfTW1iRElIZ25tdlNFejZ2MFR0bnJXdTl5Um8wanZncGVLdnNackFwaVNJVV9zbi1tQ05TSFZ3cDFsOElFX2hCcXhKQ3dSV0xqRW9ZMDZfakdtdE4tNklMaEJ1MkdFdHZ0WjcwQXl1ZFlBVTRZUWRJUndhcE5pNlNTcFZzSUQ5XzJIWEFsT1Bqd0d2QmFVRzVadUk1VWNLeks2dNIB_gFBVV95cUxOYlRNY05BSm0wRjdXV3lSTFZjeV9JbzhoZWtrX2RrOGR1TTcxOWlHYUVVWWsydXJNLTdlTUVMYnlHTGgzX3g0czRYZ1RqZFpvNVE1dVFBZ1FKTEgxVE1vam9lOS1DYTBUTTlFVmJRdU1IWkxKaTY3YkdJOU1qMXZ1YXNtNU5KbS1CVXM4YS1ueEl4VUJRT0RMNEVjUEN6RVdyRHliclhyaHlyYXRCNVd1MXl2eXpBZ0lMN0hjRFhVUEYxaHRISTR1X2VjUno5b0FnRmZhaG0wZWI5R3M4M1FqMm5kYXU1WmlULU83cHZWdm96WEExQTRzV0VxSm5wQQ?oc=5",
-      "source": "The Economic Times",
-      "published_at_utc": "2026-12-07T09:52:31+00:00",
-      "topic": "Bond markets"
-    },
-    {
-      "title": "La Banque de France appelle à un budget « qui réduise le déficit »",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcDdPWnFOOHoxRXlVMk5Xa1JNel9DM3dzMHlUQ1N2QkVGZndKd2JObzVIN2YyWWZFbGNBN2tzdldjQ3RkV2FTbEFnRXNxRGRRU1g4S1lMNFczWmdNZGt4X3g1Vl83ay1tNW1EWTNkQ0RkQ2FPeHhyR0o1WjVlUXlHcmlUZ2FHMllKQWFndTZfbklMbnRxTlNvTHhFTDhia0xiRXpUbF9vb2JuV2xYekJsVjdmOXVtaDczd2w0WnVXN0EwMi1yNlQyOHVJWnNkTnREc1ljVEt3?oc=5",
-      "source": "20 Minutes",
-      "published_at_utc": "2026-12-07T06:38:00+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "Le gouverneur de la Banque de France appelle à adopter «un budget qui réduise le déficit»",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVW9WcUs4M3FPV2NzV0FiUUtFMThSVXkxYlVCNGZxMy04a3c1UllsY0cwMXB3ek9xenVNdWtLOWlpaUhpbElQWTkxaExqMGpGRFpFREZUUWtReTloQXowTEJ3MjdyZ0I3V1RLQ196enFDRlE3N1VOdk9zSFB0VGtQbFJHTERtZlNjTWJUMWhMX0w5RDJaTGlCZUtCQ2NISGhQTjIyMng4ejJEUTd2STJiRl9YTjdFSU9VTTZ4OV9MMmgyQmt2dDNtTGNR?oc=5",
-      "source": "Le Figaro",
-      "published_at_utc": "2026-12-06T21:07:35+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "National Rally Signals It Won’t Block French Budget If Revisable",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOT1FyWnlXTkJoRng1ZmcxVlFfQjI1d3AtczBVYVpCanRTRUdOS0dIZHdhSVBIMnh2elhyUVdCU1ZCbzhOVEdmQmI2TGQzdHQtT0VpQmpFT3NEUGNHcDh5OXlaQW9ycEFuQV9fSTlYOVpMNXVnWTNRalp1Y0d2LXd0Njd6RHlocTBMVmR4SGJ5dWRrRkdrU0J3NjBoVGNPWmVLa090aUJ2b05wd1V2c0E1S2gxZ1Jvdw?oc=5",
-      "source": "Bloomberg",
-      "published_at_utc": "2026-12-06T14:25:45+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "French bonds have exited 'crisis territory' but watch out for 2027",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMU9PUzNYdU1lZE5nRTZsdDdVSmRMMS1JcGdnODJ6MmVfbFpTQWh2UGItRG54ZjBJU2dCODZtQUVVS3M0UTB4c3lpUGJkNnUxcWVhNkk2T0xqZC01T1RObHJPVUFwRzZaczVZX05uRzlaakdvajZ2YXZnT0I5OWR0YkNVSEd2LUtvdG12UXZEcHdTZG51Vk9vTjRKRWhSeGRBTlpLX3FOZGdNdWY1bnc?oc=5",
-      "source": "Reuters",
-      "published_at_utc": "2026-12-04T20:03:00+00:00",
-      "topic": "Bond markets"
-    },
-    {
-      "title": "La France peut-elle vraiment ramener son déficit à 5 % ? L’OCDE n’y croit pas pour 2027 (ni même pour 2028)",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZmlJVGFzeGR6V3g1NUdGclJGQndiaEktazVmbXJQOXQtUThUbzBUMEdQZ3l5Nl9LVmZFWDFGZUVtRDJNUjZJU3FsMWZmcHdFMlV6a1hmN0xaTDJXS3FvUklwdGRZYmNJLWNYQnhkTHZpVXpVUUJHMmNXcnBmUl9peGFhbUxISWxDOUhZNXVQLTdVdU1NMDg3YWgxMGV2dS1aa1dHOXRFaEZMVnk0WUhaNHFWVE11X2JLeW9LWXlORkFmWGFFTVhGSDFrOGdZLVlFOS1ELTkzTks?oc=5",
-      "source": "Challenges",
-      "published_at_utc": "2026-12-04T12:41:00+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "Croissance, chômage, dette : le tableau noir de l’économie française dressé par l’OCDE",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR1pacGpXclhYaEp4Z0NlWDdxSTdweHVQUXA3MFpOZnlKeHF2cEVYNkNFY3Fzb0dSVjFuaGFYallpNTdyajNjRW85dElXSnR1VXB2ckxXeDVrZE1CamJaQjFnVjYySGdNQmRCTUxsbzFHQjNoaDNXSWEyVGtqVGdGYVJoR2tUYmRJcGhYQjk0bUo2R3NNamF3VEpEaFFCc2FyTHdod3VsSUtMVFluOGdFY0VfQQ?oc=5",
-      "source": "l'Opinion",
-      "published_at_utc": "2026-12-04T11:51:09+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "France to Miss Deficit and Growth Targets, OECD Says",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQN2ZHdE1GbHZhekJZWnZzSGRxbTdsRVc3ZmhDWHNYQ1lZVC1Ga0hHbnBwaHpsc1NHaHhDbzNKek1mUVAxcGhSRXZSQVBiNnpvalgwaG9FWmgxR05Wdm9ub0FGZGdyMU1xa1FnMktVYWJHbHlMTUYzNENzWW5uX2g4OUtkWDd3NXFTMEttdDYtV0Z4Q3BDOF9POElzQUpOMnBS?oc=5",
-      "source": "Yahoo Finance",
-      "published_at_utc": "2026-12-04T10:52:14+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "France's debt risk premium set for sharp weekly decline on improving sentiment",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZnprRDRRUW9DR0hiVngwRGFBQm5pUWNJUER5TFFBTzEwaXRZWGJaZDdtZGFSRVBpTHF3TnRnX3JOMjhraEpGUHZYX3VLcVpOMFJoZ0NxRk5vZjdtaWF6N1R3NHF3c203MkQ2b19VV1IwSWJPZ3VJekZQeVgyTHFFaDFrM3FZLXdIUjktOW1aQ2ZMTEFBNThnSDl3YjlnZ0F2OTJQc0loeThnejQ0ZXJRSFRVV2tsUFAySHp3TVUtTWZHRmUtUElIcU4zNm16d1pkY1FDODR6YUtQRVVlNWZKTFd3cXl1NVJ6Z0HSAe8BQVVfeXFMTkZ2Rkk2RHhQanVJbU8zd3I3ZDR3enhSNWtvQUhQTEJ0a1RPdmEtZWRPazJ5cnJFb0pKSmdwM0t0dE5nUFFMY3pqU3hlSDlYdi01ZWp6Q0N2SkYwUENOdnh5ekV6NjdpbDFTc0w4Ul9NQ0Ryb1hJdnFvRlFRRm8xYWRHSWdNZ0JTYXZONXhIMFp0Z0lSaVpBWFNDOUtkVDVuZTdITEo5QlRYM1RNRUJqdlJ1M0JIOE10Ty1NOWJJUmdTNmppZWZubDVFLVNvMXlmaTdicXA3WWdVUnZhMTQ0UTVOWjFVd08xcjdLaWlwNVE?oc=5",
-      "source": "The Economic Times",
-      "published_at_utc": "2026-12-04T10:47:56+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "VIDEO. Au printemps 2024, un \"deal\" entre le ministre de l'Économie et des Finances Bruno Le Maire et Emmanuel Macron, au détriment de la dette publique",
-      "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQNVB6N04wRzVLclVudGdjTE8tQ25Xb25SMkdVWXNsOXZrbUdqY3AxLTFIZVR2Zlk3cG9hcWFjeHBsejZfMHBvNDk3SnNRRUY5SlRDVU1wTXBQTFNwcjN3UERmbmVDLUI3VjRNS1M2emg3ZFkwRDNCSGp4ZkdsVUdIRVVVV0dEMDlkM2FMSXUxNWtFNElVWktHY2hlLTVOeTlfTmpjaVFTdlItaHU3V0pJd3QySElyQU9UdGd5Zi1hSXZHUzhYY01jUFNXMjh2WlNfQk9DVVpMeHJIVjV0QVQ2bmVBd3pLUFpCRXIwd2h4ZXhJTG1LSmVxMXQyajJhRTlVcExfMDRkaklkVFc5T1h0M1pTdG1oNE5PUFNGaFdWQm56ZG9YUmZtRHVpeWhhOG1jR0ZqeC1HTDhrR3RmdVlPWVlrMTZNeGVnUEpuMjhOQWRLdw?oc=5",
-      "source": "Franceinfo",
-      "published_at_utc": "2026-12-04T10:02:04+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "ÉDITORIAL. « Censurez-moi mais sans bloquer le budget » : le pari très risqué de Sébastien Lecornu pour éviter la crise financière",
-      "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNZURiQ3kxMER0elNuc3VyNEpibHFvQ0VXWGhGOHZkLTZ5V3dRS1VIZmF5QVpKU3JjNmh1cDNRS2ZJSWZJaVpTbmRuazZLaHp3dVNvVEhCcnZmT2x6Nmw4cTJJWWkzN3phcEFUdVdXNzJ0UllRWWh1SXhBemNmM0NGem5MQ2ZCZ3EwSzE4RFdJeXdINTZ6VUwyMXdUYUFJMjA5WnRyR2dtS1JMMmEzXzFKU05mNFdkRnRHQ1RSMEY0UUxETlFvWjBfQl9mNWhQa205U1g1cnEzeUo4MEZUWGFpN1paeWJ6QjlZR2hoT2hqUVBudzR0SE5Sb2tFczcxRVdNVHBmbEdpSm5UcVRvd01lSnpCZkhYZklBTUtQbUpVcGhxNFVSU2FiUzlGZG43czNITEE?oc=5",
-      "source": "Ouest-France",
-      "published_at_utc": "2026-12-04T05:45:40+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "French bonds rally as David Lisnard gains in presidential polls",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQ0loakNJMXJIaVlwZzJXZjBBUTh4WEtUWDFyTG9sVUg2WEhGNXBTNHZZTkNlUnFZMEtMbHYxWXlXTTlYOF81NjNwVUs4cDBoMEJYR2IyRDVBQjcycTAwY2thTFJ6X194LV9adTZSV0IwOFQwTVpDYzRFejZTTnVNczhYT2FwSjNGYXpINkJJMnpEV0Y3U2RsWkpCNVZsbDJiempiUGJ5LXhTTDBXd2tQMHd3?oc=5",
-      "source": "Euronews",
-      "published_at_utc": "2026-12-03T13:33:20+00:00",
-      "topic": "Bond markets"
-    },
-    {
-      "title": "French Bond Rally Spurred by Lisnard Polls Draws Skepticism",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdXhPRVh5VTJZQ0FJT0c4c0VLMkNROGlyOEtXMzFIN1Q1cWU5UHdBWnB3MDBoWHFLYm1YRHpvVVgtTGpvTDRIUzQzbmxtQmRQOENlcWVXVW1oZGdvZl9DcDhkNTVSWEVlSS1aNGIyUWNWUmVoNWdIM19pOTNVaFoxZ2NpR3lHcjN0VFN3eG9mSERzQ0tta0lQMWpMNjVfYnQ5Xy1sQjUzblh4LWpLbHAw?oc=5",
-      "source": "Bloomberg",
-      "published_at_utc": "2026-12-03T13:13:39+00:00",
       "topic": "Bond markets"
     }
   ]
