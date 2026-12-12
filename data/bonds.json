@@ -1,28 +1,28 @@
 {
   "source": "https://countryeconomy.com/bonds",
-  "retrieved_at_utc": "2026-12-11T01:32:39+00:00",
+  "retrieved_at_utc": "2026-12-12T01:30:27+00:00",
   "quote_time_verified": false,
   "frequency": "latest available public observations (not verified intraday)",
   "quotes": {
     "DE": {
-      "yield_pct": 3.15,
+      "yield_pct": 3.12,
       "country": "Germany",
-      "observation_date": "2026-12-10"
+      "observation_date": "2026-12-11"
     },
     "FR": {
-      "yield_pct": 4.45,
+      "yield_pct": 4.42,
       "country": "France",
-      "observation_date": "2026-12-10"
+      "observation_date": "2026-12-11"
     },
     "IT": {
-      "yield_pct": 4.17,
+      "yield_pct": 4.15,
       "country": "Italy",
-      "observation_date": "2026-12-10"
+      "observation_date": "2026-12-11"
     },
     "GR": {
-      "yield_pct": 4.01,
+      "yield_pct": 3.99,
       "country": "Greece",
-      "observation_date": "2026-12-10"
+      "observation_date": "2026-12-11"
     }
   }
 }
