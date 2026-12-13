@@ -1,7 +1,14 @@
 {
-  "checked_at_utc": "2026-12-12T23:13:06+00:00",
+  "checked_at_utc": "2026-12-13T22:57:05+00:00",
   "source": "Google News RSS (English and French editions; approved publishers only)",
   "items": [
+    {
+      "title": "Budget : la France évite le drame au prix de la médiocrité",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQmlTNlJmUnF2X01aYkhEUnJhb0ItNVVXemkySV9RbE5UVW5aZC1FdGpYZWRKaUg0Y29uX0FubFotbElHN0xFNjBYakk3aW1hMWdHMm9ZT2JSMllETmlpbXdwdi00VWtZUmdzUzlYcjZOSmFwbHBPYlRkZjVMTVplZGlQZ1o4R21oWjhmWUF4UzU4c0RO?oc=5",
+      "source": "l'Opinion",
+      "published_at_utc": "2026-12-13T18:00:00+00:00",
+      "topic": "Fiscal policy"
+    },
     {
       "title": "French PM forces taxation part of budget bill through deeply divided parliament",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZjNicGEwbEpjSXRGb18tQXI5a3F3X0JFOHl4SEpZUDlQVmp5bFB2dC1zbzFoZ3FVMUhSVmt3NGZtc0FBVG5WSlB4ZHNLQVJuRl9hWXljelFQNjNoZ21LWXBFcXFHUm5IQXl1VWRkeU9CWUFaNllpajZxamVrQjRxYW5NWVZvR0h3SFBGUTZoZFdDTTFMX2V1ZGFqdmhMR2pNU1U2XzlLN2lLbFVTYU5RYkgtV2htREMx?oc=5",
@@ -89,7 +96,7 @@
     {
       "title": "Motion de censure : le RN épargne Sébastien Lecornu mais garde l'abattement fiscal des retraités dans son viseur",
       "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNMEV0MjlNcVkzeUI1aEFqUHZIdk8zYnVjRnViTDREVkJzV2F5WUhyelhBY0xZMDFVWW5haVJocDJaY016ejRlbnpKM2c4ZEkwellrNkdqREVPNlcxcmkxTHQtaVdCNHZBVXQtek9hWGdWMk8tRWgydFVRVHBOTkJSM1E2NHZTeVBuanpsSGd6Ym1CWkdLZTMyUkZlNFQ5WmJabnFjNklRdkxjdGxRdnI4dUhGTFkwLXJManpNSXo0ZTBNYy1xN3VWNW5aUFdlcmZTQ1ZnMnkzbkV5bXZRVGt4Y25KcHpuOWxncGFKUl90Zk1tT3dGMlc5Sw?oc=5",
-      "source": "franceinfo",
+      "source": "Franceinfo",
       "published_at_utc": "2026-12-10T09:47:41+00:00",
       "topic": "Fiscal policy"
     },
@@ -169,13 +176,6 @@
       "source": "CNBC",
       "published_at_utc": "2026-12-09T11:08:17+00:00",
       "topic": "Bond markets"
-    },
-    {
-      "title": "French PM risks no-confidence vote after forcing through partial budget",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOREpnZUhyWnJyN1FxMV94ekl1NGJhWTYzQnluOFprb0xxek5oTVFlaE11VlgtMW0zNTFWYkZ3a1R5SG1VSlRqcHJzWG16TVlkMnFMaU0wUXBKbHJhNUEyQl9Dd1RoZ1RQWmpBTi00ZnJWbFNLUUV4dGVYMlNUaTNqU1ZNOUJCNTNKcEtaLWhGLTNNYnhyMFU1M0VBbUNvTFRCbmp5WnBCZDh1SXlpTEdBY0hURGc?oc=5",
-      "source": "France 24",
-      "published_at_utc": "2026-12-09T10:17:11+00:00",
-      "topic": "Fiscal policy"
     }
   ]
 }
