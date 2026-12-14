@@ -1,12 +1,17 @@
 {
-  "checked_at_utc": "2026-12-13T01:35:18+00:00",
+  "checked_at_utc": "2026-12-14T01:21:17+00:00",
   "source": "Google News RSS",
   "status": "unverified leads; not agency decisions",
   "items": [
     {
-      "title": "Moody's holds France's credit rating steady despite budget and political uncertainty - Le Monde.fr",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMjJQUm1nZjA5LTlFM1pkYnJjMlNjNTg4S3N4X0R5ajZiMFJ5SHc5M2tieUtFUzA4LUJ1TFFtbURwS3phMHV6Sjh4dEFMTmEyR0dnS2pGbHBYLWVYRkp2UXk5V2RxN3BqMXp3aDFaZThONVBwSDY3MjBsdmlDUHVZQm52MzdONkRya1M3R19EUXdyYWJjRmozVFdJY3lJQ2FGbm1GcFdETWpUNGJjQ09uN0NRQnBIVE9OdXdJcEVMOGdPMUxsYVpOYXpIbFo3d3dncFEtd0VPMWRfc1hZMS03MTVKUEdUeEpk?oc=5",
-      "published": "Sat, 24 Oct 2026 07:00:00 GMT"
+      "title": "S&P Global Ratings revises AFL\u2019s outlook to Negative and affirms its A+ rating - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPS1JNVGJvV2NseUpvREVBUmt5dUk0WDQ3QXRuYmdWUVJfWWVVcU5MdURjMEM4T0dYQkpfRDRtUHRaZWx1YVVNelVJOUR1STI3NWE1aFRJSkFJQjllWURtQXlmUDdEZ19aYjF4bGZsWE9zRllVMWJwNFYxVzhWSjRWNmU5OA?oc=5",
+      "published": "Tue, 08 Dec 2026 08:41:00 GMT"
+    },
+    {
+      "title": "S&P threatens to downgrade France's credit rating as country enters recession - Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTHRNS0RnUjhyZTMwcFFGZkFyWlI5Wk1lUFB0VnJob1JJLTFPck5mMW9xbWRNLWszVldpY0R5QjlfaVhQTk5pbG1mSXNHSGtSX25Ia2VsZlVCVU54R1IzRUpmenktS2lDOFNBZEZsWHF0X0hrRng1TVhiUGpVMGJPb0k4Wk13ODRNNURaTFpUSVUxYjJQZ1V0aTFKbXJ3VW9wTlJ0WnZpWVM0UEducEh0ZHVjVm91d1FHejdveXZYdUN6T2NuUzNuOFBOaHpscUdWYUVwWkhUUmZxakY4Yjk4?oc=5",
+      "published": "Sat, 28 Nov 2026 08:00:00 GMT"
     },
     {
       "title": "France's credit outlook cut to negative by S&P, economy minister calls it 'warning' - Euronews.com",
@@ -14,29 +19,14 @@
       "published": "Sat, 28 Nov 2026 08:00:00 GMT"
     },
     {
-      "title": "France spared Moody's ratings downgrade as it struggles with unrest - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNDNzYlVKMzN1VE5rMDhtcVFnY1NsRXZNYmRVZmZKc2dxVC1xZ19abmEtTTlHclVXQWc4YWJXWHNtNktWU2ZBSUVWT1lwWmo1UDVsdFd1RUxjQUkwUGRROUVhWVZkTnJmSU1pdUl4d1FCYU1nTGRMckNaUnpaQVVlOFhkdzZuVFZKaUNCajRGWXFxS0RIODZYSUtVU0o?oc=5",
-      "published": "Fri, 23 Oct 2026 07:00:00 GMT"
-    },
-    {
       "title": "S&P revises France's outlook from 'stable' to 'negative' - France 24",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNFljSm1vakZOOTViaVZnaEZDMklIdUw3OVlrZ1k4OXpkbWJVMzNicWVnQnlSTVIxdXJiV21lNzJVZGxaRUpsMldaQ194Ny01bFpuVHU4c2lBZVFhSUJzd3hlWU9ZN05QdmRMSERsUG5IcU51VGlhVjJ6QUtyOXhVZ1NHTURKQUxKU0l4SjNsbFFfNHBuMnZZeHBDcDk?oc=5",
       "published": "Fri, 27 Nov 2026 08:00:00 GMT"
     },
     {
-      "title": "Moody's holds steady on France's credit rating as country grapples with turmoil and higher yields - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQM0Vmb3ctVTNTTUJJV2tSYi1kWWhJNXNyUnZpM1VkZHA0WHcxZWtsSGpCai1FN05Veld2Z3prR281RzhJa1FSQjYwTHA2TWpmQ21yX3p3MEQtLU80MjAxRGZBdXUyTmxKV2VZWEd5YjN4X2NFelBIUExQU3BOdVZtbnlWTy1TMW5RVEd0Y2NUQndzWUNtemdlVzlDTUtGNXNZbnFzbzBpWk1wa3dzWG5Hd0Y1eUMtVzZCbkxRNy1aY1Q0WkZudTJsNmRIQkTSAdIBQVVfeXFMUHZqMDBGWFFpVVlvM1ItdXc1X0dMaHc1dUVXU19iZ1Q2OURBMFBaLXhiOFBzb0ZVOG1CYklTbDZmQzA3dVh4ejVZY3BmSmc2X1BPQ1FUbFM4eXNVMFRobldzV0RmLVVSWENnMzNDMS1XWnRQamFSOUxrMWdMYm4zbGRfSFhvTkhGcDJVZzlreWpfMTI2Zzc2TjlqZ0ZlNVJOY1QtZnBULUM1NDJ0d1dwZFZLY3FYTE9Ra3lobGVZWi1PcndweDN2eEItOGZxTHQzQXR3?oc=5",
+      "title": "France spared Moody's ratings downgrade as it struggles with unrest - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNDNzYlVKMzN1VE5rMDhtcVFnY1NsRXZNYmRVZmZKc2dxVC1xZ19abmEtTTlHclVXQWc4YWJXWHNtNktWU2ZBSUVWT1lwWmo1UDVsdFd1RUxjQUkwUGRROUVhWVZkTnJmSU1pdUl4d1FCYU1nTGRMckNaUnpaQVVlOFhkdzZuVFZKaUNCajRGWXFxS0RIODZYSUtVU0o?oc=5",
       "published": "Fri, 23 Oct 2026 07:00:00 GMT"
-    },
-    {
-      "title": "S&P cuts France outlook to negative on budget, politics - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORUwzTk9DVzAxbURTazVxTEdnMFZpcFJvdkpoWjFES3BHa0ttOUFZQmR0ei1tdU9mMERwQ25jeWxQV0E2OFdwYWxPTlBUV1pGb0I3VHAzck9ZNjlVVURKbWdvSUZvQjV6Z0xaa0FVdVMxUHkzbmY3RTRTcDlISzBpbGpUdF90RXNRYXVQNjFCdk9EaWM0aW54cFFrZw?oc=5",
-      "published": "Fri, 27 Nov 2026 08:00:00 GMT"
-    },
-    {
-      "title": "S&P threatens to downgrade France's credit rating as country enters recession - Le Monde.fr",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTHRNS0RnUjhyZTMwcFFGZkFyWlI5Wk1lUFB0VnJob1JJLTFPck5mMW9xbWRNLWszVldpY0R5QjlfaVhQTk5pbG1mSXNHSGtSX25Ia2VsZlVCVU54R1IzRUpmenktS2lDOFNBZEZsWHF0X0hrRng1TVhiUGpVMGJPb0k4Wk13ODRNNURaTFpUSVUxYjJQZ1V0aTFKbXJ3VW9wTlJ0WnZpWVM0UEducEh0ZHVjVm91d1FHejdveXZYdUN6T2NuUzNuOFBOaHpscUdWYUVwWkhUUmZxakY4Yjk4?oc=5",
-      "published": "Sat, 28 Nov 2026 08:00:00 GMT"
     },
     {
       "title": "S&P Takes Aim at France: A+ Rating Outlook Cut to Negative as Runaway Deficit Becomes Biggest Worry - BigGo Finance",
@@ -49,14 +39,19 @@
       "published": "Sat, 28 Nov 2026 08:00:00 GMT"
     },
     {
-      "title": "BNP, Credit Agricole Outlook Cut to Negative by Fitch on France - Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSTFkajRXVHlWdlV1Mmt1OXJvYWM2Q0hzY0ZFdThCUjVIWWE1UjlaeWduZXJDMlpTOTBEMkN0d2lPTHV3V3NpUFhkRnJJbDNBQnNKdFBTWHRjbkJKeUJaTElBOWJJd2pGMWwtcHZfYXJFZU42VHBRNUpGUGdVdlNaQ3VqRU95bHdJZGhJa0hZVHBYd2R3X3ZXWVExOUpkSkhQYkNELVBrN21TaUxfakdVNFNNbw?oc=5",
-      "published": "Wed, 04 Nov 2026 08:00:00 GMT"
+      "title": "Moody's holds steady on France's credit rating as country grapples with turmoil and higher yields - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQM0Vmb3ctVTNTTUJJV2tSYi1kWWhJNXNyUnZpM1VkZHA0WHcxZWtsSGpCai1FN05Veld2Z3prR281RzhJa1FSQjYwTHA2TWpmQ21yX3p3MEQtLU80MjAxRGZBdXUyTmxKV2VZWEd5YjN4X2NFelBIUExQU3BOdVZtbnlWTy1TMW5RVEd0Y2NUQndzWUNtemdlVzlDTUtGNXNZbnFzbzBpWk1wa3dzWG5Hd0Y1eUMtVzZCbkxRNy1aY1Q0WkZudTJsNmRIQkTSAdIBQVVfeXFMUHZqMDBGWFFpVVlvM1ItdXc1X0dMaHc1dUVXU19iZ1Q2OURBMFBaLXhiOFBzb0ZVOG1CYklTbDZmQzA3dVh4ejVZY3BmSmc2X1BPQ1FUbFM4eXNVMFRobldzV0RmLVVSWENnMzNDMS1XWnRQamFSOUxrMWdMYm4zbGRfSFhvTkhGcDJVZzlreWpfMTI2Zzc2TjlqZ0ZlNVJOY1QtZnBULUM1NDJ0d1dwZFZLY3FYTE9Ra3lobGVZWi1PcndweDN2eEItOGZxTHQzQXR3?oc=5",
+      "published": "Fri, 23 Oct 2026 07:00:00 GMT"
     },
     {
-      "title": "Moody's: French Political Fragmentation Clouds 2027 Budget Outlook - Global Banking & Finance Review",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWG55RHp0N1ZuSDVyaFJGN1dzUzg2cWVlcTVWWG9panQ2bzV6QjlMaFJYT09OWHItR0g4VG9xOGpIMEIwcjdZNEhuNTBpQjJqcFRSTlVXTHJRbTVISE8taHBnaTFlanhZdWV3a3UtUnlBaXJGaGgzb0xvTURKRVhIUDh6RGMwLXJOWVdhSldMb254ZE9hQkl6Y1ZMLXNCN1Z4SEE?oc=5",
-      "published": "Fri, 02 Oct 2026 07:00:00 GMT"
+      "title": "S&P cuts France\u2019s credit outlook. What Bitcoin traders should watch Monday - Cryptonews.net",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ncE5ja1N5MlUtUndDMGlzcXczbG9qdFYtaVUzVXg5OFF1bGpyR0szR3g0blVVeVMwSm9RelhtTERoYnQwUGx6dGlaVTlyQ29jR3gtN0JQY0E?oc=5",
+      "published": "Sun, 29 Nov 2026 17:33:06 GMT"
+    },
+    {
+      "title": "Moody's holds France's credit rating steady despite budget and political uncertainty - Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMjJQUm1nZjA5LTlFM1pkYnJjMlNjNTg4S3N4X0R5ajZiMFJ5SHc5M2tieUtFUzA4LUJ1TFFtbURwS3phMHV6Sjh4dEFMTmEyR0dnS2pGbHBYLWVYRkp2UXk5V2RxN3BqMXp3aDFaZThONVBwSDY3MjBsdmlDUHVZQm52MzdONkRya1M3R19EUXdyYWJjRmozVFdJY3lJQ2FGbm1GcFdETWpUNGJjQ09uN0NRQnBIVE9OdXdJcEVMOGdPMUxsYVpOYXpIbFo3d3dncFEtd0VPMWRfc1hZMS03MTVKUEdUeEpk?oc=5",
+      "published": "Sat, 24 Oct 2026 07:00:00 GMT"
     },
     {
       "title": "S&P downgrades France's credit rating outlook to negative - 1News.az",
@@ -64,19 +59,24 @@
       "published": "Sat, 28 Nov 2026 06:18:00 GMT"
     },
     {
-      "title": "France avoids Moody\u2019s downgrade after a week of turmoil - Oninvest",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeEpYZHZRcTdQZ3VFcGlTajBZelZPUWhEZHlOUlZyR2pxMGZmZ05taDRBdVFPVjdSQ0dmUzE3NmRBdTlLaVF0NnJWWklVczEwdUtkQlU3NUdDVjNUTFhLa0dNQUotbGhkYjJ0TVhUU3NHdjRDb0VKRDJTY0dEWU9MbkZydE9QZ0Y5Z0pRemtPWWk?oc=5",
-      "published": "Fri, 23 Oct 2026 07:00:00 GMT"
+      "title": "S&P Global Ratings cuts France\u2019s sovereign credit rating outlook to \u201cnegative\u201d - \u8054\u5408\u65e9\u62a5",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQVhjTEJuOHU1WFFKc3ZZNmtvZ0NNLXpROUFESWhxeU5DUF81U0dCRHRaRWp3c0JYY3EweGRva2MwcjMyaHBrQzBTT1huRWpIZko3b3BROU81cmhxMTQ1eEZVWnRLS3JtRjNCNkV6dW1DUVVFeXk0aGtZUXRrWnczWG93eHVCRVlYVnBQSlRYTTVHbFVuU19heEJJaEh0aFBPa00xd2ZTM1V4b3NCZkhHag?oc=5",
+      "published": "Sat, 28 Nov 2026 08:00:00 GMT"
     },
     {
-      "title": "Moody's sees no quick resolution of French political fragmentation - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQlFYZFl1Wk9TakpHMHBUZnc3OXcwUzNoRWxhVXZ5N01wa0lEU2l2bThmd2ZINUR0SmJ0VzJtMzFQNTNZWE5UQlpMNlpvdWU3WjBlZGZUdEdncmNjbkR4ZlVVV3NpNGQ5bnh1eW52MkVJejRGMlRQekJmTFg2NGpxVlRENENYdXNnRl9DNHZ1b1haQk94NU45TzFSLWtkTkNEYTFEQTktV3MwVzg?oc=5",
-      "published": "Fri, 02 Oct 2026 07:00:00 GMT"
+      "title": "S&P rating agency revises France\u2019s rating outlook to negative \u2014 France 24 - UA.NEWS",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeVFrb0NwSEVFN1JmS1hoeDFDbXJXd1dfQk1XQWZhTDhDWFlPM2FUZHpwWm1qaWNObVdCTUJueEdTUkFFUG5fZ25Lb0dQVnBKZHc5OWF5OGxacUx1S1hHOGVQZ3pqLTJXVkowN05BVGRTMHFTRTQ0MUFsWG40V0w3alIyQmtxMml0WkJ4MEhFVjZLU0RhX1ZaRzk3U0F1ZlNNYnpxblhtNmJsSHpYcEdiNS1XcUx4OWhCSXN1SQ?oc=5",
+      "published": "Sat, 28 Nov 2026 08:00:00 GMT"
     },
     {
-      "title": "Debt: Moody's spares France, \"a brief respite\", not a \"vote of confidence\" - Euronews.com",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPY1N3cDNrQm04MFpSWUpRUzE2Q3pnLXFpVU15N0VVdlp0UEh1ZUVwMi1WcE1lUHB0UGtzbWdGeTI5S0RpNzd3ams3STlrU3Z6U2kzbDlOaHJ5c0tpRlVRMDFxQ3V1Z245LUlLbVNSdWcxY2NKendKcGNseTZTQ00xS2RtbHN1ZHozcVV6ckhMa3FGLVhiczBibkVSeFNKVm5Hb3NYRg?oc=5",
-      "published": "Sat, 24 Oct 2026 07:00:00 GMT"
+      "title": "S&P Global Ratings revises AFL\u2019s outlook to Negative and affirms its A+ rating - GlobeNewswire",
+      "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxObVFFV1oxUWdhTHpnT2xaRkFmSERfelV0ZUJuSnNZMS16a1p4UkVqT092Z2cwc2JhbnJUbl9VNXMzdWE5TFlvTWVsU2dxcmVTWVMwaDFMUlJ0YjEyejdMQXNWYXJqb1UyOHVaNFZ3MklBanhOX2wxRnZ0RGdEclZnQVROZWJidUx5SWJ1ZERqMW0yRURMVjZiTnJQdk5hVENiQ1k0ZE5SeXRKdHk3WlAweERvell4X1ZpZzJVc181QnNqQnV1dlNqdEhuSlA4aDNIRUpUS1liY0JMWU9tMGlBMDBVUUs3cWtZY3R0MjJUUTE3VV9pRkZvNWRiZnRINm8xMzhPcnE3c1ZKcWo4aEhMTzhBYTIydWhIYmN2Y1dDUmtnUkN6ZFdYSFVEbF9fSHZucWJ2T040YnVzNXVVWC1iMl9YSjk2dVdRNnJfV1YxWkV3UjN0bVBaa1F3RXZZdTJzVHA3Nw?oc=5",
+      "published": "Tue, 08 Dec 2026 08:41:10 GMT"
+    },
+    {
+      "title": "S&P cuts France outlook to negative on budget, politics - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORUwzTk9DVzAxbURTazVxTEdnMFZpcFJvdkpoWjFES3BHa0ttOUFZQmR0ei1tdU9mMERwQ25jeWxQV0E2OFdwYWxPTlBUV1pGb0I3VHAzck9ZNjlVVURKbWdvSUZvQjV6Z0xaa0FVdVMxUHkzbmY3RTRTcDlISzBpbGpUdF90RXNRYXVQNjFCdk9EaWM0aW54cFFrZw?oc=5",
+      "published": "Fri, 27 Nov 2026 08:00:00 GMT"
     }
   ]
 }
