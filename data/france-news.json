@@ -1,7 +1,28 @@
 {
-  "checked_at_utc": "2026-12-15T03:50:26+00:00",
+  "checked_at_utc": "2026-12-16T02:59:56+00:00",
   "source": "Google News RSS (English and French editions; approved publishers only)",
   "items": [
+    {
+      "title": "French debt 'an existential test' for the eurozone | Market Talk",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmVlh6TWI3aXNQb3lnVmoyNWdnRzhxM0tGT1c3eDBscVFhTGg4UWNtTzhOb3dlVUplQkIxUHBMWC1tVHFXR3kzaS1FMTc2STZEOW5GVnFyX1NycnYtbG1DTEw5WV9HSTQ?oc=5",
+      "source": "Reuters",
+      "published_at_utc": "2026-12-15T12:01:28+00:00",
+      "topic": "Fiscal policy"
+    },
+    {
+      "title": "The factors driving ‘le spread’ ahead of French elections",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbXN6WXhzM1dsaGR4NllGWFFIdWJ5LTAtbGd1WWpQb0c0RHQwVkRYTTdpR3lUazJNRkVnMVI4Q3lkQy11bDFUa0NkWFRxWndoS2dwRXM5UWZCZ216ZTRRX0FpdjAyRzNWVXFneGZJRmxiUVpWNGswR0FHdEdHaWxmVmVId28?oc=5",
+      "source": "Financial Times",
+      "published_at_utc": "2026-12-15T05:00:17+00:00",
+      "topic": "Bond markets"
+    },
+    {
+      "title": "French business chief warns of worsening jobs market",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOT3cyb3NCUi1nb3hNV2ZIa0N3Sko3YWVsRmVBamdGQjFpVkZEV0I0QjJrbHFWZ3RGaVh6RzBkcGEtNTZvd2hJWHFBYktSN1JSd3JqejhXTHlVSDdnZk9GWXJhRG01YzhiSmhEREJxTUQ0RGN0cEFSWmJOZkNxaE1uUUlXWWk?oc=5",
+      "source": "Financial Times",
+      "published_at_utc": "2026-12-15T05:00:09+00:00",
+      "topic": "Fiscal politics"
+    },
     {
       "title": "French presidential candidates promising \"some kind of magic\" to bring down debt, expert says",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMmdEQjBrT0NzSzZVZVlXOWREMk9GZ1g2NlJnX1VZWGdlTlprai1LSWJnQ1ZLczJiWVVFdUxGMFdZNkVoaWdBWDJ2NlNTb2g5a1hUdl81RnlDdHA5a1ZFemsySFJRNHI1dUdDTktsRHJ3VXp6NWsta3ljUE9FUV90M3N2N0gyQUM5SXBJN0g4OVVVRlVUZlZGZ1RMZEZJRHhYMlRhOFVPRVl0MV96RmxnTElxaFJuR3B0VEE?oc=5",
@@ -10,10 +31,17 @@
       "topic": "Fiscal policy"
     },
     {
-      "title": "French PM survives new no-confidence votes in budget marathon",
+      "title": "French PM survives fresh no confidence votes in budget marathon",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaF9DYkhUWk9pdXJJUUVwMG1XTDhGLUp4aHB3YldlRjdXTnNvWjVLdEVvZDh2elhNV2o1SFBQTzByRmRIRTh1SVdIQ3pQbHFodHQyV2tDVXBZZm1pMWxBWTJieUE2ckx3UVpoNlpmM2k2OWp2NWpFbVlyRTk1bEZRb05WR0JIOEJPQUhsLW5mZVpic2JTZ0RBSVJjS3RlSmVL?oc=5",
       "source": "RFI",
       "published_at_utc": "2026-12-14T16:42:09+00:00",
+      "topic": "Fiscal policy"
+    },
+    {
+      "title": "Macron’s government survives 4 more no-confidence votes over budget By Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQnc5X0huSnlSdkM5UXZFb0NqTm94amc5cGE3U0tTN1BtUjRfNjczMUd6cmZhNGNGX1dBUlV6UVljMmd6QlZEX0QyRXA0b0djLWZtakdNT1Q2dzg1dU5iazFLVWpHaWswZ1VIakx2N1M2ZDBmUkpSOVZDWXg4UFhZUEpQbV9FS2xLRjZDUV9nRHdmTUpXRmc5cEs2NGJWTzBRdk4tLVV3?oc=5",
+      "source": "Investing.com",
+      "published_at_utc": "2026-12-14T14:23:20+00:00",
       "topic": "Fiscal policy"
     },
     {
@@ -35,6 +63,13 @@
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORkVDeDJuaVlnUVdVRHRiWHJFWXVlX0pnNmlKQUVtSGRab3dvOGpfX3V0ODNMdWtFZ3FzUWFyV0FrMzVCa0NqTlpKU3VMM0RCcmJFSzNwb0psRG9ZNGpPekpWMEFsSnI1YWFhalpZVEhVS0JaUnlKaHJ3amo5MXFKWlBPb2ZDZURQeEJiMXVVcmpnMHJ3c1RxNGxB?oc=5",
       "source": "Reuters",
       "published_at_utc": "2026-12-14T13:52:32+00:00",
+      "topic": "Fiscal policy"
+    },
+    {
+      "title": "Budget 2027 : pourquoi les 49.3 et les motions de censure contre Sébastien Lecornu devraient se multiplier cette semaine",
+      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPODRsUkc2Yzd2TVpmY2RHWDlsTTJsakpuYVZxWHU1SUpwbGt6bVljN2tJTWIycUJURHBrWWF5dEdPbzVBSHp6aUNPcDd2Rnl4WmkzVTBxalN1SjMtSFRKZmd4VU1qVDNnWkJ2T2lMMlVseVQ5a21KUkNMTlR1THFLUlVsazFnVDNPSXp2MjlzakFwOGI0RFVPSlVPdmNPQUxaUU1Lb3VDc1I2NjQ3anAwaVp2S2x6Q09OeGR1d05QYmZuWkk4VlFzbDVFS0NSNUUzUFdTT0Z5NFJfTHRxNWtkeWJXc2hSZ0FHeG5YUThPanB4Yk95M29IMWFWRnh1NXBOUXRrMEY1N1dyM18zcmk1Y1dUWlBDbVlvWUw4Q0lsMkxONEtaWS1NNm5EU0dvQ1VIMU1uN2RNVS1FS0dGM2o0?oc=5",
+      "source": "Ouest-France",
+      "published_at_utc": "2026-12-14T09:30:49+00:00",
       "topic": "Fiscal policy"
     },
     {
@@ -136,46 +171,11 @@
       "topic": "Fiscal policy"
     },
     {
-      "title": "Le Pen's party spares French PM Lecornu as he forces through budget",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdFJOQ2cwcjJ6Y1V0TWQ4MTVQdWREU09HcS1IUTBSM24yY2h4YmtmQnU2elhON28xTHR6ZXBjZWJwSndvMmczMERyYmtkS29WeDBnakFvT0NXQ1pDSm1BYVhoR0ZBYVNEWHJlZHpRSlY1TkV4d3hlUkZKNmFMdEU3V19xREhHMHJ6YnZSazljdzRqZzNtTm9lcGRWQzJ0U0IzT1VBQmdn?oc=5",
-      "source": "Euronews",
-      "published_at_utc": "2026-12-11T09:22:39+00:00",
+      "title": "Budget : Lecornu face à deux motions de censure, le gouvernement joue sa survie",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUUxhSEJpS2l4X01jZ3JFT19qMTJJRjZocEhuSHdrLVB3amVrRWhzYmQ4RkttTm44UkJfUzE0alBzVGpod19XMDhJcWZ6QU1XVlR5VFBfTTFYLWF1NGpVQ1d2OFNxSVNpOXg4TkJLTWRRa2s3OS1oTmRqdnJsTlNmWHFIVFRZbmpkNW5xUXAwN3RJV0VFMmJOdnBTRHZYU3kwN3RJd2dxVDIzTEVld0lIZjZyYV9uQ0dtTzdKdVkzN2JmUGhaUGYtUA?oc=5",
+      "source": "France 24",
+      "published_at_utc": "2026-12-11T09:40:37+00:00",
       "topic": "Fiscal policy"
-    },
-    {
-      "title": "French Premier Nears Early Budget Win as Le Pen Threat Persists",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcF9RMGZ2WG1NczB6b3RaTFhFWlJPMFJUUDVQaXZIVWxPQ2FuRlRjN0FaZkFIMEVtM1FCRHU0UTlFaHdBOVNBNkkzR25scmRkZkVzYjROdHJJUFktRmFmWVQ5TjRnY1NtSU9jYkRYMHMxc3FlbWt6ZXJxb2xZbllVWk4zNWlWVDVSSUNPMWtqbUJrckRWYWdPYXRBczNQYXZsMmxaV0p4RnRMX0FnVHVPSnhGR3M?oc=5",
-      "source": "Bloomberg",
-      "published_at_utc": "2026-12-11T08:46:00+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "Budget de l'Etat : \"La perspective d'une crise financière est, à cette heure, écartée\", se satisfait Sébastien Lecornu, que le RN ne compte pas censurer",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQd0YtcU1KcXZYWmhNWUtuUmJEUE1McmItSDNLYjBuTTF1S1JjbzM1aC1aZUJGNFIySEhDSnVLUkNEbzdiS2FTMTdBejV1bjQtcTZtTjlOWVZqeHM5OXg0Z3hLTkhnSVZ6amZvQndCS2xpWk15TGtiZHRwN0ZPT0ptUHNiUXo2N1lJNlFrN2xRUXhLcnU2SHRZMFhMaXFMQm5obTRYa2U0ejZrUFJjR1JsNkVnYmxhSkZpX1VZcTlVQ2ZvczQ3aS12SU1UVVlrX2xJNkVlUEZCcTVaY3A0b1FISmowZ1dVZHBVN2t1eEZUdERSQnJDWjJjbHR3?oc=5",
-      "source": "franceinfo",
-      "published_at_utc": "2026-12-11T05:40:58+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "Lecornu to Tighten France’s 2027 Budget by an Extra €4 Billion",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOekhGVTk2bnUwTkdTNktkcFlsMUc0cm1HZ09wRUx1d29rNkM1RG44bDRMTUFjOXllaWtyTWw1TERYSTNqRXluWFR4UXk4YXVLMkpoaVA3ZG1kMFoteHNSSEhSeUhWWnhiZXFOYjAtZ1RJUTJlcFRCNkkwUGNHZi01MUcwQUJoWXZxeDVYOWNYUkE1WEMzdE1qZDAyOEZYUnpYX3ZtRHo0OWQ3ZF9JUEw0MlJB?oc=5",
-      "source": "Bloomberg",
-      "published_at_utc": "2026-12-10T20:42:27+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "Motion de censure : le RN épargne Sébastien Lecornu mais garde l'abattement fiscal des retraités dans son viseur",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNMEV0MjlNcVkzeUI1aEFqUHZIdk8zYnVjRnViTDREVkJzV2F5WUhyelhBY0xZMDFVWW5haVJocDJaY016ejRlbnpKM2c4ZEkwellrNkdqREVPNlcxcmkxTHQtaVdCNHZBVXQtek9hWGdWMk8tRWgydFVRVHBOTkJSM1E2NHZTeVBuanpsSGd6Ym1CWkdLZTMyUkZlNFQ5WmJabnFjNklRdkxjdGxRdnI4dUhGTFkwLXJManpNSXo0ZTBNYy1xN3VWNW5aUFdlcmZTQ1ZnMnkzbkV5bXZRVGt4Y25KcHpuOWxncGFKUl90Zk1tT3dGMlc5Sw?oc=5",
-      "source": "franceinfo",
-      "published_at_utc": "2026-12-10T09:47:41+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "Le Pen’s National Rally Won’t Back French No-Confidence Vote",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYVRIYl9WMzduT3VTZjBmMVotbzBrS0ppdHppUGtkX3NkcTdHT0tWM28tRUl2Z2d5cjdVYmgtUEFIWjF5YWVlR1NzV09lTzhvdmhIeVVQci0yd3VrLVIxUk9VVHNSUVh1ZWFITkN3dVo4VUJDcXladzhEaUptRDdZUWpLd28yUVJOWGd5T0JaOTZRN0lVczBNZDRRa0Q0UjhwWWlYQk43Mzc4MkltZGVwWDNiRQ?oc=5",
-      "source": "Bloomberg",
-      "published_at_utc": "2026-12-10T07:45:00+00:00",
-      "topic": "Fiscal politics"
     }
   ]
 }
