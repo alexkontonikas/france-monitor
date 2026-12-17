@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-17T01:49:52+00:00",
+  "checked_at_utc": "2026-12-17T14:28:39+00:00",
   "source": "Google News RSS (English and French editions; approved publishers only)",
   "items": [
     {
@@ -35,6 +35,13 @@
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdnJtVTZNNEE3S3lnVVNjN3B0aks0TUhuRDlTQ1RaUVZDT0hNRWo3Y2wyRFdaZVg2QmhZMDZYU2VwQlpwY0IzVFV6M21uaFRkckdiNmxnSmhIS3hmem1BQlBMSFJWYnpHV3JlSzVNclR4dnRHekluaWJuQlQ0RDBsdTFfaGwxMXVhUkNEQl92XzVQRS0xSzJiNDJWYWI2TndwZGY1QXJ6Rk41Z2c?oc=5",
       "source": "Reuters",
       "published_at_utc": "2026-12-16T16:54:04+00:00",
+      "topic": "Macroeconomy"
+    },
+    {
+      "title": "« 2027 s'annonce à peine meilleure que 2026 » : l'économie française engluée dans une « morosité persistante »",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNjNHc0F5Vjl6Rm40RWM4WlZseXo1VXlZcDZQek1NTmVtX3NzdVNNQ0tEUXpYM3hWWW1yb2hLZTMtMXRQOGdFb3dyVjZReWFUenhzaXlFRDhJY3REcldSY0ZtZWFaZkRyZ194bExfc05YMmVuTFhZbngyX1BwQTZwcnRDczVPcmtBRGE0RFE4S1otdXNiZEZtc2dxWE5NeWtzS2R3cTlfQ3VwdXdrWnJTWXQ2WURsdVJOTG5FODI4anJFVzBpSHpOVGFYLWh0WGZXZ09VSDJ4eHZZUy1tdVNlcFB0YXhsRHFHbWhER25tVQ?oc=5",
+      "source": "Les Echos",
+      "published_at_utc": "2026-12-16T16:00:41+00:00",
       "topic": "Macroeconomy"
     },
     {
@@ -129,6 +136,13 @@
       "topic": "Fiscal policy"
     },
     {
+      "title": "French PM faces new confidence votes in budget battle",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeVBhVkNfbWNNOGVRaVJjeFY1b19QQWpna3JrTUVEV01RWkFkTEdUWmZMckhMcGJGZVpRLXZENC1VZXNJdGNGczV1c25DS3F4OXNBWGZMdk9VbmxZa2FOYTNSR2ZBTHQ3M25kaU9MbmRkeFQ5a2NWa0VNZHZ1ak5JUW52RXNITWU5NjJnSkZzeFN1Z09vQ0NyZ0QzenY?oc=5",
+      "source": "France 24",
+      "published_at_utc": "2026-12-14T10:50:35+00:00",
+      "topic": "Fiscal policy"
+    },
+    {
       "title": "Budget 2027 : pourquoi les 49.3 et les motions de censure contre Sébastien Lecornu devraient se multiplier cette semaine",
       "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPODRsUkc2Yzd2TVpmY2RHWDlsTTJsakpuYVZxWHU1SUpwbGt6bVljN2tJTWIycUJURHBrWWF5dEdPbzVBSHp6aUNPcDd2Rnl4WmkzVTBxalN1SjMtSFRKZmd4VU1qVDNnWkJ2T2lMMlVseVQ5a21KUkNMTlR1THFLUlVsazFnVDNPSXp2MjlzakFwOGI0RFVPSlVPdmNPQUxaUU1Lb3VDc1I2NjQ3anAwaVp2S2x6Q09OeGR1d05QYmZuWkk4VlFzbDVFS0NSNUUzUFdTT0Z5NFJfTHRxNWtkeWJXc2hSZ0FHeG5YUThPanB4Yk95M29IMWFWRnh1NXBOUXRrMEY1N1dyM18zcmk1Y1dUWlBDbVlvWUw4Q0lsMkxONEtaWS1NNm5EU0dvQ1VIMU1uN2RNVS1FS0dGM2o0?oc=5",
       "source": "Ouest-France",
@@ -138,13 +152,6 @@
     {
       "title": "French PM faces raft of new no-confidence votes as he desperately tries to force through budget",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWm9NbG4wbUt5ZEt2N1A5ZkNJRXdzZ3MyQV9oUVlpeWVZNUI5LURoWEVjZXJfTjdWQzM2RTNJaUp4S192SGlCN24tcEFmeXoxLWsyWXBIald0RF9LVUt2Y3k5Y2M2ZUZPTTBLNjl6N2FkTS1ERzZaNE0zQnZTQ3R1bmtEMGU4VnhHVC0yVWRvQjZvSnRyX3NzSW93bG1CNm41cnp2WHJuYjJ2aDhwUm9QYzlhVy05RHlUakp4UFZHbjZ5ZTlZZFp1dzNDMEdWVmtkODZINU9n?oc=5",
-      "source": "France 24",
-      "published_at_utc": "2026-12-14T09:25:26+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "French PM faces new confidence votes in budget battle",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQ0gwMjJxcmhuMEc0OWNodHB4eE9PanY5dnh4a1BMWEp5bURaRTlZay1aYmRNc21aekE3MnpQcEhYLXB4OWJ3T3Uzc3RDRVE2VWVrVGJYNHVlVkVnSVJld1B0cm1LbXo4R2ZPOVBhcnhxYk5ZLXJvQ0xYOE16RDY0YjdJYmNzazEwNmszaTQxR1A2QW4tdGR0aDE4MEJ6VkxNSVE?oc=5",
       "source": "France 24",
       "published_at_utc": "2026-12-14T09:25:26+00:00",
       "topic": "Fiscal policy"
@@ -168,13 +175,6 @@
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQYllPTzNvV0E5ak1HMndROXp0ZGh1V3dETkpyNkR3QU9oNGY1SFlHdjRGWUI1bWlpWENtMHVZQTRTRDlMREJFdy1FcV9FeFQ2Q1pGcEZFS1o2SkpYRllvU01xNmwyS0t6OW9qMjFTbjBvVmExdUlWSVhnM3YxSlFJcF9JV3pxd1ZjeWVHWUNWbTMxcTJUN2l0VDdpMjdtbGM1bC1NUmg2UjZQY0ExS1d0SF9tLU1SaEFuZGxSZmk4c2U4cldkanJKakZoalIxN3Q2bjRxOGwtLUM2a0E?oc=5",
       "source": "Le Point",
       "published_at_utc": "2026-12-12T07:00:00+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "Le Pen Drops Premier Ouster Threat, Eases French Budget Path",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLUgyazRfRUxyRHlQRXBLVFVLekN6RXQxSzAxVHprVzYyMzEzbEx6V3lIa2RvNTl6ZHQ0UHpEYUFIUDM1WnZNTlMxMUJXeHZwMWZoSUtudHE0YjlsNnRSOWNjOHB1MWhRMDdlSXdrZXluWmVReVB0bUNrYzRLZTZjaDlRcUV3NW5pZG5XRVBQaDFoQ19GNHdzUDhwV2poVkJGQ2dDblVza09EUjMtN2hZN2lJVml6UQ?oc=5",
-      "source": "Bloomberg",
-      "published_at_utc": "2026-12-11T19:01:49+00:00",
       "topic": "Fiscal policy"
     }
   ]
