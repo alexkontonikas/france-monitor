@@ -1,7 +1,28 @@
 {
-  "checked_at_utc": "2026-12-16T18:07:02+00:00",
+  "checked_at_utc": "2026-12-17T01:49:52+00:00",
   "source": "Google News RSS (English and French editions; approved publishers only)",
   "items": [
+    {
+      "title": "French PM rams budget bill through parliament after surviving no-confidence votes",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcG1BUG54aWdPaHdWbG5zQ05DRGY5TEw1RC1Ldk9WeHBWSFB3VGlKM0RkV3h1YmtFSTBHSE80X1ZRalhmN3h5NWRieXRZdDNTNjVTT1BFQi1YdFVzd0dVdHhKZVJUREdyRVFuLWY4LXdrajBqOC15RVI5Vy01NzNBdk5jN0ZrZHF4eWp1V1JheHplQQ?oc=5",
+      "source": "Reuters",
+      "published_at_utc": "2026-12-16T22:15:28+00:00",
+      "topic": "Fiscal policy"
+    },
+    {
+      "title": "French Premier Survives No-Confidence Votes in Budget Win",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYkJ2WG5hY2JPWDlucVBlaFhBanpTcDE4UVltVEN5ckFPMURhVF81T083NGxnZ1Q3bmhWaERsdmZvZGtUaWg0V3YyWmJCUUFBNHoyT0phc3NCNm12RnphX1NvMUd6UkxwR3NkUnJSVXRLSE5ZbVJCeGFVcFluZDlGOUx0ejYwek53clNrbkcxYjVDMjhlVmlaYUFtTG8zVmJtMUxJanBJM0trVmM?oc=5",
+      "source": "Bloomberg",
+      "published_at_utc": "2026-12-16T20:51:06+00:00",
+      "topic": "Fiscal policy"
+    },
+    {
+      "title": "Budget 2027 : derrière la promesse trahie de Sébastien Lecornu, un choc fiscal de plus de 50 milliards d’euros en trois ans",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1GYUYwOVFhcG1vZF9OVWRCZU55anZmQjQwT1RkQTNFSkVxQThfTEJsbEwtUHFrTUVkSmw3T00wWWF3dFM1aWN2R2FadmVXRENXRGc3Y3hVZ0ZUbXo4emoxeEpIaGZsd1lSTUJ6RGpzcjFsbUFKRTdZeWxXUHM?oc=5",
+      "source": "Challenges",
+      "published_at_utc": "2026-12-16T18:05:00+00:00",
+      "topic": "Fiscal policy"
+    },
     {
       "title": "France's economy to return to growth but outlook gloomy: INSEE",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPS1FWRU4wMEpkejJfUGNlTzI1R01wbURQdmR6bkk5ZUtmN1drQ2VlWTFwdU1LOE5uS0lMa2ZfVzN3UGlpYU1kc19sXzl6TGx4V2F3ckJpQVMxWmxYQjM3elBtdElLWDN6T1ZWb2RnZU03TGI4RGFZRi1CUDRkbzVod042dUxpY1VfRGRDWGJGRFZ6SVZNRWZBa0VvenpHN1dMYTdnMVJiaFd6aDdu?oc=5",
@@ -15,6 +36,20 @@
       "source": "Reuters",
       "published_at_utc": "2026-12-16T16:54:04+00:00",
       "topic": "Macroeconomy"
+    },
+    {
+      "title": "France’s Economic Gloom to Persist Through Presidential Election",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaGtuQllDNjhCdlJHMWdPU0FyUDVJeExtQ25UVzctVHBuWWFPc0s1SnRmSHlvM1E0b21tV3dwM3Uyem5oWFhESEgzMlJQdzRXOVNrNk9mWnRSMTM0SnQxMGRxTzg2SmpvTXhPMFFDVG0yWlJXdWVGZ1FyTk5SRXZjcmxXejBNYjdweFlQaThBR3NsOTQwLUNhX0loMXlBMFhCdE0yN3UxQ2xwVzFfcExEY1JjRUw0UQ?oc=5",
+      "source": "Bloomberg",
+      "published_at_utc": "2026-12-16T16:00:00+00:00",
+      "topic": "Fiscal politics"
+    },
+    {
+      "title": "French Stocks, Bonds Tempt Bargain Hunters Looking for a Bounce",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRDVXWklGYnpmZlFnZ3FYT0lVMXhjZkYzR3piclZyRVQtUG9MejlyUlVwMXZNQ0hwZXV4ZzJsNmdxYXU5eTIzS3haZkZiTUc1TjFuNlVLZE95b0dVSGVHVWdVbmRQX18teXBnSjdNZVhQWTJxQ3ZraUhWR194ZHoyMGd1X1RlM25kSjF3ZFdkcmNUeVZBeXFWRmR4ZEhGRjktRlVaSlg0RmxUUVhOd3d4VnFqYw?oc=5",
+      "source": "Bloomberg",
+      "published_at_utc": "2026-12-16T14:14:17+00:00",
+      "topic": "Bond markets"
     },
     {
       "title": "Canal+ Blasts French Government Over Tax Hike, Putting $1.1 Billion Cinema Deal at Risk",
@@ -140,41 +175,6 @@
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLUgyazRfRUxyRHlQRXBLVFVLekN6RXQxSzAxVHprVzYyMzEzbEx6V3lIa2RvNTl6ZHQ0UHpEYUFIUDM1WnZNTlMxMUJXeHZwMWZoSUtudHE0YjlsNnRSOWNjOHB1MWhRMDdlSXdrZXluWmVReVB0bUNrYzRLZTZjaDlRcUV3NW5pZG5XRVBQaDFoQ19GNHdzUDhwV2poVkJGQ2dDblVza09EUjMtN2hZN2lJVml6UQ?oc=5",
       "source": "Bloomberg",
       "published_at_utc": "2026-12-11T19:01:49+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "France's RN withdraws threat to topple Lecornu after new pension tax concession",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZzJVTUpxZ2wxWk13MVNFallVb0JEaDFrUGJJMG9fTmM4VnJfdFRLYzZZd09xS3R0bUI5a3B4WmlzSjdkQk9CMk5uUS1BOU1EMk96dUE0b2xwQVBYa0VMSUlyYzVCWVlsN1pGRDNGUkRyck1sYVdsSERkdm1sZnRrSUVmNmx6aVVFa2JBdzR2OHB2eDFYWEl2MGdOQXN1RS1yRWdIRDFpbDF0eFN4RnkxcjFNQTRCMGtCdlMweVV1ZlFMbTg?oc=5",
-      "source": "Reuters",
-      "published_at_utc": "2026-12-11T17:40:35+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "French PM forces taxation part of budget bill through parliament",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMngxYjlUMTJ6d1llQVExbEVTd0dENTRlRENURllnZFFzdUswRlUxVkR0OWxWMXV0N1ZCRDFRQzFjMnR6RDJYXzdNVFVoWXlpRDdRU3ppb3JEYkhNZEg3RjM2UTZuUk5IVFBrd3BPNGszMVFzQWJLV2VCUksxdjVUSUlIWlhvMWk2ZGx2MHJPNk1VQzVlXzVLV2Y1aE05ZXB6ODlrc2tR?oc=5",
-      "source": "Reuters",
-      "published_at_utc": "2026-12-11T15:41:20+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "French PM to face new confidence vote in budget showdown",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOd29KQkxkTjhzcFJQTmx3TlVPMmdZV0twY3lndll1aFlZckxHWjNZdFU5dHpYZ1RaYUl5OURSU0lYUmVVZ2JZWkhGZnZKYUp1bzhVUEF6ejUwN2daRTNuLVc1Z1JEcWVENV9Bd0w1MHJXWUE0YklYTlMwdW9KdVBfWlp1SDlsVC1KX0JMaFJPdTF1RmhtanpOdGdtN2ttbFpSM2VoYmYtUGw5NWY1M2c?oc=5",
-      "source": "France 24",
-      "published_at_utc": "2026-12-11T15:33:28+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "France’s RN withdraws threat to topple Lecornu after new pension tax concession By Reuters",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQa0xPLWZKNjR3TlNfc05oc0diRGVSMTdJZVRoUTN4MWQ1SkI3dkc4eDVkZXJEd3ZPV3VGTHRMdEE0LV96Z1c4VG8xWEdNckg5VmlNTEg1YS1GMFdwdlNsU1lBb0U3bkxmUE1ZejVzNzhwRzVBc3g0aHExWW80dkpwOGlFMEVyYkctRG0wTEJvN1QySzRiZjhFMFpyUERIcElvdm5ndzg0aGRNM0RLYjA5dldDcEdXNWt0SmhTeDFCWFViN1F1NXpFcVNWZXd0VGFtMzRV?oc=5",
-      "source": "Investing.com",
-      "published_at_utc": "2026-12-11T15:07:06+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "French PM Sebastien Lecornu survives two no-confidence votes over budget",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQaVk3YllScXFpSUlVemRybjROb3pBbmxBbVMzby1PdWJqSHpXQllUa1podW1tQXFkVjdXVzljYXFhQUZmOTB3cVVfMGJGUFMtb0Fsdkl3NHlYWDh3U193WVAwUVRtQ2hLUXNJanJNcG9SSS1BUE5JZDFwRVctQWViSXJDTHBnekxtNjg2NGVreFNmeXVvelBxYUxTSU80amttTlF1VEhhaVBsd2M4MG1TaDNJMUpOaG1NOUMyTDJ1UWlyV3B4SWFxS0k2LWhYclZiNHFSdm5qanVyVF9zd1NDdlFZT3dwdkpxSFJxZdIB8gFBVV95cUxOeDBvMUIyVVNNZUZWc1ppeUVQUTZuNDJ1QXpkejhZanVITVVBMFExMWh1SG5xbjdENy1xUGgyak1zaUpuTm5oV3VaVElNVUhadWY1M3FpUVZxNlNJUE8zM1lEVEUwQUkzYmxIZldxTXBieC13eDRIUHZYTXU3aThLMUppWWpYdjhLdDNycXpjcDJmYXV4MFRaTF9zWnNXT21XdUNwcEpTNndnam5WbVd5Z2k0dDl5NXNiWHk2TDNZZkRnd2o3cy02NWRLZ0FPdFhycG5uMlNGNVRKYVR2OEVENDVJYVl1Sm9tWDNVZk1lWWEwQQ?oc=5",
-      "source": "The Economic Times",
-      "published_at_utc": "2026-12-11T12:56:15+00:00",
       "topic": "Fiscal policy"
     }
   ]
