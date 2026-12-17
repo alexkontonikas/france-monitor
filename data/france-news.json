@@ -1,7 +1,14 @@
 {
-  "checked_at_utc": "2026-12-17T14:28:39+00:00",
+  "checked_at_utc": "2026-12-17T21:21:49+00:00",
   "source": "Google News RSS (English and French editions; approved publishers only)",
   "items": [
+    {
+      "title": "France’s economic woes deepen ahead of uncertain presidential election",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRkVwVE5uejJIUHhiNlk3a05Tc3NFS1BPUF9oRHFlczFpdzc2b2xGM2pCOEZuOTBTbC0wVmFFVkx4UmhLSEQ0Z0I4MmZzeGpKeldRYjhsaWNIWk5mWkZabHhIM3drbXR1eHZxX01zWk0ySzVhUW45MmhPeG5WN25BX0dJNXA?oc=5",
+      "source": "Financial Times",
+      "published_at_utc": "2026-12-17T06:13:53+00:00",
+      "topic": "Fiscal politics"
+    },
     {
       "title": "French PM rams budget bill through parliament after surviving no-confidence votes",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcG1BUG54aWdPaHdWbG5zQ05DRGY5TEw1RC1Ldk9WeHBWSFB3VGlKM0RkV3h1YmtFSTBHSE80X1ZRalhmN3h5NWRieXRZdDNTNjVTT1BFQi1YdFVzd0dVdHhKZVJUREdyRVFuLWY4LXdrajBqOC15RVI5Vy01NzNBdk5jN0ZrZHF4eWp1V1JheHplQQ?oc=5",
@@ -63,6 +70,13 @@
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZUVYQVJZdXVXbmlXRUR1VG9Fd0dacWhmRUZTVDhmY1pablJZX2czM19yY2hzaUZIMkpWTXVWZ3pjVlc2WERfVVJxRTFrOUJUVmkyU0UwaHQ4UjNfTi1iRElmR2I0dTRuUjFYZ0EzdlBOczFISlNDakh1dTVMOW5nSDdEY0RwVkgwSWlXbmtKem1fM0cxZVQ5RFlfb3p5U0FrSFE?oc=5",
       "source": "Yahoo Finance",
       "published_at_utc": "2026-12-16T11:28:28+00:00",
+      "topic": "Fiscal policy"
+    },
+    {
+      "title": "Après la charge de Gérard Larcher sur le budget 2027, Sébastien Lecornu sort de ses gonds et fustige « l'acte II du bal des faux-culs » au Sénat",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOeU9QaE9NQzZEMHdVdmk2aEptb05fSzRnZzNGelY0X0RlMmlpVHdjRkFrZC14d002M20yVXF2QjZDOWIwdTRkZlRlRzF6UE1vVEx1bm45ZWloSlp1bkJWY0kwRHJtcVQyMlNRN3hhS0xISlZPaVdJaWNVT29hN3dVd29oWXoxWjlFNTU3NUVHcjYwalZmYm9QdFRtMkRySkphMFlueUp3OWJRQ2MwekJNX01JWVVHRGZCZEc5RjQ0YWhtOVRfbWlHZ0ZFNHU0d2h6ZzMtUGQ2bHdJamdMQ0J4OFY4QWNkYnUwbHJnWnBkdzBWRUUzNW9xNE5hMHpZYkRrRloxRVJRaFpqa1BEN0ZENHp5WDBjaWs2WS1pQzUwcw?oc=5",
+      "source": "Les Echos",
+      "published_at_utc": "2026-12-16T08:27:12+00:00",
       "topic": "Fiscal policy"
     },
     {
@@ -161,20 +175,6 @@
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSnQxQlpQNHkyWUNwdXlzTzdUWUw4OURCbU8zYmVOMzRFbFBKdllHOU1lSzYtNmdqYVBUelh6aWRNYmRRTkg5YXFEcnM3MXVvdFlNYUw2TGRHU0RBdE5reUFma2VhNU01Q2pHUEMyQ2VidUhVVEZHZjRyX2xQS055dkppak9MNHRZelloRE5hVmFRbUV2QTlZYlZWM0xtODVxWk9HOWdvZHRHWEVnd3BpZlMyQVE?oc=5",
       "source": "Bloomberg",
       "published_at_utc": "2026-12-14T04:00:00+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "Budget : la France évite le drame au prix de la médiocrité",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQmlTNlJmUnF2X01aYkhEUnJhb0ItNVVXemkySV9RbE5UVW5aZC1FdGpYZWRKaUg0Y29uX0FubFotbElHN0xFNjBYakk3aW1hMWdHMm9ZT2JSMllETmlpbXdwdi00VWtZUmdzUzlYcjZOSmFwbHBPYlRkZjVMTVplZGlQZ1o4R21oWjhmWUF4UzU4c0RO?oc=5",
-      "source": "l'Opinion",
-      "published_at_utc": "2026-12-13T18:00:00+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "Dette publique : pourquoi les marchés sous-estiment dangereusement le risque français",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQYllPTzNvV0E5ak1HMndROXp0ZGh1V3dETkpyNkR3QU9oNGY1SFlHdjRGWUI1bWlpWENtMHVZQTRTRDlMREJFdy1FcV9FeFQ2Q1pGcEZFS1o2SkpYRllvU01xNmwyS0t6OW9qMjFTbjBvVmExdUlWSVhnM3YxSlFJcF9JV3pxd1ZjeWVHWUNWbTMxcTJUN2l0VDdpMjdtbGM1bC1NUmg2UjZQY0ExS1d0SF9tLU1SaEFuZGxSZmk4c2U4cldkanJKakZoalIxN3Q2bjRxOGwtLUM2a0E?oc=5",
-      "source": "Le Point",
-      "published_at_utc": "2026-12-12T07:00:00+00:00",
       "topic": "Fiscal policy"
     }
   ]
