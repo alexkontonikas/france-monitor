@@ -1,7 +1,63 @@
 {
-  "checked_at_utc": "2026-12-17T21:21:49+00:00",
+  "checked_at_utc": "2026-12-18T14:03:07+00:00",
   "source": "Google News RSS (English and French editions; approved publishers only)",
   "items": [
+    {
+      "title": "Budget 2027 : les experts du Haut Conseil valident la copie de Lecornu mais recensent 27 milliards de hausses d'impôts",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQM05HZ1JKT0JVQUlGNEQyVjd5a25GSUpwNjNYeTBZMjNuUER6NXRWOWdxbFd2a1VNQk8yMHlNNFQwT0p6dHliSnBhTlE0NUxWZnE5bFF6NlZfVzNhYVdOOGtTV1p3dndaaFJha2ljWGRhREVkZm9hb25iQndabHVnN0lLdGJyd2NUb1ZmX1RKeDgzeUthNWVGbjd0akdlX0VhN1dlSzhUNE5tb3FHbHhjeXRibXJtZkt2dF9jeXdYbER6MWNTT1MwQXoxYjRybE5sT05HQmdpTEdfVnJnWWJseS1tQUtRQ0hVX3FLY1NPVFZaWmNMZEEteW14LTUyQTNmMzgtNXA3cUUtUzI4?oc=5",
+      "source": "Les Echos",
+      "published_at_utc": "2026-12-18T12:08:12+00:00",
+      "topic": "Fiscal policy"
+    },
+    {
+      "title": "French audit body says government's 2027 deficit target entails risks",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVTNhNHV6WGVJZDdGQTg0d3lQS0VqSU9EblFmY0pvSG40QzhLRjJ5M3pkNmVuMXg3c1dUMTBMT0dwOV9YeHdCaURRNG9Yc2NvSG1RWXFmYXdjMERnZ3pDWk1VS1JlZk1zbnlMbFhYaFZmbWNGUzVLZmgwN0J6LS1RQ3NSZFVsYm9IVEE1WmVLSEZjd3pPWm0waXVDYktodFZIaE16RWV0TEJTeVBGb3pTcUEtNVlGMERz?oc=5",
+      "source": "Reuters",
+      "published_at_utc": "2026-12-18T10:15:01+00:00",
+      "topic": "Fiscal policy"
+    },
+    {
+      "title": "Bank of France cuts growth forecasts, warns of energy price surge and political uncertainty",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPMmpDMTk5R0lIcU9YQkpGbkxiaDN3QTFqME9RYVBGUFZSYnRobS1yT191bUpvbHVBNFo5eXJyeVM2eVNVdk8zb2ZSS0pjUnhwaG1ZcDVjNXR1OHdXVHk4LW56cm83cnFRME5LVTNES3VHMHZTWmJTQUJJMGJCLW1La1hkN09UZnJXdHZOZnA4ekFEcjR0UWd4MUVXWlV5c3QyT09qX2REdkJGZzZlQlVYU2NMMW9tc1FoZmZ5YUlZRXM0YldfZUctNVZzMWJJZno1WWE5NFFVUTdxSXpUa1VaT2NralNFbzlVVGJEajIzalFZbDd4b192TGk0Z9IBgAJBVV95cUxNdWp0M0VQN1pnaUtUZmJDU2FNLVR4NnBPd2VOV0pxSUdtZExGbXZXNnZQUnplTFllU3BoOTItUHphUTNaU3NVVU5KVS1IYjhSX2FtcFFyMU5CcXZua0pURTBIWGtYX1hoVUZxY1Z0YVNvZUdXcmFNYTExLVRuVktBR0VVdUQ5b0VnT3BVc0VkV1VmeUk1SHlnMTNqVkpOT2QtT2VUMnZQNU9SWThsTnB0cjczdXpPenBoZmlWQnJsS2dtVzAzaWxYWGR2Rm16VDdUNllwd2VTdkFWRnloUll3amJjOFl6UjdmN2lPSG5MaWwwbjR6OWxJckdURHZnaGIz?oc=5",
+      "source": "The Economic Times",
+      "published_at_utc": "2026-12-18T10:08:37+00:00",
+      "topic": "Macroeconomy"
+    },
+    {
+      "title": "Dette publique : la France frôle les 120 % du PIB, un nouveau record",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNclo5dnZUM25TX0JWSlZYMTFTRkVGN0pQNUVNV0Z4RE5NNXNoM3VTSVUybkZiMGREMGlLeTRPZmVTOXN5Nm9UOFVlQjRfRTh6cGlFSGdkeHlzcW1FZG1EajZ2djBjVG9SdXNmLWY2SGRzQVBWb3N3QWxja3FKS0VOcVRMWUdFdktyQWRWNUpzX0UzY0ZRSTFKYzhRY1BKRC1aTnZoY3pRX2ZLd1RzcjZ5V3NqRlYweDB4NFFiVGxTUjJvYnE3YlpV?oc=5",
+      "source": "Les Echos",
+      "published_at_utc": "2026-12-18T09:21:59+00:00",
+      "topic": "Fiscal policy"
+    },
+    {
+      "title": "L’explosion de la dette publique française expliquée en quatre infographies",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdVVraUpJNVRjQWU4SDFlamJxRDZzNFhqVWZTb05LanJKVklIeVpEV3ZrYjJzQ1E5NFhfcDNaU2RUQlZaazRrRmFQR1VRQmNfR2lGdWtRRXJ1ZWZacXNVc2hLcllhcTJaZU00SXFoV3pYQmFoR0JZa2hmNzA1ZUVmTFU5Zm56WmhwaWFMOV9JMVZZeHpGRmtGdDZIR0dlZ19wUmxaOXp3dFlLWWlmRkxxU05VMW5lS3ltampRYw?oc=5",
+      "source": "Le Figaro",
+      "published_at_utc": "2026-12-18T08:07:00+00:00",
+      "topic": "Fiscal policy"
+    },
+    {
+      "title": "La Banque de France revoit sa prévision de croissance à la baisse pour 2027",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdG9zcC1NbktVYW1Ha2FrQm5qNzRhRl9jZ1N1STRJcG5vdUlMaDYwNWpWaG8xbGxHUG1BUkZJMkFzTDE5U1ZIRGpXY3hGOUZvQ25obGhYQUhueE1jZHRrWndXRWVGNGxRRXVRTDNYd0hGMmVhb1kwZzlPVlRIT0hFNHVLWmtydFJDR0ZxcW9DTGVkektCdmFoU0t4YVhrbnpnYk9qa0NqZw?oc=5",
+      "source": "20 Minutes",
+      "published_at_utc": "2026-12-18T08:06:00+00:00",
+      "topic": "Macroeconomy"
+    },
+    {
+      "title": "Plus d'inflation, moins de croissance : le nouveau cocktail économique qui attend la France",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQX2lZTnlFQUFneE1xb21saTA3WWd1Z2lmV1FWRWJZZ2EzSk42S0NhM1JLeDI3Qmt4RHFRbjNQV1NvREEtZ1h6OFZvbDJxQWtvSGJFOUsyU1RLMlA3Y1d5X1RYSFlDOG1DZGhNdndxWVBXQS14alZWUXFpdjZSYVlRNWlybkkyR1F6ZVdhNE9FN0YtZFJYTkVrZ01vMmZtNFp4SUdNRGdNS0VVR0NZc2lWLTBubVRadTR6eFRHSlFqbG9INy1qcXlqZ0pWQTY0MzAwaDlZVnlLNDh0cU5nSWxxdQ?oc=5",
+      "source": "Les Echos",
+      "published_at_utc": "2026-12-18T07:01:34+00:00",
+      "topic": "Macroeconomy"
+    },
+    {
+      "title": "France set to adopt budget after PM Sébastien Lecornu proposes more generous pensions",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOHBrVENHNnpVOG1LMVlyQXk1bVF3MjFSZHJYNHdMQ184bjNfMjhCVGhhcFpxTGM3NzhRaHNTc01rMVRlTnNjZXY3d09EQi1ZTURNeGVPeVhvQUQtY2JpdjVqcmJ5Y2RhajFjb1FPMTN6UVg1eUtIbFVvekh6X05KUURjMG0?oc=5",
+      "source": "Financial Times",
+      "published_at_utc": "2026-12-18T05:00:31+00:00",
+      "topic": "Fiscal policy"
+    },
     {
       "title": "France’s economic woes deepen ahead of uncertain presidential election",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRkVwVE5uejJIUHhiNlk3a05Tc3NFS1BPUF9oRHFlczFpdzc2b2xGM2pCOEZuOTBTbC0wVmFFVkx4UmhLSEQ0Z0I4MmZzeGpKeldRYjhsaWNIWk5mWkZabHhIM3drbXR1eHZxX01zWk0ySzVhUW45MmhPeG5WN25BX0dJNXA?oc=5",
@@ -119,62 +175,6 @@
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaF9DYkhUWk9pdXJJUUVwMG1XTDhGLUp4aHB3YldlRjdXTnNvWjVLdEVvZDh2elhNV2o1SFBQTzByRmRIRTh1SVdIQ3pQbHFodHQyV2tDVXBZZm1pMWxBWTJieUE2ckx3UVpoNlpmM2k2OWp2NWpFbVlyRTk1bEZRb05WR0JIOEJPQUhsLW5mZVpic2JTZ0RBSVJjS3RlSmVL?oc=5",
       "source": "RFI",
       "published_at_utc": "2026-12-14T16:42:09+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "Macron’s government survives 4 more no-confidence votes over budget By Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQnc5X0huSnlSdkM5UXZFb0NqTm94amc5cGE3U0tTN1BtUjRfNjczMUd6cmZhNGNGX1dBUlV6UVljMmd6QlZEX0QyRXA0b0djLWZtakdNT1Q2dzg1dU5iazFLVWpHaWswZ1VIakx2N1M2ZDBmUkpSOVZDWXg4UFhZUEpQbV9FS2xLRjZDUV9nRHdmTUpXRmc5cEs2NGJWTzBRdk4tLVV3?oc=5",
-      "source": "Investing.com",
-      "published_at_utc": "2026-12-14T14:23:20+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "French Premier Survives Ouster Votes in Boost for Budget",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONDJoWVBUM0RuSkdNamV6Tzd5Y1dFRUczVHRvakFBdHNEV05pZGtxc2FMVUROMGwwLVVCdDd6U2FsWWRLd0J4bTlFN1c2NmRvSUo0ZWFJdkIxeHR0MVNNcGJDWmJSeTdlU0cyZkhRZVREcGJmUmhSaVc2TzZneGpSLTRMUVhIRVYtT2RJUHpRZnBOSnZrQTgyT09BeWZVTDBQY3JUSlVQVlBHTGJ5MDVKOG9KZw?oc=5",
-      "source": "Bloomberg",
-      "published_at_utc": "2026-12-14T14:15:08+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "French PM survives dual no-confidence votes over proposed budget plan",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaE12Mkt0czdQVHNKTGtreFJsa2ZYUUVuZHlSX3Z6d3FXTEFlRlp5RGt3Y3VMQkthZUNkY3lDUGR3bWI4eVBURjFvbWtKMTBnQW9NeUw5bnhxa3VvNmQ2Vzg4U0M2cmlYbzg2U2xCOEdFRUliV0Q0YkFENk9OTEY2MVhubU9mTVZlbVZoTHU5YzRaMS1vaXM5NUxLLTM1UTUyRHhLS2pFWm1DaEoxQ0tLRnF1dw?oc=5",
-      "source": "France 24",
-      "published_at_utc": "2026-12-14T14:03:54+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "Macron's government survives 4 more no-confidence votes over budget",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORkVDeDJuaVlnUVdVRHRiWHJFWXVlX0pnNmlKQUVtSGRab3dvOGpfX3V0ODNMdWtFZ3FzUWFyV0FrMzVCa0NqTlpKU3VMM0RCcmJFSzNwb0psRG9ZNGpPekpWMEFsSnI1YWFhalpZVEhVS0JaUnlKaHJ3amo5MXFKWlBPb2ZDZURQeEJiMXVVcmpnMHJ3c1RxNGxB?oc=5",
-      "source": "Reuters",
-      "published_at_utc": "2026-12-14T13:52:32+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "French PM faces new confidence votes in budget battle",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeVBhVkNfbWNNOGVRaVJjeFY1b19QQWpna3JrTUVEV01RWkFkTEdUWmZMckhMcGJGZVpRLXZENC1VZXNJdGNGczV1c25DS3F4OXNBWGZMdk9VbmxZa2FOYTNSR2ZBTHQ3M25kaU9MbmRkeFQ5a2NWa0VNZHZ1ak5JUW52RXNITWU5NjJnSkZzeFN1Z09vQ0NyZ0QzenY?oc=5",
-      "source": "France 24",
-      "published_at_utc": "2026-12-14T10:50:35+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "Budget 2027 : pourquoi les 49.3 et les motions de censure contre Sébastien Lecornu devraient se multiplier cette semaine",
-      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPODRsUkc2Yzd2TVpmY2RHWDlsTTJsakpuYVZxWHU1SUpwbGt6bVljN2tJTWIycUJURHBrWWF5dEdPbzVBSHp6aUNPcDd2Rnl4WmkzVTBxalN1SjMtSFRKZmd4VU1qVDNnWkJ2T2lMMlVseVQ5a21KUkNMTlR1THFLUlVsazFnVDNPSXp2MjlzakFwOGI0RFVPSlVPdmNPQUxaUU1Lb3VDc1I2NjQ3anAwaVp2S2x6Q09OeGR1d05QYmZuWkk4VlFzbDVFS0NSNUUzUFdTT0Z5NFJfTHRxNWtkeWJXc2hSZ0FHeG5YUThPanB4Yk95M29IMWFWRnh1NXBOUXRrMEY1N1dyM18zcmk1Y1dUWlBDbVlvWUw4Q0lsMkxONEtaWS1NNm5EU0dvQ1VIMU1uN2RNVS1FS0dGM2o0?oc=5",
-      "source": "Ouest-France",
-      "published_at_utc": "2026-12-14T09:30:49+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "French PM faces raft of new no-confidence votes as he desperately tries to force through budget",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWm9NbG4wbUt5ZEt2N1A5ZkNJRXdzZ3MyQV9oUVlpeWVZNUI5LURoWEVjZXJfTjdWQzM2RTNJaUp4S192SGlCN24tcEFmeXoxLWsyWXBIald0RF9LVUt2Y3k5Y2M2ZUZPTTBLNjl6N2FkTS1ERzZaNE0zQnZTQ3R1bmtEMGU4VnhHVC0yVWRvQjZvSnRyX3NzSW93bG1CNm41cnp2WHJuYjJ2aDhwUm9QYzlhVy05RHlUakp4UFZHbjZ5ZTlZZFp1dzNDMEdWVmtkODZINU9n?oc=5",
-      "source": "France 24",
-      "published_at_utc": "2026-12-14T09:25:26+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "French Budget to Advance as Le Pen Drops Threat to Oust Premier",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSnQxQlpQNHkyWUNwdXlzTzdUWUw4OURCbU8zYmVOMzRFbFBKdllHOU1lSzYtNmdqYVBUelh6aWRNYmRRTkg5YXFEcnM3MXVvdFlNYUw2TGRHU0RBdE5reUFma2VhNU01Q2pHUEMyQ2VidUhVVEZHZjRyX2xQS055dkppak9MNHRZelloRE5hVmFRbUV2QTlZYlZWM0xtODVxWk9HOWdvZHRHWEVnd3BpZlMyQVE?oc=5",
-      "source": "Bloomberg",
-      "published_at_utc": "2026-12-14T04:00:00+00:00",
       "topic": "Fiscal policy"
     }
   ]
