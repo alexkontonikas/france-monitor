@@ -1,7 +1,35 @@
 {
-  "checked_at_utc": "2026-12-18T14:03:07+00:00",
+  "checked_at_utc": "2026-12-18T21:14:14+00:00",
   "source": "Google News RSS (English and French editions; approved publishers only)",
   "items": [
+    {
+      "title": "French government passes 2027 budget after surviving all no-confidence votes",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPV1NhYS1IM1Q3YXAwMlJ3bml5QWc4VlEwYjNqUzFZUGg4aWdmMjVuQ3R4UUozTXRmaThxWGdyOUZ6NllWekdKWG5jQ3lrdHJub0I2dElnSFFHME5qeUk4Mi1lemdVbW81NTg0eHdQbWNpSkFiODNkcXZjS1Awb2g3YTI3Z3lGTnRYSTFSMnF5dk1MZXBmRE4wblhhYUlTQlhSWGRYdnVZTkU0NVFLWXoyQzVHdnJYSURXSlBCYg?oc=5",
+      "source": "France 24",
+      "published_at_utc": "2026-12-18T20:50:07+00:00",
+      "topic": "Fiscal policy"
+    },
+    {
+      "title": "France: le budget 2027 définitivement adopté au terme d'un long marathon",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNazg3T0ZmMWZUYnRjRFVCVFR0NWlkSU8tRUthU2tRaWt2TzI4Uk5SN3pnVndCa3M2d0hPZndZQzQtY1ZfMG9Zd2NkNUF0UU1LV3BwSFlQTzJfZzZranEzSDVCU0hmY2JZODJza0NPUHZtZTNxWmtieEVWSVVETkRpOTRMeHhTZjZvWDlSRUFpTU1PRVk1YTJSVnNGZmRxUXVUMm5yejIxQ0VMWUNvbkxHRDBNdUllNkhIVzlF?oc=5",
+      "source": "RFI",
+      "published_at_utc": "2026-12-18T20:32:59+00:00",
+      "topic": "Fiscal policy"
+    },
+    {
+      "title": "French government passes budget after surviving all no-confidence votes",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQV092Mm1kal9iTUgxV0tMV213ZERZd2FBZUhCR2ZVT2VkY3BNQ0laYkt2cnVIVFZmRWVDUW1CXzVUSkdQQWJPbW9WU2l3NjZYVTd2a2RkbFBMelFkWjBqUUxKTWpSQVNkdnRVSmtGekpjU2dITG5XMTFwSVR4eGRpQWFyZVV2QlFDOVpvNkRLMmU3bF9yY0FKTWRlREQyTlVCX3N1eU9DSUkxeWg2ckE2Z3psUklKamkxMTZxXw?oc=5",
+      "source": "Reuters",
+      "published_at_utc": "2026-12-18T20:27:14+00:00",
+      "topic": "Fiscal policy"
+    },
+    {
+      "title": "Budget 2027 : la Banque de France émet des doutes sur la probabilité d’atteindre l’objectif des 5% de déficit",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNd2VsYnJlbDBlZHJRRVhKM182V0l5M2FqRXpIZVhOTlZYbVc5MEhRNlBibnRnbW13YUc4YXFkUE50UkNTVnh0Ujk3VFFjSzZxcDZzUVp3ZUM4VExGMklHNzJjdmJ3aUxETk1rcEVWN2tzdnZZanlZekdBV0E0VndlOXUzX3lwUTlfdTZ0cWJBeGd1MnMwa2padFo5WkVyQjBTNGVfckN3cWlWeUdmRWQyMXNYSzdSUUFJaFpEbTg5YlR4YjhOYVlKdGc3Wk1BLVpzYVh4d1RtVXZhazkwLWhiZmYyR2ljQWlndkZkYVJGRV9jUmhWTlBiWFZHakpHZnJXc0JF?oc=5",
+      "source": "Sud Ouest",
+      "published_at_utc": "2026-12-18T14:43:17+00:00",
+      "topic": "Fiscal policy"
+    },
     {
       "title": "Budget 2027 : les experts du Haut Conseil valident la copie de Lecornu mais recensent 27 milliards de hausses d'impôts",
       "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQM05HZ1JKT0JVQUlGNEQyVjd5a25GSUpwNjNYeTBZMjNuUER6NXRWOWdxbFd2a1VNQk8yMHlNNFQwT0p6dHliSnBhTlE0NUxWZnE5bFF6NlZfVzNhYVdOOGtTV1p3dndaaFJha2ljWGRhREVkZm9hb25iQndabHVnN0lLdGJyd2NUb1ZmX1RKeDgzeUthNWVGbjd0akdlX0VhN1dlSzhUNE5tb3FHbHhjeXRibXJtZkt2dF9jeXdYbER6MWNTT1MwQXoxYjRybE5sT05HQmdpTEdfVnJnWWJseS1tQUtRQ0hVX3FLY1NPVFZaWmNMZEEteW14LTUyQTNmMzgtNXA3cUUtUzI4?oc=5",
@@ -55,14 +83,14 @@
       "title": "France set to adopt budget after PM Sébastien Lecornu proposes more generous pensions",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOHBrVENHNnpVOG1LMVlyQXk1bVF3MjFSZHJYNHdMQ184bjNfMjhCVGhhcFpxTGM3NzhRaHNTc01rMVRlTnNjZXY3d09EQi1ZTURNeGVPeVhvQUQtY2JpdjVqcmJ5Y2RhajFjb1FPMTN6UVg1eUtIbFVvekh6X05KUURjMG0?oc=5",
       "source": "Financial Times",
-      "published_at_utc": "2026-12-18T05:00:31+00:00",
+      "published_at_utc": "2026-12-18T05:04:03+00:00",
       "topic": "Fiscal policy"
     },
     {
       "title": "France’s economic woes deepen ahead of uncertain presidential election",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRkVwVE5uejJIUHhiNlk3a05Tc3NFS1BPUF9oRHFlczFpdzc2b2xGM2pCOEZuOTBTbC0wVmFFVkx4UmhLSEQ0Z0I4MmZzeGpKeldRYjhsaWNIWk5mWkZabHhIM3drbXR1eHZxX01zWk0ySzVhUW45MmhPeG5WN25BX0dJNXA?oc=5",
       "source": "Financial Times",
-      "published_at_utc": "2026-12-17T06:13:53+00:00",
+      "published_at_utc": "2026-12-17T05:00:48+00:00",
       "topic": "Fiscal politics"
     },
     {
@@ -147,34 +175,6 @@
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmVlh6TWI3aXNQb3lnVmoyNWdnRzhxM0tGT1c3eDBscVFhTGg4UWNtTzhOb3dlVUplQkIxUHBMWC1tVHFXR3kzaS1FMTc2STZEOW5GVnFyX1NycnYtbG1DTEw5WV9HSTQ?oc=5",
       "source": "Reuters",
       "published_at_utc": "2026-12-15T12:01:28+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "French business chief warns of worsening jobs market",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOT3cyb3NCUi1nb3hNV2ZIa0N3Sko3YWVsRmVBamdGQjFpVkZEV0I0QjJrbHFWZ3RGaVh6RzBkcGEtNTZvd2hJWHFBYktSN1JSd3JqejhXTHlVSDdnZk9GWXJhRG01YzhiSmhEREJxTUQ0RGN0cEFSWmJOZkNxaE1uUUlXWWk?oc=5",
-      "source": "Financial Times",
-      "published_at_utc": "2026-12-15T05:06:56+00:00",
-      "topic": "Fiscal politics"
-    },
-    {
-      "title": "The factors driving ‘le spread’ ahead of French elections",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbXN6WXhzM1dsaGR4NllGWFFIdWJ5LTAtbGd1WWpQb0c0RHQwVkRYTTdpR3lUazJNRkVnMVI4Q3lkQy11bDFUa0NkWFRxWndoS2dwRXM5UWZCZ216ZTRRX0FpdjAyRzNWVXFneGZJRmxiUVpWNGswR0FHdEdHaWxmVmVId28?oc=5",
-      "source": "Financial Times",
-      "published_at_utc": "2026-12-15T05:01:58+00:00",
-      "topic": "Bond markets"
-    },
-    {
-      "title": "French presidential candidates promising \"some kind of magic\" to bring down debt, expert says",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMmdEQjBrT0NzSzZVZVlXOWREMk9GZ1g2NlJnX1VZWGdlTlprai1LSWJnQ1ZLczJiWVVFdUxGMFdZNkVoaWdBWDJ2NlNTb2g5a1hUdl81RnlDdHA5a1ZFemsySFJRNHI1dUdDTktsRHJ3VXp6NWsta3ljUE9FUV90M3N2N0gyQUM5SXBJN0g4OVVVRlVUZlZGZ1RMZEZJRHhYMlRhOFVPRVl0MV96RmxnTElxaFJuR3B0VEE?oc=5",
-      "source": "France 24",
-      "published_at_utc": "2026-12-14T20:54:42+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "French PM survives fresh no confidence votes in budget marathon",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaF9DYkhUWk9pdXJJUUVwMG1XTDhGLUp4aHB3YldlRjdXTnNvWjVLdEVvZDh2elhNV2o1SFBQTzByRmRIRTh1SVdIQ3pQbHFodHQyV2tDVXBZZm1pMWxBWTJieUE2ckx3UVpoNlpmM2k2OWp2NWpFbVlyRTk1bEZRb05WR0JIOEJPQUhsLW5mZVpic2JTZ0RBSVJjS3RlSmVL?oc=5",
-      "source": "RFI",
-      "published_at_utc": "2026-12-14T16:42:09+00:00",
       "topic": "Fiscal policy"
     }
   ]
