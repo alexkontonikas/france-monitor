@@ -1,19 +1,19 @@
 {
-  "checked_at_utc": "2026-12-19T20:20:58+00:00",
+  "checked_at_utc": "2026-12-19T23:55:53+00:00",
   "source": "Google News RSS (English and French editions; approved publishers only)",
   "items": [
-    {
-      "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZFFWMkdYMjEzUmhkVlVRcWo3MGhMSEp1enBtNWZMamZFUUlrT1VsNVVlRUxlT1VUZ3pPUGE1N2lzZVRYdkdlWmxOelNIUndicTI0TnNDRVp4Tmd3NjBVVmRwbG5Pc3VfUHhpalRnQjA2TUR2TFg5a3ZTV3p2dXNOWEZJTXlydi04R2c?oc=5",
-      "source": "The New York Times",
-      "published_at_utc": "2026-12-19T19:21:33+00:00",
-      "topic": "Fiscal policy"
-    },
     {
       "title": "France's parliament finally passes 2027 budget without a vote",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPek8tRUxGZXFUYWh1aUNtQ3dqYnBSdFpPZTRZSmp2S19yLU9SakNqQ1EzSzF0SldqVUZVbUQtVl9lTGdrbllMVmxLRmpyakpiTmtnRURpUC1zZ3hFcFcyYWRLb1gzQ25QTk8zRTNSTXBuMjlUZ1RSM2Uzdld2X1FOQU1YMUJUY3VYYUx5aXQzQjBEMDBZTFpQakppSExMbXh2?oc=5",
       "source": "RFI",
       "published_at_utc": "2026-12-19T09:51:37+00:00",
+      "topic": "Fiscal policy"
+    },
+    {
+      "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZFFWMkdYMjEzUmhkVlVRcWo3MGhMSEp1enBtNWZMamZFUUlrT1VsNVVlRUxlT1VUZ3pPUGE1N2lzZVRYdkdlWmxOelNIUndicTI0TnNDRVp4Tmd3NjBVVmRwbG5Pc3VfUHhpalRnQjA2TUR2TFg5a3ZTV3p2dXNOWEZJTXlydi04R2c?oc=5",
+      "source": "The New York Times",
+      "published_at_utc": "2026-12-19T05:01:06+00:00",
       "topic": "Fiscal policy"
     },
     {
