@@ -1,7 +1,21 @@
 {
-  "checked_at_utc": "2026-12-18T21:14:14+00:00",
+  "checked_at_utc": "2026-12-19T00:41:58+00:00",
   "source": "Google News RSS (English and French editions; approved publishers only)",
   "items": [
+    {
+      "title": "French parliament passes 2027 budget as no-confidence measures fail",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPN1NqM1Nsb2tSZWNfV0Z4UGZweENtM0x6Mmk1QzVidlBKMmtfWWcxVmNFQzhxdzVka1RWTHhacFJkQzZWSUQtSkhIemJfRXRvNjNRbUR0dlFRUmV1bm5HNnBtV1M3WW5tZ0k0UDdKVFk1ME52Y3ZrX2x6VkVpVE1Id0hGdGJmbGZYTkowSDg2QjY5STRvZklyc2ttWUczRDdNRUJ1NDNpTHRFeV8wZlB6TFJxOFE?oc=5",
+      "source": "France 24",
+      "published_at_utc": "2026-12-18T21:35:33+00:00",
+      "topic": "Fiscal policy"
+    },
+    {
+      "title": "France passes 2027 budget, Macron's last, ahead of presidential vote",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQV092Mm1kal9iTUgxV0tMV213ZERZd2FBZUhCR2ZVT2VkY3BNQ0laYkt2cnVIVFZmRWVDUW1CXzVUSkdQQWJPbW9WU2l3NjZYVTd2a2RkbFBMelFkWjBqUUxKTWpSQVNkdnRVSmtGekpjU2dITG5XMTFwSVR4eGRpQWFyZVV2QlFDOVpvNkRLMmU3bF9yY0FKTWRlREQyTlVCX3N1eU9DSUkxeWg2ckE2Z3psUklKamkxMTZxXw?oc=5",
+      "source": "Reuters",
+      "published_at_utc": "2026-12-18T21:18:18+00:00",
+      "topic": "Fiscal policy"
+    },
     {
       "title": "French government passes 2027 budget after surviving all no-confidence votes",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPV1NhYS1IM1Q3YXAwMlJ3bml5QWc4VlEwYjNqUzFZUGg4aWdmMjVuQ3R4UUozTXRmaThxWGdyOUZ6NllWekdKWG5jQ3lrdHJub0I2dElnSFFHME5qeUk4Mi1lemdVbW81NTg0eHdQbWNpSkFiODNkcXZjS1Awb2g3YTI3Z3lGTnRYSTFSMnF5dk1MZXBmRE4wblhhYUlTQlhSWGRYdnVZTkU0NVFLWXoyQzVHdnJYSURXSlBCYg?oc=5",
@@ -10,17 +24,17 @@
       "topic": "Fiscal policy"
     },
     {
+      "title": "France Gets a Budget as Lecornu Clears Final No-Confidence Votes",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQS0lzeGpNSWdsaXYxYm9TemNuMTlFNGtmQ00yWWktLS1iTzJNS2dzZ3ptSTR3TXlfRWR1VUNocHlIT0lTQm91TDFQN2xmWTdhUF94OXNFYlFIbzZmd0RCM0V3VEJENUEzRk1TTWR2V1F5WkZQNnI2djljSjY4QVdTSDZWcmh6YXFpYXh5SXNuSHY5blM0OWUtOHpSU2RCY0VzOEpXaE9zcWo1LWphZTZ1OG9YdmoyQQ?oc=5",
+      "source": "Bloomberg",
+      "published_at_utc": "2026-12-18T20:37:25+00:00",
+      "topic": "Fiscal policy"
+    },
+    {
       "title": "France: le budget 2027 définitivement adopté au terme d'un long marathon",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNazg3T0ZmMWZUYnRjRFVCVFR0NWlkSU8tRUthU2tRaWt2TzI4Uk5SN3pnVndCa3M2d0hPZndZQzQtY1ZfMG9Zd2NkNUF0UU1LV3BwSFlQTzJfZzZranEzSDVCU0hmY2JZODJza0NPUHZtZTNxWmtieEVWSVVETkRpOTRMeHhTZjZvWDlSRUFpTU1PRVk1YTJSVnNGZmRxUXVUMm5yejIxQ0VMWUNvbkxHRDBNdUllNkhIVzlF?oc=5",
       "source": "RFI",
       "published_at_utc": "2026-12-18T20:32:59+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "French government passes budget after surviving all no-confidence votes",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQV092Mm1kal9iTUgxV0tMV213ZERZd2FBZUhCR2ZVT2VkY3BNQ0laYkt2cnVIVFZmRWVDUW1CXzVUSkdQQWJPbW9WU2l3NjZYVTd2a2RkbFBMelFkWjBqUUxKTWpSQVNkdnRVSmtGekpjU2dITG5XMTFwSVR4eGRpQWFyZVV2QlFDOVpvNkRLMmU3bF9yY0FKTWRlREQyTlVCX3N1eU9DSUkxeWg2ckE2Z3psUklKamkxMTZxXw?oc=5",
-      "source": "Reuters",
-      "published_at_utc": "2026-12-18T20:27:14+00:00",
       "topic": "Fiscal policy"
     },
     {
@@ -56,6 +70,13 @@
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNclo5dnZUM25TX0JWSlZYMTFTRkVGN0pQNUVNV0Z4RE5NNXNoM3VTSVUybkZiMGREMGlLeTRPZmVTOXN5Nm9UOFVlQjRfRTh6cGlFSGdkeHlzcW1FZG1EajZ2djBjVG9SdXNmLWY2SGRzQVBWb3N3QWxja3FKS0VOcVRMWUdFdktyQWRWNUpzX0UzY0ZRSTFKYzhRY1BKRC1aTnZoY3pRX2ZLd1RzcjZ5V3NqRlYweDB4NFFiVGxTUjJvYnE3YlpV?oc=5",
       "source": "Les Echos",
       "published_at_utc": "2026-12-18T09:21:59+00:00",
+      "topic": "Fiscal policy"
+    },
+    {
+      "title": "France’s Budget Auditor Says 2027 Deficit Target Is Achievable",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYmNmMUM4QUdtWnR1Vllidm40LWdTNVk1YTQyZzhBVVVoWU15MHpUcFdsbmNMaWVzNDVNTkdQWW1DOXlQb0FaQUgwSUN2cFRCeW13UXprMk1HanljS293V1RITGdZMzNNQ3pyZG9uS0lYWHE1cTMyZXZUV24wSVZjNWVEc0NnRnM2am84NUxhVUlOZmdzcXVOMXo2OVgtY0lfMlh6RHZtVUI0VzhYZVAyWmRUNA?oc=5",
+      "source": "Bloomberg",
+      "published_at_utc": "2026-12-18T09:00:47+00:00",
       "topic": "Fiscal policy"
     },
     {
@@ -154,27 +175,6 @@
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZUVYQVJZdXVXbmlXRUR1VG9Fd0dacWhmRUZTVDhmY1pablJZX2czM19yY2hzaUZIMkpWTXVWZ3pjVlc2WERfVVJxRTFrOUJUVmkyU0UwaHQ4UjNfTi1iRElmR2I0dTRuUjFYZ0EzdlBOczFISlNDakh1dTVMOW5nSDdEY0RwVkgwSWlXbmtKem1fM0cxZVQ5RFlfb3p5U0FrSFE?oc=5",
       "source": "Yahoo Finance",
       "published_at_utc": "2026-12-16T11:28:28+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "Après la charge de Gérard Larcher sur le budget 2027, Sébastien Lecornu sort de ses gonds et fustige « l'acte II du bal des faux-culs » au Sénat",
-      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOeU9QaE9NQzZEMHdVdmk2aEptb05fSzRnZzNGelY0X0RlMmlpVHdjRkFrZC14d002M20yVXF2QjZDOWIwdTRkZlRlRzF6UE1vVEx1bm45ZWloSlp1bkJWY0kwRHJtcVQyMlNRN3hhS0xISlZPaVdJaWNVT29hN3dVd29oWXoxWjlFNTU3NUVHcjYwalZmYm9QdFRtMkRySkphMFlueUp3OWJRQ2MwekJNX01JWVVHRGZCZEc5RjQ0YWhtOVRfbWlHZ0ZFNHU0d2h6ZzMtUGQ2bHdJamdMQ0J4OFY4QWNkYnUwbHJnWnBkdzBWRUUzNW9xNE5hMHpZYkRrRloxRVJRaFpqa1BEN0ZENHp5WDBjaWs2WS1pQzUwcw?oc=5",
-      "source": "Les Echos",
-      "published_at_utc": "2026-12-16T08:27:12+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "« La France est entrée de manière insidieuse et à bas bruit dans un nouveau choc fiscal »",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNUt2aGRTOFUtRm90WjM1YVpiTlhuYVA0MHZ4SlJIemx4eGFaLTFqTXRncHVWbWh6NGQ0Tkh6RDgyLUpSTnRrLUh4ZzAybC1fbHJDS2hsX2k0MFY2Qy0xQUVTSEJWTS1nWVZKTE96YVVzeXhVZlFKQjBWWGJxSTNUZGF5bjJhM3NuZ2J5djNiZm55d2ltTlI3M01yaC1MemM5WWY0Q283WnFpNUs1cWltNDFxWUFpVlprVlhEbktScF9mZkVTN1g0dmNBTnI4dFlWQWNsZ0t4ZkZjYmZrZ2c?oc=5",
-      "source": "Le Point",
-      "published_at_utc": "2026-12-16T05:30:00+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "French debt 'an existential test' for the eurozone | Market Talk",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmVlh6TWI3aXNQb3lnVmoyNWdnRzhxM0tGT1c3eDBscVFhTGg4UWNtTzhOb3dlVUplQkIxUHBMWC1tVHFXR3kzaS1FMTc2STZEOW5GVnFyX1NycnYtbG1DTEw5WV9HSTQ?oc=5",
-      "source": "Reuters",
-      "published_at_utc": "2026-12-15T12:01:28+00:00",
       "topic": "Fiscal policy"
     }
   ]
