@@ -1,19 +1,19 @@
 {
-  "checked_at_utc": "2026-12-19T23:55:53+00:00",
+  "checked_at_utc": "2026-12-20T13:33:55+00:00",
   "source": "Google News RSS (English and French editions; approved publishers only)",
   "items": [
+    {
+      "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZFFWMkdYMjEzUmhkVlVRcWo3MGhMSEp1enBtNWZMamZFUUlrT1VsNVVlRUxlT1VUZ3pPUGE1N2lzZVRYdkdlWmxOelNIUndicTI0TnNDRVp4Tmd3NjBVVmRwbG5Pc3VfUHhpalRnQjA2TUR2TFg5a3ZTV3p2dXNOWEZJTXlydi04R2c?oc=5",
+      "source": "The New York Times",
+      "published_at_utc": "2026-12-19T19:21:34+00:00",
+      "topic": "Fiscal policy"
+    },
     {
       "title": "France's parliament finally passes 2027 budget without a vote",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPek8tRUxGZXFUYWh1aUNtQ3dqYnBSdFpPZTRZSmp2S19yLU9SakNqQ1EzSzF0SldqVUZVbUQtVl9lTGdrbllMVmxLRmpyakpiTmtnRURpUC1zZ3hFcFcyYWRLb1gzQ25QTk8zRTNSTXBuMjlUZ1RSM2Uzdld2X1FOQU1YMUJUY3VYYUx5aXQzQjBEMDBZTFpQakppSExMbXh2?oc=5",
       "source": "RFI",
       "published_at_utc": "2026-12-19T09:51:37+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZFFWMkdYMjEzUmhkVlVRcWo3MGhMSEp1enBtNWZMamZFUUlrT1VsNVVlRUxlT1VUZ3pPUGE1N2lzZVRYdkdlWmxOelNIUndicTI0TnNDRVp4Tmd3NjBVVmRwbG5Pc3VfUHhpalRnQjA2TUR2TFg5a3ZTV3p2dXNOWEZJTXlydi04R2c?oc=5",
-      "source": "The New York Times",
-      "published_at_utc": "2026-12-19T05:01:06+00:00",
       "topic": "Fiscal policy"
     },
     {
@@ -28,6 +28,13 @@
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQV092Mm1kal9iTUgxV0tMV213ZERZd2FBZUhCR2ZVT2VkY3BNQ0laYkt2cnVIVFZmRWVDUW1CXzVUSkdQQWJPbW9WU2l3NjZYVTd2a2RkbFBMelFkWjBqUUxKTWpSQVNkdnRVSmtGekpjU2dITG5XMTFwSVR4eGRpQWFyZVV2QlFDOVpvNkRLMmU3bF9yY0FKTWRlREQyTlVCX3N1eU9DSUkxeWg2ckE2Z3psUklKamkxMTZxXw?oc=5",
       "source": "Reuters",
       "published_at_utc": "2026-12-18T21:18:18+00:00",
+      "topic": "Fiscal policy"
+    },
+    {
+      "title": "France adopts pre-election budget, warding off market backlash",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOHBrVENHNnpVOG1LMVlyQXk1bVF3MjFSZHJYNHdMQ184bjNfMjhCVGhhcFpxTGM3NzhRaHNTc01rMVRlTnNjZXY3d09EQi1ZTURNeGVPeVhvQUQtY2JpdjVqcmJ5Y2RhajFjb1FPMTN6UVg1eUtIbFVvekh6X05KUURjMG0?oc=5",
+      "source": "Financial Times",
+      "published_at_utc": "2026-12-18T21:17:08+00:00",
       "topic": "Fiscal policy"
     },
     {
@@ -56,6 +63,13 @@
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQb0NIOWJvMmswVlQyYjE2UXpfX181OE1VTmpYb3c4OVViaGNab2RaN0taWXprcVpMLTB4ZDhwVFI2TUp4cDhqM1p5NnJxZXoxSXRPQWthZjJnRTU0QUxzUnZYNjBRRm5VSjRqRDlfOVQ0ejZ1Q2pmUjJ3Qm0weF80VldWdmFVQXpHbGdha3c3ZW9WbDZ0WlZDX3UtNFItVGdwbWQ2S0o0dFpMRlN2LU9rWVE3NUhmU2FnUlFZNE03MXZKUFpMM2hIbEpmS2Y1SkNPVHRF?oc=5",
       "source": "Les Echos",
       "published_at_utc": "2026-12-18T20:24:43+00:00",
+      "topic": "Fiscal policy"
+    },
+    {
+      "title": "French public debt hits another record high",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUzg4U3gzSGZoWlhiRVR6T0F3M2dJWTJZWjBYbE8tSHRYcnhDLVlIZGtHSFVfVDl0Z0g0d2lxSFhSNDlocE9ldS1BQjhEVElkX0NhYlZoUHdjLXBHSmdVOHRkNTQzbkJPSnpLTmhZNTExM0dSQ0ptY3pWQXNGOU1odWxfM0lxWWdTS1BTMVNuOElfTGRuYW9kT0tHRWY?oc=5",
+      "source": "Yahoo Finance",
+      "published_at_utc": "2026-12-18T14:48:28+00:00",
       "topic": "Fiscal policy"
     },
     {
@@ -136,17 +150,10 @@
       "topic": "Macroeconomy"
     },
     {
-      "title": "France adopts pre-election budget, warding off market backlash",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOHBrVENHNnpVOG1LMVlyQXk1bVF3MjFSZHJYNHdMQ184bjNfMjhCVGhhcFpxTGM3NzhRaHNTc01rMVRlTnNjZXY3d09EQi1ZTURNeGVPeVhvQUQtY2JpdjVqcmJ5Y2RhajFjb1FPMTN6UVg1eUtIbFVvekh6X05KUURjMG0?oc=5",
-      "source": "Financial Times",
-      "published_at_utc": "2026-12-18T05:04:03+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
       "title": "France’s economic woes deepen ahead of uncertain presidential election",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRkVwVE5uejJIUHhiNlk3a05Tc3NFS1BPUF9oRHFlczFpdzc2b2xGM2pCOEZuOTBTbC0wVmFFVkx4UmhLSEQ0Z0I4MmZzeGpKeldRYjhsaWNIWk5mWkZabHhIM3drbXR1eHZxX01zWk0ySzVhUW45MmhPeG5WN25BX0dJNXA?oc=5",
       "source": "Financial Times",
-      "published_at_utc": "2026-12-17T05:00:48+00:00",
+      "published_at_utc": "2026-12-17T05:00:09+00:00",
       "topic": "Fiscal politics"
     },
     {
@@ -169,13 +176,6 @@
       "source": "Challenges",
       "published_at_utc": "2026-12-16T18:05:00+00:00",
       "topic": "Fiscal policy"
-    },
-    {
-      "title": "France's economy to return to growth but outlook gloomy: INSEE",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPS1FWRU4wMEpkejJfUGNlTzI1R01wbURQdmR6bkk5ZUtmN1drQ2VlWTFwdU1LOE5uS0lMa2ZfVzN3UGlpYU1kc19sXzl6TGx4V2F3ckJpQVMxWmxYQjM3elBtdElLWDN6T1ZWb2RnZU03TGI4RGFZRi1CUDRkbzVod042dUxpY1VfRGRDWGJGRFZ6SVZNRWZBa0VvenpHN1dMYTdnMVJiaFd6aDdu?oc=5",
-      "source": "France 24",
-      "published_at_utc": "2026-12-16T17:13:33+00:00",
-      "topic": "Macroeconomy"
     }
   ]
 }
