@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-19T15:11:50+00:00",
+  "checked_at_utc": "2026-12-20T15:27:20+00:00",
   "source": "Google News RSS",
   "status": "unverified leads; not agency decisions",
   "items": [
@@ -59,11 +59,6 @@
       "published": "Mon, 23 Nov 2026 08:00:00 GMT"
     },
     {
-      "title": "France slips into technical recession as S&P lowers credit outlook to negative - Brussels Signal",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPV3JhZlc3RHE5UlZMUmJBVlRJQU9oSkdmcHZwMnpqbElQTW1QMWNfc25GbmJwZTRvUlJIVEhxYzVMU3FJeUhmaGpBbERyb0YzSHo4RlVlV09PaXAySkhXd3RMdWRGdkY0WFNodFhOeFJrREFZTXQ2eVhmdV8wdFdBVjMzWlpJWjlWdFpKZUl2NlA0YlA2cmNqTnFiQV9WNElyalZLNFR2SjM1YWdxU3Q4OFpn?oc=5",
-      "published": "Mon, 30 Nov 2026 08:00:00 GMT"
-    },
-    {
       "title": "S&P Global Ratings cuts France\u2019s sovereign credit rating outlook to \u201cnegative\u201d - \u8054\u5408\u65e9\u62a5",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQVhjTEJuOHU1WFFKc3ZZNmtvZ0NNLXpROUFESWhxeU5DUF81U0dCRHRaRWp3c0JYY3EweGRva2MwcjMyaHBrQzBTT1huRWpIZko3b3BROU81cmhxMTQ1eEZVWnRLS3JtRjNCNkV6dW1DUVVFeXk0aGtZUXRrWnczWG93eHVCRVlYVnBQSlRYTTVHbFVuU19heEJJaEh0aFBPa00xd2ZTM1V4b3NCZkhHag?oc=5",
       "published": "Sat, 28 Nov 2026 08:00:00 GMT"
@@ -77,6 +72,11 @@
       "title": "S&P cuts France\u2019s credit outlook. What Bitcoin traders should watch Monday - Cryptonews.net",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ncE5ja1N5MlUtUndDMGlzcXczbG9qdFYtaVUzVXg5OFF1bGpyR0szR3g0blVVeVMwSm9RelhtTERoYnQwUGx6dGlaVTlyQ29jR3gtN0JQY0E?oc=5",
       "published": "Sun, 29 Nov 2026 17:33:06 GMT"
+    },
+    {
+      "title": "France spared Moody's ratings downgrade as it struggles with unrest - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNDNzYlVKMzN1VE5rMDhtcVFnY1NsRXZNYmRVZmZKc2dxVC1xZ19abmEtTTlHclVXQWc4YWJXWHNtNktWU2ZBSUVWT1lwWmo1UDVsdFd1RUxjQUkwUGRROUVhWVZkTnJmSU1pdUl4d1FCYU1nTGRMckNaUnpaQVVlOFhkdzZuVFZKaUNCajRGWXFxS0RIODZYSUtVU0o?oc=5",
+      "published": "Fri, 23 Oct 2026 07:00:00 GMT"
     }
   ]
 }
