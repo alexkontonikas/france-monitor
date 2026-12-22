@@ -1,7 +1,14 @@
 {
-  "checked_at_utc": "2026-12-21T23:40:24+00:00",
+  "checked_at_utc": "2026-12-22T15:06:47+00:00",
   "source": "Google News RSS (English and French editions; approved publishers only)",
   "items": [
+    {
+      "title": "Canal+ threatens to withdraw French cinema funding over pay-TV tax hike",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZkZvUktaMU03MFgtR3RPRXZXZFlZOGFvcTBTNU9vdmszckRpVFlNRFU3bzA0VjFkRFhPTWw4X3htS3BwM21TSHJhZjd2MElXY0V5Y0JSUVVFeVJuNWpFSFdicmV4dVNRR3pIQlVrNUt4WENORk5jbUMtcUZDWmZidFJwMFRUTm9tVlVkNmJJd3QwS1Njd0ZxQzdqMnBVWW05ZUQtZ1hLX2p6WXlX?oc=5",
+      "source": "RFI",
+      "published_at_utc": "2026-12-22T13:32:27+00:00",
+      "topic": "Fiscal policy"
+    },
     {
       "title": "France's parliament finally passes 2027 budget without a vote",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPek8tRUxGZXFUYWh1aUNtQ3dqYnBSdFpPZTRZSmp2S19yLU9SakNqQ1EzSzF0SldqVUZVbUQtVl9lTGdrbllMVmxLRmpyakpiTmtnRURpUC1zZ3hFcFcyYWRLb1gzQ25QTk8zRTNSTXBuMjlUZ1RSM2Uzdld2X1FOQU1YMUJUY3VYYUx5aXQzQjBEMDBZTFpQakppSExMbXh2?oc=5",
@@ -66,17 +73,17 @@
       "topic": "Fiscal policy"
     },
     {
+      "title": "Budget 2027 : la Banque de France émet des doutes sur la probabilité d’atteindre l’objectif des 5% de déficit",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNd2VsYnJlbDBlZHJRRVhKM182V0l5M2FqRXpIZVhOTlZYbVc5MEhRNlBibnRnbW13YUc4YXFkUE50UkNTVnh0Ujk3VFFjSzZxcDZzUVp3ZUM4VExGMklHNzJjdmJ3aUxETk1rcEVWN2tzdnZZanlZekdBV0E0VndlOXUzX3lwUTlfdTZ0cWJBeGd1MnMwa2padFo5WkVyQjBTNGVfckN3cWlWeUdmRWQyMXNYSzdSUUFJaFpEbTg5YlR4YjhOYVlKdGc3Wk1BLVpzYVh4d1RtVXZhazkwLWhiZmYyR2ljQWlndkZkYVJGRV9jUmhWTlBiWFZHakpHZnJXc0JF?oc=5",
+      "source": "Sud Ouest",
+      "published_at_utc": "2026-12-18T20:13:24+00:00",
+      "topic": "Fiscal policy"
+    },
+    {
       "title": "French public debt hits another record high",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUzg4U3gzSGZoWlhiRVR6T0F3M2dJWTJZWjBYbE8tSHRYcnhDLVlIZGtHSFVfVDl0Z0g0d2lxSFhSNDlocE9ldS1BQjhEVElkX0NhYlZoUHdjLXBHSmdVOHRkNTQzbkJPSnpLTmhZNTExM0dSQ0ptY3pWQXNGOU1odWxfM0lxWWdTS1BTMVNuOElfTGRuYW9kT0tHRWY?oc=5",
       "source": "Yahoo Finance",
       "published_at_utc": "2026-12-18T14:48:28+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "Budget 2027 : la Banque de France émet des doutes sur la probabilité d’atteindre l’objectif des 5% de déficit",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNd2VsYnJlbDBlZHJRRVhKM182V0l5M2FqRXpIZVhOTlZYbVc5MEhRNlBibnRnbW13YUc4YXFkUE50UkNTVnh0Ujk3VFFjSzZxcDZzUVp3ZUM4VExGMklHNzJjdmJ3aUxETk1rcEVWN2tzdnZZanlZekdBV0E0VndlOXUzX3lwUTlfdTZ0cWJBeGd1MnMwa2padFo5WkVyQjBTNGVfckN3cWlWeUdmRWQyMXNYSzdSUUFJaFpEbTg5YlR4YjhOYVlKdGc3Wk1BLVpzYVh4d1RtVXZhazkwLWhiZmYyR2ljQWlndkZkYVJGRV9jUmhWTlBiWFZHakpHZnJXc0JF?oc=5",
-      "source": "Sud Ouest",
-      "published_at_utc": "2026-12-18T14:43:17+00:00",
       "topic": "Fiscal policy"
     },
     {
@@ -168,13 +175,6 @@
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYkJ2WG5hY2JPWDlucVBlaFhBanpTcDE4UVltVEN5ckFPMURhVF81T083NGxnZ1Q3bmhWaERsdmZvZGtUaWg0V3YyWmJCUUFBNHoyT0phc3NCNm12RnphX1NvMUd6UkxwR3NkUnJSVXRLSE5ZbVJCeGFVcFluZDlGOUx0ejYwek53clNrbkcxYjVDMjhlVmlaYUFtTG8zVmJtMUxJanBJM0trVmM?oc=5",
       "source": "Bloomberg",
       "published_at_utc": "2026-12-16T20:51:06+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "French PM rams budget bill through parliament after surviving no-confidence votes By Reuters",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObFJ5Rzh2Q3lTaTVlbFFWd2VFYl9rVTQ2WG1LNDBjaFFuOXJQZVdvVkpvX2tzbTRSYkVwSHZnT0Q1STUwNmtoLVZJeGdrOW1oTXRjaE5ocUcyLVJnNHVxZExFUWFqSGVnWmVxTkpsLWpEblMwQXdrU2VjQWpSMGJXNG1yT0Q1NlRTZHU5dDdiOHdwRnhKdzNrUGxRNFpBdw?oc=5",
-      "source": "Investing.com",
-      "published_at_utc": "2026-12-16T18:50:02+00:00",
       "topic": "Fiscal policy"
     }
   ]
