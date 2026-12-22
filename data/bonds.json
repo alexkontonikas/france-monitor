@@ -1,6 +1,6 @@
 {
   "source": "https://countryeconomy.com/bonds",
-  "retrieved_at_utc": "2026-12-22T15:52:10+00:00",
+  "retrieved_at_utc": "2026-12-22T21:27:21+00:00",
   "quote_time_verified": false,
   "frequency": "latest available public observations (not verified intraday)",
   "quotes": {
@@ -10,7 +10,7 @@
       "observation_date": "2026-12-22"
     },
     "FR": {
-      "yield_pct": 4.65,
+      "yield_pct": 4.66,
       "country": "France",
       "observation_date": "2026-12-22"
     },
