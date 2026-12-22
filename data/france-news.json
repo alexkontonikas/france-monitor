@@ -1,7 +1,14 @@
 {
-  "checked_at_utc": "2026-12-22T15:06:47+00:00",
+  "checked_at_utc": "2026-12-22T22:11:37+00:00",
   "source": "Google News RSS (English and French editions; approved publishers only)",
   "items": [
+    {
+      "title": "Dette : la France empruntera 340 milliards d’euros en 2027, un record",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaFZzc045WXRPRnJzWTJpYWJvdXZYS0w2QmhGUlRmVlNQYWtNaWZFcl9HdlVYeUNrbFlLTzltMnpJcW5qZ1NyTVpSWHFTTktqUVpFNDA2UENrSkNMUHZqLXluMFBSRXBKeC1NcjBhWUNUY296c2pzS05NVFA4NVh4SWRkSy1YMU5IMkUyTXRzUGt4bGdPcFpxaHRoNk5aZFUyNnhkXzUyd3dySGhtdkFsSlQ1cS01N1d5ZFFnR21WdU5NSzJiSGlsT1dUUk4zN1FIMDhv?oc=5",
+      "source": "Libération",
+      "published_at_utc": "2026-12-22T17:32:08+00:00",
+      "topic": "Fiscal policy"
+    },
     {
       "title": "Canal+ threatens to withdraw French cinema funding over pay-TV tax hike",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZkZvUktaMU03MFgtR3RPRXZXZFlZOGFvcTBTNU9vdmszckRpVFlNRFU3bzA0VjFkRFhPTWw4X3htS3BwM21TSHJhZjd2MElXY0V5Y0JSUVVFeVJuNWpFSFdicmV4dVNRR3pIQlVrNUt4WENORk5jbUMtcUZDWmZidFJwMFRUTm9tVlVkNmJJd3QwS1Njd0ZxQzdqMnBVWW05ZUQtZ1hLX2p6WXlX?oc=5",
@@ -102,9 +109,9 @@
     },
     {
       "title": "French audit body says government's 2027 deficit target entails risks",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVTNhNHV6WGVJZDdGQTg0d3lQS0VqSU9EblFmY0pvSG40QzhLRjJ5M3pkNmVuMXg3c1dUMTBMT0dwOV9YeHdCaURRNG9Yc2NvSG1RWXFmYXdjMERnZ3pDWk1VS1JlZk1zbnlMbFhYaFZmbWNGUzVLZmgwN0J6LS1RQ3NSZFVsYm9IVEE1WmVLSEZjd3pPWm0waXVDYktodFZIaE16RWV0TEJTeVBGb3pTcUEtNVlGMERz?oc=5",
-      "source": "Reuters",
-      "published_at_utc": "2026-12-18T10:15:01+00:00",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUlU0THRfeHZBV3M3R29fRmFpQlZod25tLVVXaVI4QmNLYk5CcG55Nlpyc1paR3NXeFRKR3IyMFc3TU5HUURkalBMdnhPVElHQ2Y1NVFUbExqejlvWnVZaUQwNHlpOUx1dThKNXotRnc1WmNBRkh0Tm10NklDQmwxT0M3Qy1aMGlNSEt0QVQ1bXhzWDVGRld4UTQxa0VDWDJq?oc=5",
+      "source": "Yahoo Finance",
+      "published_at_utc": "2026-12-18T10:14:15+00:00",
       "topic": "Fiscal policy"
     },
     {
@@ -168,13 +175,6 @@
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcG1BUG54aWdPaHdWbG5zQ05DRGY5TEw1RC1Ldk9WeHBWSFB3VGlKM0RkV3h1YmtFSTBHSE80X1ZRalhmN3h5NWRieXRZdDNTNjVTT1BFQi1YdFVzd0dVdHhKZVJUREdyRVFuLWY4LXdrajBqOC15RVI5Vy01NzNBdk5jN0ZrZHF4eWp1V1JheHplQQ?oc=5",
       "source": "Reuters",
       "published_at_utc": "2026-12-16T22:15:28+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "French Premier Survives No-Confidence Votes in Budget Win",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYkJ2WG5hY2JPWDlucVBlaFhBanpTcDE4UVltVEN5ckFPMURhVF81T083NGxnZ1Q3bmhWaERsdmZvZGtUaWg0V3YyWmJCUUFBNHoyT0phc3NCNm12RnphX1NvMUd6UkxwR3NkUnJSVXRLSE5ZbVJCeGFVcFluZDlGOUx0ejYwek53clNrbkcxYjVDMjhlVmlaYUFtTG8zVmJtMUxJanBJM0trVmM?oc=5",
-      "source": "Bloomberg",
-      "published_at_utc": "2026-12-16T20:51:06+00:00",
       "topic": "Fiscal policy"
     }
   ]
