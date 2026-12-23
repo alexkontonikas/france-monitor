@@ -1,12 +1,12 @@
 {
-  "checked_at_utc": "2026-12-22T22:11:37+00:00",
+  "checked_at_utc": "2026-12-23T14:58:54+00:00",
   "source": "Google News RSS (English and French editions; approved publishers only)",
   "items": [
     {
       "title": "Dette : la France empruntera 340 milliards d’euros en 2027, un record",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaFZzc045WXRPRnJzWTJpYWJvdXZYS0w2QmhGUlRmVlNQYWtNaWZFcl9HdlVYeUNrbFlLTzltMnpJcW5qZ1NyTVpSWHFTTktqUVpFNDA2UENrSkNMUHZqLXluMFBSRXBKeC1NcjBhWUNUY296c2pzS05NVFA4NVh4SWRkSy1YMU5IMkUyTXRzUGt4bGdPcFpxaHRoNk5aZFUyNnhkXzUyd3dySGhtdkFsSlQ1cS01N1d5ZFFnR21WdU5NSzJiSGlsT1dUUk4zN1FIMDhv?oc=5",
       "source": "Libération",
-      "published_at_utc": "2026-12-22T17:32:08+00:00",
+      "published_at_utc": "2026-12-22T17:31:00+00:00",
       "topic": "Fiscal policy"
     },
     {
@@ -24,17 +24,17 @@
       "topic": "Fiscal policy"
     },
     {
+      "title": "French parliament passes 2027 budget as no-confidence measures fail",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWG8zbFJXclZDR1NDNkdHcGRJSGxYYXN1eGVDRGFQbnVOU3VqNzY4dVpnRzRtSnE0VllpdVJ2TnREOHEyaUhGdVViZGRQbnIzM0lOMjNIdmdDMGoxdWNIVE41cHFxdVhPWlVFU3d1eWZmVmhjVkJfVVVXS2JBci1KWUxTM1lMZXctMU5BX2ZyT2o0WWE5bjIxSzh1Zw?oc=5",
+      "source": "France 24",
+      "published_at_utc": "2026-12-19T09:48:02+00:00",
+      "topic": "Fiscal policy"
+    },
+    {
       "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZFFWMkdYMjEzUmhkVlVRcWo3MGhMSEp1enBtNWZMamZFUUlrT1VsNVVlRUxlT1VUZ3pPUGE1N2lzZVRYdkdlWmxOelNIUndicTI0TnNDRVp4Tmd3NjBVVmRwbG5Pc3VfUHhpalRnQjA2TUR2TFg5a3ZTV3p2dXNOWEZJTXlydi04R2c?oc=5",
       "source": "The New York Times",
       "published_at_utc": "2026-12-19T05:01:06+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "French parliament passes 2027 budget as no-confidence measures fail",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPN1NqM1Nsb2tSZWNfV0Z4UGZweENtM0x6Mmk1QzVidlBKMmtfWWcxVmNFQzhxdzVka1RWTHhacFJkQzZWSUQtSkhIemJfRXRvNjNRbUR0dlFRUmV1bm5HNnBtV1M3WW5tZ0k0UDdKVFk1ME52Y3ZrX2x6VkVpVE1Id0hGdGJmbGZYTkowSDg2QjY5STRvZklyc2ttWUczRDdNRUJ1NDNpTHRFeV8wZlB6TFJxOFE?oc=5",
-      "source": "France 24",
-      "published_at_utc": "2026-12-18T21:35:33+00:00",
       "topic": "Fiscal policy"
     },
     {
@@ -109,9 +109,9 @@
     },
     {
       "title": "French audit body says government's 2027 deficit target entails risks",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUlU0THRfeHZBV3M3R29fRmFpQlZod25tLVVXaVI4QmNLYk5CcG55Nlpyc1paR3NXeFRKR3IyMFc3TU5HUURkalBMdnhPVElHQ2Y1NVFUbExqejlvWnVZaUQwNHlpOUx1dThKNXotRnc1WmNBRkh0Tm10NklDQmwxT0M3Qy1aMGlNSEt0QVQ1bXhzWDVGRld4UTQxa0VDWDJq?oc=5",
-      "source": "Yahoo Finance",
-      "published_at_utc": "2026-12-18T10:14:15+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVTNhNHV6WGVJZDdGQTg0d3lQS0VqSU9EblFmY0pvSG40QzhLRjJ5M3pkNmVuMXg3c1dUMTBMT0dwOV9YeHdCaURRNG9Yc2NvSG1RWXFmYXdjMERnZ3pDWk1VS1JlZk1zbnlMbFhYaFZmbWNGUzVLZmgwN0J6LS1RQ3NSZFVsYm9IVEE1WmVLSEZjd3pPWm0waXVDYktodFZIaE16RWV0TEJTeVBGb3pTcUEtNVlGMERz?oc=5",
+      "source": "Reuters",
+      "published_at_utc": "2026-12-18T10:15:01+00:00",
       "topic": "Fiscal policy"
     },
     {
@@ -169,13 +169,6 @@
       "source": "Financial Times",
       "published_at_utc": "2026-12-17T05:00:48+00:00",
       "topic": "Fiscal politics"
-    },
-    {
-      "title": "French PM rams budget bill through parliament after surviving no-confidence votes",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcG1BUG54aWdPaHdWbG5zQ05DRGY5TEw1RC1Ldk9WeHBWSFB3VGlKM0RkV3h1YmtFSTBHSE80X1ZRalhmN3h5NWRieXRZdDNTNjVTT1BFQi1YdFVzd0dVdHhKZVJUREdyRVFuLWY4LXdrajBqOC15RVI5Vy01NzNBdk5jN0ZrZHF4eWp1V1JheHplQQ?oc=5",
-      "source": "Reuters",
-      "published_at_utc": "2026-12-16T22:15:28+00:00",
-      "topic": "Fiscal policy"
     }
   ]
 }
