@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-23T14:58:54+00:00",
+  "checked_at_utc": "2026-12-23T21:59:34+00:00",
   "source": "Google News RSS (English and French editions; approved publishers only)",
   "items": [
     {
@@ -7,6 +7,13 @@
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaFZzc045WXRPRnJzWTJpYWJvdXZYS0w2QmhGUlRmVlNQYWtNaWZFcl9HdlVYeUNrbFlLTzltMnpJcW5qZ1NyTVpSWHFTTktqUVpFNDA2UENrSkNMUHZqLXluMFBSRXBKeC1NcjBhWUNUY296c2pzS05NVFA4NVh4SWRkSy1YMU5IMkUyTXRzUGt4bGdPcFpxaHRoNk5aZFUyNnhkXzUyd3dySGhtdkFsSlQ1cS01N1d5ZFFnR21WdU5NSzJiSGlsT1dUUk4zN1FIMDhv?oc=5",
       "source": "Libération",
       "published_at_utc": "2026-12-22T17:31:00+00:00",
+      "topic": "Fiscal policy"
+    },
+    {
+      "title": "Dette publique : la France devrait emprunter 340 milliards d’euros en 2027, un nouveau record historique",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPa0dJWkFucGxEeHd5ckZYS0tWdnljMi1iT0pVQ1hhNTFLcGtEeDFEdXJITHBtU1lNTlRGeFh1ejI4SHd6OVQwdEJCQ0ZYTE5yaldtRUJHN0E0X0lVY1RnVGZGN0I5YmlKQnFjUUVrbG9GeVBUTmM5WEs4Z1dtak85Nk94U2JKZ3Z6TEVxRFRvRFdQQXVjcXdFZ1hqelBhR0ZoaHZldFpDZ0k2YjZKNk9lSXpSUmdHeG1zV1c1dmdRRjI0dEE2VFh5RzFKdU1KZ2tqcDJTTHNXckcxRWg4clE?oc=5",
+      "source": "Sud Ouest",
+      "published_at_utc": "2026-12-22T15:44:26+00:00",
       "topic": "Fiscal policy"
     },
     {
