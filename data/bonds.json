@@ -1,11 +1,11 @@
 {
   "source": "https://countryeconomy.com/bonds",
-  "retrieved_at_utc": "2026-12-23T21:18:50+00:00",
+  "retrieved_at_utc": "2026-12-24T02:36:54+00:00",
   "quote_time_verified": false,
   "frequency": "latest available public observations (not verified intraday)",
   "quotes": {
     "DE": {
-      "yield_pct": 3.25,
+      "yield_pct": 3.26,
       "country": "Germany",
       "observation_date": "2026-12-23"
     },
@@ -15,7 +15,7 @@
       "observation_date": "2026-12-23"
     },
     "IT": {
-      "yield_pct": 4.33,
+      "yield_pct": 4.32,
       "country": "Italy",
       "observation_date": "2026-12-23"
     },
