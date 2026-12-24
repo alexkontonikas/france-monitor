@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-24T14:56:06+00:00",
+  "checked_at_utc": "2026-12-24T22:03:13+00:00",
   "source": "Google News RSS (English and French editions; approved publishers only)",
   "items": [
     {
@@ -21,6 +21,13 @@
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZkZvUktaMU03MFgtR3RPRXZXZFlZOGFvcTBTNU9vdmszckRpVFlNRFU3bzA0VjFkRFhPTWw4X3htS3BwM21TSHJhZjd2MElXY0V5Y0JSUVVFeVJuNWpFSFdicmV4dVNRR3pIQlVrNUt4WENORk5jbUMtcUZDWmZidFJwMFRUTm9tVlVkNmJJd3QwS1Njd0ZxQzdqMnBVWW05ZUQtZ1hLX2p6WXlX?oc=5",
       "source": "RFI",
       "published_at_utc": "2026-12-22T13:32:27+00:00",
+      "topic": "Fiscal policy"
+    },
+    {
+      "title": "Scaremongering Over France’s Public Debt Is Absurd",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTmZ2T1JEcERLbzNva0RiTDVUdUNhZzlIVG5LLVZ5UGoxQzk1TGJkcnd3ZVZZWHhSMUktMS1sS2hUOTV0OEg4UTRhRHNuU2R6S1hGdFpLZU0wZ19zZ2s5QTFHekI3bHdLQVNEc0JueTRnTGs1NzNFeUdqU0tnNkpZd0dVSUZsQmNVRm9mN1Z3S2lINjhLVGNwVThsUWRHNkNneFUxd05B?oc=5",
+      "source": "Yahoo Finance",
+      "published_at_utc": "2026-12-21T13:18:54+00:00",
       "topic": "Fiscal policy"
     },
     {
@@ -169,13 +176,6 @@
       "source": "Yahoo Finance",
       "published_at_utc": "2026-12-18T07:17:00+00:00",
       "topic": "Fiscal politics"
-    },
-    {
-      "title": "Plus d'inflation, moins de croissance : le nouveau cocktail économique qui attend la France",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQX2lZTnlFQUFneE1xb21saTA3WWd1Z2lmV1FWRWJZZ2EzSk42S0NhM1JLeDI3Qmt4RHFRbjNQV1NvREEtZ1h6OFZvbDJxQWtvSGJFOUsyU1RLMlA3Y1d5X1RYSFlDOG1DZGhNdndxWVBXQS14alZWUXFpdjZSYVlRNWlybkkyR1F6ZVdhNE9FN0YtZFJYTkVrZ01vMmZtNFp4SUdNRGdNS0VVR0NZc2lWLTBubVRadTR6eFRHSlFqbG9INy1qcXlqZ0pWQTY0MzAwaDlZVnlLNDh0cU5nSWxxdQ?oc=5",
-      "source": "Les Echos",
-      "published_at_utc": "2026-12-18T07:01:34+00:00",
-      "topic": "Macroeconomy"
     }
   ]
 }
