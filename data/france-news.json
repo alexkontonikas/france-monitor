@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-23T21:59:34+00:00",
+  "checked_at_utc": "2026-12-24T14:56:06+00:00",
   "source": "Google News RSS (English and French editions; approved publishers only)",
   "items": [
     {
@@ -21,6 +21,13 @@
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZkZvUktaMU03MFgtR3RPRXZXZFlZOGFvcTBTNU9vdmszckRpVFlNRFU3bzA0VjFkRFhPTWw4X3htS3BwM21TSHJhZjd2MElXY0V5Y0JSUVVFeVJuNWpFSFdicmV4dVNRR3pIQlVrNUt4WENORk5jbUMtcUZDWmZidFJwMFRUTm9tVlVkNmJJd3QwS1Njd0ZxQzdqMnBVWW05ZUQtZ1hLX2p6WXlX?oc=5",
       "source": "RFI",
       "published_at_utc": "2026-12-22T13:32:27+00:00",
+      "topic": "Fiscal policy"
+    },
+    {
+      "title": "« 2026 restera l'année où la dette française s'est imposée au coeur des préoccupations »",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUWhvWXo0SWo3T3BKVlBpMkZTcEFEWi11aWFoZ1p6U0NmR2haemlhcF9qelc5YmRJcDNkN2R3VmYxY0I1TTBWZVpMbjM2c2tLM1l3UEZXUlZ2RVU2RDlrN285M2hHRUFIbEFVRm5IZlcteTZWM1BoMWt5aTBZaUI5OEIzSVVZdFBXakR0RzJXaS1uUU9qZkg1WnZWUFVkRG1ia2liSVl2cjJqYlNrc1NvUWFXcjFrZXVyWEh5aWdKWG1FU3NBM2ZqUnZvS242Tjg?oc=5",
+      "source": "Les Echos",
+      "published_at_utc": "2026-12-21T06:10:09+00:00",
       "topic": "Fiscal policy"
     },
     {
@@ -169,13 +176,6 @@
       "source": "Les Echos",
       "published_at_utc": "2026-12-18T07:01:34+00:00",
       "topic": "Macroeconomy"
-    },
-    {
-      "title": "France’s economic woes deepen ahead of uncertain presidential election",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRkVwVE5uejJIUHhiNlk3a05Tc3NFS1BPUF9oRHFlczFpdzc2b2xGM2pCOEZuOTBTbC0wVmFFVkx4UmhLSEQ0Z0I4MmZzeGpKeldRYjhsaWNIWk5mWkZabHhIM3drbXR1eHZxX01zWk0ySzVhUW45MmhPeG5WN25BX0dJNXA?oc=5",
-      "source": "Financial Times",
-      "published_at_utc": "2026-12-17T05:00:48+00:00",
-      "topic": "Fiscal politics"
     }
   ]
 }
