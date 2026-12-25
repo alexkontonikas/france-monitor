@@ -1,7 +1,14 @@
 {
-  "checked_at_utc": "2026-12-25T14:54:18+00:00",
+  "checked_at_utc": "2026-12-25T21:59:46+00:00",
   "source": "Google News RSS (English and French editions; approved publishers only)",
   "items": [
+    {
+      "title": "Dette, déficit : Bercy missionne quatre économistes pour sortir la France du piège budgétaire",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVnliNno4NzFXZExiVU5mRHBqTHJMX2JuMVhoM3VmdVZLRzZ2Z0NTbm9yUVUwSmUwWFlLaUxaOTZUbEZfbWxWLWVXZm9GTzNjdndLekNORWRmdXpGdDljSzNkRHo5aVNEQTJneHItbXlTczQ1bkJqTjE3dGc0RzlJdndVNmRoNWYtcVdoN3RtTFJCb19WaHhBbk9HWUdKdlhVb2RhQU9qU1dqUm96R2ozSGxlMUlrSTdYX3Z2YXc4ZGs1dFpMVVJaN1ZvQzk?oc=5",
+      "source": "Le Figaro",
+      "published_at_utc": "2026-12-25T17:05:58+00:00",
+      "topic": "Fiscal policy"
+    },
     {
       "title": "Dette : la France empruntera 340 milliards d’euros en 2027, un record",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaFZzc045WXRPRnJzWTJpYWJvdXZYS0w2QmhGUlRmVlNQYWtNaWZFcl9HdlVYeUNrbFlLTzltMnpJcW5qZ1NyTVpSWHFTTktqUVpFNDA2UENrSkNMUHZqLXluMFBSRXBKeC1NcjBhWUNUY296c2pzS05NVFA4NVh4SWRkSy1YMU5IMkUyTXRzUGt4bGdPcFpxaHRoNk5aZFUyNnhkXzUyd3dySGhtdkFsSlQ1cS01N1d5ZFFnR21WdU5NSzJiSGlsT1dUUk4zN1FIMDhv?oc=5",
@@ -49,6 +56,13 @@
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWG8zbFJXclZDR1NDNkdHcGRJSGxYYXN1eGVDRGFQbnVOU3VqNzY4dVpnRzRtSnE0VllpdVJ2TnREOHEyaUhGdVViZGRQbnIzM0lOMjNIdmdDMGoxdWNIVE41cHFxdVhPWlVFU3d1eWZmVmhjVkJfVVVXS2JBci1KWUxTM1lMZXctMU5BX2ZyT2o0WWE5bjIxSzh1Zw?oc=5",
       "source": "France 24",
       "published_at_utc": "2026-12-19T09:48:02+00:00",
+      "topic": "Fiscal policy"
+    },
+    {
+      "title": "France : le budget 2027 définitivement adopté après sept recours au 49.3",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdTE0OXIwenBlNUNhZjFCVFkwMll4cmNIS3hxcDJsUnFRSXpsakZuWHRMSkZBU3RNcUVWTjBOYU5BbWMtRGpGY2g5WVY0WTJPazlVQ2NlWkp2WEFZSllhVEl3TDZUSk11RFhxRDc3ZXJ6U1pyQkFKVTNWU0t3ajFNRzdtSERZSHVGb01VU1R3ME1LcHFXeXFYVmZTX2ppYlpZZUZkOG5pTHRaLUNSRzFLYXNEWUdZTlVwRWRaa3UtUUxFMUdtUlV6R2UtVV82UQ?oc=5",
+      "source": "France 24",
+      "published_at_utc": "2026-12-19T09:29:35+00:00",
       "topic": "Fiscal policy"
     },
     {
