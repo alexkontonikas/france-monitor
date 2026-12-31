@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-30T22:49:04+00:00",
+  "checked_at_utc": "2026-12-31T15:28:47+00:00",
   "source": "Google News RSS (English and French editions; approved publishers only)",
   "items": [
     {
@@ -29,6 +29,13 @@
       "source": "RFI",
       "published_at_utc": "2026-12-29T12:43:59+00:00",
       "topic": "Macroeconomy"
+    },
+    {
+      "title": "« Il ne faut pas confondre gravité et anxiété » : Macron et la dette, le dérapage final",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONXlxWEM3LU9WN0tvWXV1MGVIdkVJaFExT19VQnpnNG9fMjM1WHBRR0NvZk9pcnhQMDgySEhDVElmWXd3d3ZSTnhqU2liSHR3bEY2Z2d1VU5TNXVNNGRSeExCRGhHVzdsNEpqU2JkZTVhNTlQLTZ3VkVsVkNHNjRGTnV4N2k0NEhyTkJ0V0FLSjROV05rcE1JS2dlQ3h5SXNjRWUxTG5WZ2JDUkVCYjZiWnlGRGJZTmNSRzN2Mjc1U3dUSXZrNTZjVk4tbUhld1Joa1BVbm5yNA?oc=5",
+      "source": "Le Point",
+      "published_at_utc": "2026-12-29T05:55:41+00:00",
+      "topic": "Fiscal policy"
     },
     {
       "title": "Dette, déficit : Bercy missionne quatre économistes pour sortir la France du piège budgétaire",
