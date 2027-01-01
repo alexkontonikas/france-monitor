@@ -1,7 +1,14 @@
 {
-  "checked_at_utc": "2026-12-31T22:43:11+00:00",
+  "checked_at_utc": "2027-01-01T15:54:58+00:00",
   "source": "Google News RSS (English and French editions; approved publishers only)",
   "items": [
+    {
+      "title": "Croissance en berne, flambée de l’inflation, explosion de la dette… Le décrochage de l’économie française en 2026 en cinq infographies",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPTXVBaDVvLXd5ZWlnWC04SlVqVnltaXVfZ3JTa3M2d3hpcEprLWIwcVZqQ21IQXNBMzJ6VUtGWXViODg4MWF3cE5WUFJ0UlM0T2RkS0hkc3VMTXUyRDFFZDBTU09YalVRcWJCWVpDSWNGY2d2eE0yblNzcGh4Nml6Nkc5TVlXUldFT2hwb0I0X2VhQld4dXVxMjI0VHNSUXctZHd5b2E3bUNNVjI4SWc4dzJrdjctQlVOX1FTckVSMW83b29Bb19oN0J6a0toV2dLT0R1eFF0WVR4dm41OFhMZmxOUXkzV3NSZ0E0bmtiUlhSTW54SHltcjZsSDFJVjcxb005UzI2MA?oc=5",
+      "source": "Le Figaro",
+      "published_at_utc": "2027-01-01T06:10:02+00:00",
+      "topic": "Fiscal policy"
+    },
     {
       "title": "France: le Conseil constitutionnel valide l'essentiel du budget de l'État pour 2027",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUE5fWnA1cXFxeXI3NGVlM09sUVFxakszNzl0bFRfa2hRMXBCOWJ6T3N5S2FDSVZtTlVPX1lfU2dGX1k2Wi1mNl9pTnBvT3lXYl9MSEdfbHNzM2d2UEh5OUozcTgydWtxSmFCdjUzelFnTENYV2trUllETW5uZTlQb0kyY1ZSampjSm5aY2JrbTgwZ2Rfb0ZfeUpRaXhzTWJCaEJKOVlCMkxIS2VIWE5IZTdPMnoteThUYlhDSFpQZ1pjdW8?oc=5",
@@ -35,13 +42,6 @@
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONXlxWEM3LU9WN0tvWXV1MGVIdkVJaFExT19VQnpnNG9fMjM1WHBRR0NvZk9pcnhQMDgySEhDVElmWXd3d3ZSTnhqU2liSHR3bEY2Z2d1VU5TNXVNNGRSeExCRGhHVzdsNEpqU2JkZTVhNTlQLTZ3VkVsVkNHNjRGTnV4N2k0NEhyTkJ0V0FLSjROV05rcE1JS2dlQ3h5SXNjRWUxTG5WZ2JDUkVCYjZiWnlGRGJZTmNSRzN2Mjc1U3dUSXZrNTZjVk4tbUhld1Joa1BVbm5yNA?oc=5",
       "source": "Le Point",
       "published_at_utc": "2026-12-29T05:55:41+00:00",
-      "topic": "Fiscal policy"
-    },
-    {
-      "title": "Dette, déficit : Bercy missionne quatre économistes pour sortir la France du piège budgétaire",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVnliNno4NzFXZExiVU5mRHBqTHJMX2JuMVhoM3VmdVZLRzZ2Z0NTbm9yUVUwSmUwWFlLaUxaOTZUbEZfbWxWLWVXZm9GTzNjdndLekNORWRmdXpGdDljSzNkRHo5aVNEQTJneHItbXlTczQ1bkJqTjE3dGc0RzlJdndVNmRoNWYtcVdoN3RtTFJCb19WaHhBbk9HWUdKdlhVb2RhQU9qU1dqUm96R2ozSGxlMUlrSTdYX3Z2YXc4ZGs1dFpMVVJaN1ZvQzk?oc=5",
-      "source": "Le Figaro",
-      "published_at_utc": "2026-12-25T17:05:58+00:00",
       "topic": "Fiscal policy"
     }
   ]
