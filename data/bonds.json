@@ -1,6 +1,6 @@
 {
   "source": "https://countryeconomy.com/bonds",
-  "retrieved_at_utc": "2027-01-01T00:33:07+00:00",
+  "retrieved_at_utc": "2027-01-01T16:40:47+00:00",
   "quote_time_verified": false,
   "frequency": "latest available public observations (not verified intraday)",
   "quotes": {
@@ -12,17 +12,17 @@
     "FR": {
       "yield_pct": 4.73,
       "country": "France",
-      "observation_date": "2026-12-31"
+      "observation_date": "2027-01-01"
     },
     "IT": {
       "yield_pct": 4.37,
       "country": "Italy",
-      "observation_date": "2026-12-31"
+      "observation_date": "2027-01-01"
     },
     "GR": {
-      "yield_pct": 4.23,
+      "yield_pct": 4.21,
       "country": "Greece",
-      "observation_date": "2026-12-31"
+      "observation_date": "2027-01-01"
     }
   }
 }
